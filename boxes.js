@@ -49,6 +49,7 @@
     { name: "메가브레이브", count: 3, opened: 0, color: "#2f7fe0" },
     { name: "열풍의 아레나", count: 1, opened: 0, color: "#f07a3c" },
     { name: "MEGA 드림 ex", count: 1, opened: 0, color: "linear-gradient(180deg,#f2d23c 50%,#222 50%)" },
-    { name: "30th CELEBRATION", count: 2, opened: 0, color: "#d9a441" }
+    { name: "30th CELEBRATION", count: 2, opened: 0, color: "#d9a441" },
+    { name: "스톰에메랄다", count: 1, opened: 1, color: "#3aa655" }
   ];
 })();

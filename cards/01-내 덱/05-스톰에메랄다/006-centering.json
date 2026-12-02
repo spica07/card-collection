@@ -1,0 +1,98 @@
+{
+ "front": {
+  "lr_text": "42.9/57.1 (좌/우)",
+  "tb_text": "51.8/48.2 (상/하)",
+  "ratio_lr": 57.1,
+  "ratio_tb": 51.8,
+  "border_mm": {
+   "left": 2.22,
+   "top": 3.34,
+   "right": 2.95,
+   "bottom": 3.11
+  },
+  "confidence": "high",
+  "source": "manual-refined",
+  "outline": "corners-hint",
+  "points": {
+   "lr": [
+    {
+     "at": "top",
+     "a_mm": 2.15,
+     "b_mm": 2.77,
+     "pct": 43.7
+    },
+    {
+     "at": "middle",
+     "a_mm": 2.33,
+     "b_mm": 2.95,
+     "pct": 44.1
+    },
+    {
+     "at": "bottom",
+     "a_mm": 2.16,
+     "b_mm": 2.99,
+     "pct": 42.0
+    }
+   ],
+   "tb": [
+    {
+     "at": "left",
+     "a_mm": 3.01,
+     "b_mm": 3.2,
+     "pct": 48.5
+    },
+    {
+     "at": "middle",
+     "a_mm": 3.4,
+     "b_mm": 3.25,
+     "pct": 51.1
+    },
+    {
+     "at": "right",
+     "a_mm": 2.94,
+     "b_mm": 3.26,
+     "pct": 47.5
+    }
+   ]
+  },
+  "overlay": "centering/01-내 덱/05-스톰에메랄다/006-front.jpg",
+  "measured": "2026-12-03"
+ },
+ "grades": {
+  "psa": {
+   "name": "PSA",
+   "grade": "9",
+   "limited_by": "front lr",
+   "verified": true,
+   "near_boundary": []
+  },
+  "cgc": {
+   "name": "CGC",
+   "grade": "9",
+   "limited_by": "front lr",
+   "verified": true,
+   "near_boundary": []
+  },
+  "tag": {
+   "name": "TAG",
+   "grade": "9",
+   "limited_by": "front lr",
+   "verified": true,
+   "near_boundary": []
+  },
+  "bgs": {
+   "name": "BGS (센터링 서브그레이드)",
+   "grade": "9",
+   "limited_by": "front lr",
+   "verified": false,
+   "near_boundary": []
+  },
+  "brg": {
+   "name": "BRG",
+   "grade": "10",
+   "limited_by": null,
+   "verified": false,
+   "near_boundary": []
+  }
+ }
+}

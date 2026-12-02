@@ -1,5 +1,5 @@
 window.CARD_DATA = {
- "generated": "2026-11-25 20:10",
+ "generated": "2026-12-03 06:49",
  "decks": [
   {
    "name": "내 덱",
@@ -3313,6 +3313,228 @@ window.CARD_DATA = {
        "thumb": {
         "front": "thumbs/01-내 덱/05-스톰에메랄다/005-파비코리 AR 087-front.jpg",
         "back": "thumbs/01-내 덱/05-스톰에메랄다/005-파비코리 AR 087-back.jpg"
+       }
+      },
+      {
+       "no": 6,
+       "name": "라이코ex SR 092",
+       "front": "cards/01-내 덱/05-스톰에메랄다/006-라이코ex SR 092-front.jpg",
+       "back": null,
+       "rarity": "SR",
+       "kind": "ex",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "42.9/57.1 (좌/우)",
+         "tb_text": "51.8/48.2 (상/하)",
+         "ratio_lr": 57.1,
+         "ratio_tb": 51.8,
+         "border_mm": {
+          "left": 2.22,
+          "top": 3.34,
+          "right": 2.95,
+          "bottom": 3.11
+         },
+         "confidence": "high",
+         "source": "manual-refined",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.15,
+            "b_mm": 2.77,
+            "pct": 43.7
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.33,
+            "b_mm": 2.95,
+            "pct": 44.1
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.16,
+            "b_mm": 2.99,
+            "pct": 42.0
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 3.01,
+            "b_mm": 3.2,
+            "pct": 48.5
+           },
+           {
+            "at": "middle",
+            "a_mm": 3.4,
+            "b_mm": 3.25,
+            "pct": 51.1
+           },
+           {
+            "at": "right",
+            "a_mm": 2.94,
+            "b_mm": 3.26,
+            "pct": 47.5
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/05-스톰에메랄다/006-front.jpg",
+         "measured": "2026-12-03"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "9",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "9",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "9",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": []
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9",
+          "limited_by": "front lr",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/05-스톰에메랄다/006-라이코ex SR 092-front.jpg"
+       }
+      },
+      {
+       "no": 7,
+       "name": "모험 랜턴 SR 097",
+       "front": "cards/01-내 덱/05-스톰에메랄다/007-모험 랜턴 SR 097-front.jpg",
+       "back": null,
+       "rarity": "SR",
+       "kind": "trainer",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "40.9/59.1 (좌/우)",
+         "tb_text": "38.9/61.1 (상/하)",
+         "ratio_lr": 59.1,
+         "ratio_tb": 61.1,
+         "border_mm": {
+          "left": 2.08,
+          "top": 1.85,
+          "right": 3.01,
+          "bottom": 2.9
+         },
+         "confidence": "high",
+         "source": "manual",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.02,
+            "b_mm": 2.92,
+            "pct": 40.9
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.08,
+            "b_mm": 3.02,
+            "pct": 40.8
+           },
+           {
+            "at": "bottom",
+            "a_mm": 1.92,
+            "b_mm": 2.98,
+            "pct": 39.2
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 1.85,
+            "b_mm": 2.55,
+            "pct": 42.1
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.43,
+            "b_mm": 2.98,
+            "pct": 44.9
+           },
+           {
+            "at": "right",
+            "a_mm": 2.0,
+            "b_mm": 2.7,
+            "pct": 42.5
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/05-스톰에메랄다/007-front.jpg",
+         "measured": "2026-12-03"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "8",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "8",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "8.5",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "8.5",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": null,
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/05-스톰에메랄다/007-모험 랜턴 SR 097-front.jpg"
        }
       }
      ]

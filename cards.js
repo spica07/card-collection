@@ -1,5 +1,5 @@
 window.CARD_DATA = {
- "generated": "2026-12-03 06:49",
+ "generated": "2026-12-04 20:03",
  "decks": [
   {
    "name": "내 덱",
@@ -3535,6 +3535,132 @@ window.CARD_DATA = {
        "condition": null,
        "thumb": {
         "front": "thumbs/01-내 덱/05-스톰에메랄다/007-모험 랜턴 SR 097-front.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "name": "크림슨헤이즈",
+     "cards": [
+      {
+       "no": 1,
+       "name": "이브이 AR",
+       "front": "cards/01-내 덱/06-크림슨헤이즈/001-이브이 AR-front.jpg",
+       "back": null,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "51.4/48.6 (좌/우)",
+         "tb_text": "46.5/53.5 (상/하)",
+         "ratio_lr": 51.4,
+         "ratio_tb": 53.5,
+         "border_mm": {
+          "left": 2.52,
+          "top": 2.25,
+          "right": 2.39,
+          "bottom": 2.59
+         },
+         "confidence": "medium",
+         "source": "manual-refined",
+         "outline": "auto",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.39,
+            "b_mm": 2.31,
+            "pct": 50.8
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.54,
+            "b_mm": 2.46,
+            "pct": 50.8
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.41,
+            "b_mm": 2.32,
+            "pct": 50.9
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 2.4,
+            "b_mm": 2.77,
+            "pct": 46.4
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.26,
+            "b_mm": 2.58,
+            "pct": 46.8
+           },
+           {
+            "at": "right",
+            "a_mm": 2.62,
+            "b_mm": 2.77,
+            "pct": 48.6
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/06-크림슨헤이즈/001-front.jpg",
+         "measured": "2026-12-04"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": {
+        "front": {
+         "findings": [],
+         "suspects": [],
+         "notes": [
+          "앞면은 모서리 모양만 봐요. 노란·은색 테두리는 흰 점과 대비가 약해 옆면 검사를 하지 않아요"
+         ],
+         "warnings": [],
+         "checked": "2026-12-04"
+        }
+       },
+       "thumb": {
+        "front": "thumbs/01-내 덱/06-크림슨헤이즈/001-이브이 AR-front.jpg"
        }
       }
      ]

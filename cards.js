@@ -1,5 +1,5 @@
 window.CARD_DATA = {
- "generated": "2026-12-06 08:47",
+ "generated": "2026-12-06 08:48",
  "decks": [
   {
    "name": "내 덱",
@@ -3693,8 +3693,8 @@ window.CARD_DATA = {
       },
       {
        "no": 4,
-       "name": "뻐샤이저 AR",
-       "front": "cards/01-내 덱/06-크림슨헤이즈/004-뻐샤이저 AR-front.jpg",
+       "name": "쁘사이저 AR",
+       "front": "cards/01-내 덱/06-크림슨헤이즈/004-쁘사이저 AR-front.jpg",
        "back": null,
        "rarity": "AR",
        "kind": "pokemon",
@@ -3702,7 +3702,7 @@ window.CARD_DATA = {
        "centering": null,
        "condition": null,
        "thumb": {
-        "front": "thumbs/01-내 덱/06-크림슨헤이즈/004-뻐샤이저 AR-front.jpg"
+        "front": "thumbs/01-내 덱/06-크림슨헤이즈/004-쁘사이저 AR-front.jpg"
        }
       },
       {

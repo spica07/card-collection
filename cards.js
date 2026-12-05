@@ -1,5 +1,5 @@
 window.CARD_DATA = {
- "generated": "2026-12-04 20:03",
+ "generated": "2026-12-06 08:47",
  "decks": [
   {
    "name": "내 덱",
@@ -3661,6 +3661,76 @@ window.CARD_DATA = {
        },
        "thumb": {
         "front": "thumbs/01-내 덱/06-크림슨헤이즈/001-이브이 AR-front.jpg"
+       }
+      },
+      {
+       "no": 2,
+       "name": "그우린차ex SAR",
+       "front": "cards/01-내 덱/06-크림슨헤이즈/002-그우린차ex SAR-front.jpg",
+       "back": null,
+       "rarity": "SAR",
+       "kind": "ex",
+       "reprint": false,
+       "centering": null,
+       "condition": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/06-크림슨헤이즈/002-그우린차ex SAR-front.jpg"
+       }
+      },
+      {
+       "no": 3,
+       "name": "러브로스 AR",
+       "front": "cards/01-내 덱/06-크림슨헤이즈/003-러브로스 AR-front.jpg",
+       "back": null,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": null,
+       "condition": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/06-크림슨헤이즈/003-러브로스 AR-front.jpg"
+       }
+      },
+      {
+       "no": 4,
+       "name": "뻐샤이저 AR",
+       "front": "cards/01-내 덱/06-크림슨헤이즈/004-뻐샤이저 AR-front.jpg",
+       "back": null,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": null,
+       "condition": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/06-크림슨헤이즈/004-뻐샤이저 AR-front.jpg"
+       }
+      },
+      {
+       "no": 5,
+       "name": "무쇠가시ex SR",
+       "front": "cards/01-내 덱/06-크림슨헤이즈/005-무쇠가시ex SR-front.jpg",
+       "back": null,
+       "rarity": "SR",
+       "kind": "ex",
+       "reprint": false,
+       "centering": null,
+       "condition": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/06-크림슨헤이즈/005-무쇠가시ex SR-front.jpg"
+       }
+      },
+      {
+       "no": 6,
+       "name": "히스이 가디 AR",
+       "front": "cards/01-내 덱/06-크림슨헤이즈/006-히스이 가디 AR-front.jpg",
+       "back": null,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": null,
+       "condition": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/06-크림슨헤이즈/006-히스이 가디 AR-front.jpg"
        }
       }
      ]

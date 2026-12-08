@@ -1,0 +1,106 @@
+{
+ "front": {
+  "lr_text": "46.3/53.7 (좌/우)",
+  "tb_text": "55.5/44.5 (상/하)",
+  "ratio_lr": 53.7,
+  "ratio_tb": 55.5,
+  "border_mm": {
+   "left": 2.26,
+   "top": 2.65,
+   "right": 2.62,
+   "bottom": 2.13
+  },
+  "confidence": "high",
+  "source": "manual-refined",
+  "outline": "corners-hint",
+  "points": {
+   "lr": [
+    {
+     "at": "top",
+     "a_mm": 2.33,
+     "b_mm": 2.68,
+     "pct": 46.5
+    },
+    {
+     "at": "middle",
+     "a_mm": 2.27,
+     "b_mm": 2.43,
+     "pct": 48.2
+    },
+    {
+     "at": "bottom",
+     "a_mm": 2.07,
+     "b_mm": 2.64,
+     "pct": 44.0
+    }
+   ],
+   "tb": [
+    {
+     "at": "left",
+     "a_mm": null,
+     "b_mm": null,
+     "pct": null
+    },
+    {
+     "at": "middle",
+     "a_mm": 2.72,
+     "b_mm": 2.13,
+     "pct": 56.1
+    },
+    {
+     "at": "right",
+     "a_mm": 2.48,
+     "b_mm": 2.19,
+     "pct": 53.1
+    }
+   ]
+  },
+  "overlay": "centering/01-내 덱/01-30주년 확장팩/027-front.jpg",
+  "measured": "2026-12-09"
+ },
+ "grades": {
+  "psa": {
+   "name": "PSA",
+   "grade": "9",
+   "limited_by": "front tb",
+   "verified": true,
+   "near_boundary": [
+    "front tb 55.5 — 10 기준 55까지 0.5%p 차이"
+   ]
+  },
+  "cgc": {
+   "name": "CGC",
+   "grade": "9",
+   "limited_by": "front tb",
+   "verified": true,
+   "near_boundary": [
+    "front tb 55.5 — Gem Mint 10 기준 55까지 0.5%p 차이"
+   ]
+  },
+  "tag": {
+   "name": "TAG",
+   "grade": "9",
+   "limited_by": "front tb",
+   "verified": true,
+   "near_boundary": [
+    "front tb 55.5 — Gem Mint 10 기준 55까지 0.5%p 차이"
+   ]
+  },
+  "bgs": {
+   "name": "BGS (센터링 서브그레이드)",
+   "grade": "9",
+   "limited_by": "front tb",
+   "verified": false,
+   "near_boundary": [
+    "front tb 55.5 — 9.5 기준 55까지 0.5%p 차이"
+   ]
+  },
+  "brg": {
+   "name": "BRG",
+   "grade": "10",
+   "limited_by": null,
+   "verified": false,
+   "near_boundary": []
+  }
+ }
+}

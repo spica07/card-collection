@@ -1,5 +1,5 @@
 window.CARD_DATA = {
- "generated": "2026-12-09 06:34",
+ "generated": "2026-12-09 07:21",
  "decks": [
   {
    "name": "내 덱",
@@ -8,11 +8,1803 @@ window.CARD_DATA = {
      "name": "30주년 확장팩",
      "cards": [
       {
+       "no": 19,
+       "name": "알로라 나시 AR 104",
+       "front": "cards/01-내 덱/01-30주년 확장팩/019-알로라 나시 AR 104-front.jpg",
+       "back": null,
+       "order": 1,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "47.3/52.7 (좌/우)",
+         "tb_text": "46.7/53.3 (상/하)",
+         "ratio_lr": 52.7,
+         "ratio_tb": 53.3,
+         "border_mm": {
+          "left": 2.36,
+          "top": 2.23,
+          "right": 2.63,
+          "bottom": 2.54
+         },
+         "confidence": "medium",
+         "source": "auto",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.22,
+            "b_mm": 2.53,
+            "pct": 46.8
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.37,
+            "b_mm": 2.63,
+            "pct": 47.4
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.28,
+            "b_mm": 2.61,
+            "pct": 46.6
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 2.15,
+            "b_mm": 2.41,
+            "pct": 47.1
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.26,
+            "b_mm": 2.57,
+            "pct": 46.7
+           },
+           {
+            "at": "right",
+            "a_mm": 2.06,
+            "b_mm": 2.36,
+            "pct": 46.7
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/019-front.jpg",
+         "measured": "2026-12-09"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/019-알로라 나시 AR 104-front.jpg"
+       }
+      },
+      {
+       "no": 20,
+       "name": "라프라스 AR 106",
+       "front": "cards/01-내 덱/01-30주년 확장팩/020-라프라스 AR 106-front.jpg",
+       "back": null,
+       "order": 2,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "47.8/52.2 (좌/우)",
+         "tb_text": "47.4/52.6 (상/하)",
+         "ratio_lr": 52.2,
+         "ratio_tb": 52.6,
+         "border_mm": {
+          "left": 2.36,
+          "top": 2.3,
+          "right": 2.57,
+          "bottom": 2.55
+         },
+         "confidence": "medium",
+         "source": "auto",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.22,
+            "b_mm": 2.36,
+            "pct": 48.5
+           },
+           {
+            "at": "middle",
+            "a_mm": null,
+            "b_mm": null,
+            "pct": null
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.29,
+            "b_mm": 2.53,
+            "pct": 47.5
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 2.16,
+            "b_mm": 2.4,
+            "pct": 47.4
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.31,
+            "b_mm": 2.58,
+            "pct": 47.3
+           },
+           {
+            "at": "right",
+            "a_mm": 2.31,
+            "b_mm": 2.35,
+            "pct": 49.5
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/020-front.jpg",
+         "measured": "2026-12-09"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/020-라프라스 AR 106-front.jpg"
+       }
+      },
+      {
+       "no": 21,
+       "name": "프리져 AR 107",
+       "front": "cards/01-내 덱/01-30주년 확장팩/021-프리져 AR 107-front.jpg",
+       "back": null,
+       "order": 3,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "49.5/50.5 (좌/우)",
+         "tb_text": "55.7/44.3 (상/하)",
+         "ratio_lr": 50.5,
+         "ratio_tb": 55.7,
+         "border_mm": {
+          "left": 2.45,
+          "top": 2.64,
+          "right": 2.5,
+          "bottom": 2.1
+         },
+         "confidence": "medium",
+         "source": "manual-refined",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.42,
+            "b_mm": 2.44,
+            "pct": 49.8
+           },
+           {
+            "at": "middle",
+            "a_mm": null,
+            "b_mm": null,
+            "pct": null
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.48,
+            "b_mm": 2.45,
+            "pct": 50.3
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 2.47,
+            "b_mm": 1.74,
+            "pct": 58.8
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.64,
+            "b_mm": 2.1,
+            "pct": 55.8
+           },
+           {
+            "at": "right",
+            "a_mm": 2.35,
+            "b_mm": 1.92,
+            "pct": 55.0
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/021-front.jpg",
+         "measured": "2026-12-09"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 55.7 — 10 기준 55까지 0.7%p 차이"
+          ]
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 55.7 — Gem Mint 10 기준 55까지 0.7%p 차이"
+          ]
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 55.7 — Gem Mint 10 기준 55까지 0.7%p 차이"
+          ]
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": [
+           "front tb 55.7 — 9.5 기준 55까지 0.7%p 차이"
+          ]
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": {
+        "front": {
+         "findings": [],
+         "suspects": [
+          {
+           "id": "R1",
+           "kind": "reflection",
+           "side": "bl",
+           "x": 6.43,
+           "y": 98.91,
+           "r": 3.45,
+           "text": "왼쪽 아래 모서리: 배경 천의 결이 카드 가장자리에 붙어 잡혀서 모양을 판정할 수 없어요. 무늬 없는 천 위에서 다시 찍거나 루페로 확인하세요"
+          }
+         ],
+         "notes": [
+          "앞면은 모서리 모양만 봐요. 노란·은색 테두리는 흰 점과 대비가 약해 옆면 검사를 하지 않아요"
+         ],
+         "warnings": [],
+         "checked": "2026-12-09"
+        }
+       },
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/021-프리져 AR 107-front.jpg"
+       }
+      },
+      {
+       "no": 22,
+       "name": "스트린더 AR 109",
+       "front": "cards/01-내 덱/01-30주년 확장팩/022-스트린더 AR 109-front.jpg",
+       "back": null,
+       "order": 4,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "50.9/49.1 (좌/우)",
+         "tb_text": "54.3/45.7 (상/하)",
+         "ratio_lr": 50.9,
+         "ratio_tb": 54.3,
+         "border_mm": {
+          "left": 2.54,
+          "top": 2.57,
+          "right": 2.45,
+          "bottom": 2.16
+         },
+         "confidence": "medium",
+         "source": "auto",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.2,
+            "b_mm": 2.42,
+            "pct": 47.7
+           },
+           {
+            "at": "middle",
+            "a_mm": null,
+            "b_mm": null,
+            "pct": null
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.49,
+            "b_mm": 2.44,
+            "pct": 50.5
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 2.3,
+            "b_mm": 1.64,
+            "pct": 58.4
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.63,
+            "b_mm": 2.18,
+            "pct": 54.7
+           },
+           {
+            "at": "right",
+            "a_mm": 2.4,
+            "b_mm": 2.04,
+            "pct": 54.1
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/022-front.jpg",
+         "measured": "2026-12-09"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": [
+           "front tb 54.3 — 10 기준 55에 0.7%p 여유뿐"
+          ]
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 54.3 — Gem Mint 10 기준 55에 0.7%p 여유뿐"
+          ]
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 54.3 — Gem Mint 10 기준 55에 0.7%p 여유뿐"
+          ]
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": [
+           "front tb 54.3 — 9.5 기준 55에 0.7%p 여유뿐"
+          ]
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/022-스트린더 AR 109-front.jpg"
+       }
+      },
+      {
+       "no": 23,
+       "name": "흔들풍손 AR 111",
+       "front": "cards/01-내 덱/01-30주년 확장팩/023-흔들풍손 AR 111-front.jpg",
+       "back": null,
+       "order": 5,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "52.8/47.2 (좌/우)",
+         "tb_text": "46.9/53.1 (상/하)",
+         "ratio_lr": 52.8,
+         "ratio_tb": 53.1,
+         "border_mm": {
+          "left": 2.58,
+          "top": 2.24,
+          "right": 2.3,
+          "bottom": 2.53
+         },
+         "confidence": "high",
+         "source": "manual-refined",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.49,
+            "b_mm": 2.27,
+            "pct": 52.4
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.64,
+            "b_mm": 2.25,
+            "pct": 54.0
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.5,
+            "b_mm": 2.31,
+            "pct": 52.0
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 2.12,
+            "b_mm": 2.34,
+            "pct": 47.5
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.28,
+            "b_mm": 2.52,
+            "pct": 47.5
+           },
+           {
+            "at": "right",
+            "a_mm": 2.13,
+            "b_mm": 2.42,
+            "pct": 46.8
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/023-front.jpg",
+         "measured": "2026-12-09"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/023-흔들풍손 AR 111-front.jpg"
+       }
+      },
+      {
+       "no": 24,
+       "name": "샹델라 AR 112",
+       "front": "cards/01-내 덱/01-30주년 확장팩/024-샹델라 AR 112-front.jpg",
+       "back": null,
+       "order": 6,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "48.3/51.7 (좌/우)",
+         "tb_text": "53.2/46.8 (상/하)",
+         "ratio_lr": 51.7,
+         "ratio_tb": 53.2,
+         "border_mm": {
+          "left": 2.44,
+          "top": 2.53,
+          "right": 2.61,
+          "bottom": 2.22
+         },
+         "confidence": "high",
+         "source": "auto",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.16,
+            "b_mm": 2.64,
+            "pct": 45.0
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.45,
+            "b_mm": 2.51,
+            "pct": 49.4
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.37,
+            "b_mm": 2.56,
+            "pct": 48.0
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 2.29,
+            "b_mm": 2.05,
+            "pct": 52.7
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.59,
+            "b_mm": 2.24,
+            "pct": 53.6
+           },
+           {
+            "at": "right",
+            "a_mm": 2.32,
+            "b_mm": 2.03,
+            "pct": 53.3
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/024-front.jpg",
+         "measured": "2026-12-09"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/024-샹델라 AR 112-front.jpg"
+       }
+      },
+      {
+       "no": 25,
+       "name": "루가루암 AR 113",
+       "front": "cards/01-내 덱/01-30주년 확장팩/025-루가루암 AR 113-front.jpg",
+       "back": null,
+       "order": 7,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "53.2/46.8 (좌/우)",
+         "tb_text": "54.8/45.2 (상/하)",
+         "ratio_lr": 53.2,
+         "ratio_tb": 54.8,
+         "border_mm": {
+          "left": 2.64,
+          "top": 2.78,
+          "right": 2.32,
+          "bottom": 2.3
+         },
+         "confidence": "medium",
+         "source": "auto",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.43,
+            "b_mm": 2.34,
+            "pct": 51.0
+           },
+           {
+            "at": "middle",
+            "a_mm": null,
+            "b_mm": null,
+            "pct": null
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.56,
+            "b_mm": 2.23,
+            "pct": 53.4
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 2.6,
+            "b_mm": 1.75,
+            "pct": 59.8
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.86,
+            "b_mm": 2.34,
+            "pct": 55.0
+           },
+           {
+            "at": "right",
+            "a_mm": 2.69,
+            "b_mm": 2.14,
+            "pct": 55.6
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/025-front.jpg",
+         "measured": "2026-12-09"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": [
+           "front tb 54.8 — 10 기준 55에 0.2%p 여유뿐"
+          ]
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 54.8 — Gem Mint 10 기준 55에 0.2%p 여유뿐"
+          ]
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 54.8 — Gem Mint 10 기준 55에 0.2%p 여유뿐"
+          ]
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": [
+           "front tb 54.8 — 9.5 기준 55에 0.2%p 여유뿐"
+          ]
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/025-루가루암 AR 113-front.jpg"
+       }
+      },
+      {
+       "no": 26,
+       "name": "니드리나 AR 114",
+       "front": "cards/01-내 덱/01-30주년 확장팩/026-니드리나 AR 114-front.jpg",
+       "back": null,
+       "order": 8,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "47.9/52.1 (좌/우)",
+         "tb_text": "50.5/49.5 (상/하)",
+         "ratio_lr": 52.1,
+         "ratio_tb": 50.5,
+         "border_mm": {
+          "left": 2.38,
+          "top": 2.55,
+          "right": 2.6,
+          "bottom": 2.5
+         },
+         "confidence": "high",
+         "source": "manual",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.15,
+            "b_mm": 2.47,
+            "pct": 46.6
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.42,
+            "b_mm": 2.64,
+            "pct": 47.8
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.45,
+            "b_mm": 2.49,
+            "pct": 49.6
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 2.42,
+            "b_mm": 2.44,
+            "pct": 49.8
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.47,
+            "b_mm": 2.3,
+            "pct": 51.8
+           },
+           {
+            "at": "right",
+            "a_mm": 2.24,
+            "b_mm": 1.94,
+            "pct": 53.6
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/026-front.jpg",
+         "measured": "2026-12-09"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Gem Mint 10",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": []
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front lr",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/026-니드리나 AR 114-front.jpg"
+       }
+      },
+      {
+       "no": 27,
+       "name": "알로라 나옹 AR 115",
+       "front": "cards/01-내 덱/01-30주년 확장팩/027-알로라 나옹 AR 115-front.jpg",
+       "back": null,
+       "order": 9,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "46.3/53.7 (좌/우)",
+         "tb_text": "55.5/44.5 (상/하)",
+         "ratio_lr": 53.7,
+         "ratio_tb": 55.5,
+         "border_mm": {
+          "left": 2.26,
+          "top": 2.65,
+          "right": 2.62,
+          "bottom": 2.13
+         },
+         "confidence": "high",
+         "source": "manual-refined",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.33,
+            "b_mm": 2.68,
+            "pct": 46.5
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.27,
+            "b_mm": 2.43,
+            "pct": 48.2
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.07,
+            "b_mm": 2.64,
+            "pct": 44.0
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": null,
+            "b_mm": null,
+            "pct": null
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.72,
+            "b_mm": 2.13,
+            "pct": 56.1
+           },
+           {
+            "at": "right",
+            "a_mm": 2.48,
+            "b_mm": 2.19,
+            "pct": 53.1
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/027-front.jpg",
+         "measured": "2026-12-09"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 55.5 — 10 기준 55까지 0.5%p 차이"
+          ]
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 55.5 — Gem Mint 10 기준 55까지 0.5%p 차이"
+          ]
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 55.5 — Gem Mint 10 기준 55까지 0.5%p 차이"
+          ]
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": [
+           "front tb 55.5 — 9.5 기준 55까지 0.5%p 차이"
+          ]
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/027-알로라 나옹 AR 115-front.jpg"
+       }
+      },
+      {
+       "no": 28,
+       "name": "곤율랭 AR 116",
+       "front": "cards/01-내 덱/01-30주년 확장팩/028-곤율랭 AR 116-front.jpg",
+       "back": null,
+       "order": 10,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "54.2/45.8 (좌/우)",
+         "tb_text": "53.5/46.5 (상/하)",
+         "ratio_lr": 54.2,
+         "ratio_tb": 53.5,
+         "border_mm": {
+          "left": 2.68,
+          "top": 2.54,
+          "right": 2.26,
+          "bottom": 2.2
+         },
+         "confidence": "medium",
+         "source": "auto",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.53,
+            "b_mm": 2.23,
+            "pct": 53.2
+           },
+           {
+            "at": "middle",
+            "a_mm": null,
+            "b_mm": null,
+            "pct": null
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.65,
+            "b_mm": 2.21,
+            "pct": 54.5
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 2.36,
+            "b_mm": 2.03,
+            "pct": 53.7
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.65,
+            "b_mm": 2.24,
+            "pct": 54.2
+           },
+           {
+            "at": "right",
+            "a_mm": 2.38,
+            "b_mm": 1.99,
+            "pct": 54.5
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/028-front.jpg",
+         "measured": "2026-12-09"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": [
+           "front lr 54.2 — 10 기준 55에 0.8%p 여유뿐"
+          ]
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": [
+           "front lr 54.2 — Gem Mint 10 기준 55에 0.8%p 여유뿐"
+          ]
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Gem Mint 10",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": [
+           "front lr 54.2 — Gem Mint 10 기준 55에 0.8%p 여유뿐"
+          ]
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front lr",
+          "verified": false,
+          "near_boundary": [
+           "front lr 54.2 — 9.5 기준 55에 0.8%p 여유뿐"
+          ]
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/028-곤율랭 AR 116-front.jpg"
+       }
+      },
+      {
+       "no": 29,
+       "name": "가라르 나옹 AR 117",
+       "front": "cards/01-내 덱/01-30주년 확장팩/029-가라르 나옹 AR 117-front.jpg",
+       "back": null,
+       "order": 11,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "38.2/61.8 (좌/우)",
+         "tb_text": "49.6/50.4 (상/하)",
+         "ratio_lr": 61.8,
+         "ratio_tb": 50.4,
+         "border_mm": {
+          "left": 2.37,
+          "top": 2.2,
+          "right": 3.83,
+          "bottom": 2.24
+         },
+         "confidence": "medium",
+         "source": "manual-refined",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": null,
+            "b_mm": null,
+            "pct": null
+           },
+           {
+            "at": "middle",
+            "a_mm": null,
+            "b_mm": null,
+            "pct": null
+           },
+           {
+            "at": "bottom",
+            "a_mm": null,
+            "b_mm": null,
+            "pct": null
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 2.02,
+            "b_mm": 2.36,
+            "pct": 46.1
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.21,
+            "b_mm": 2.41,
+            "pct": 47.8
+           },
+           {
+            "at": "right",
+            "a_mm": 2.06,
+            "b_mm": 1.99,
+            "pct": 50.9
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/029-front.jpg",
+         "measured": "2026-12-09"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "8",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "8",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "8.5",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": [
+           "front lr 61.8 — 8.5 기준 62.5에 0.7%p 여유뿐"
+          ]
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "8.5",
+          "limited_by": "front lr",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": null,
+          "limited_by": "front lr",
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/029-가라르 나옹 AR 117-front.jpg"
+       }
+      },
+      {
+       "no": 30,
+       "name": "짜랑고우거 AR 119",
+       "front": "cards/01-내 덱/01-30주년 확장팩/030-짜랑고우거 AR 119-front.jpg",
+       "back": null,
+       "order": 12,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "47.5/52.5 (좌/우)",
+         "tb_text": "48.6/51.4 (상/하)",
+         "ratio_lr": 52.5,
+         "ratio_tb": 51.4,
+         "border_mm": {
+          "left": 2.35,
+          "top": 2.35,
+          "right": 2.6,
+          "bottom": 2.48
+         },
+         "confidence": "medium",
+         "source": "manual-refined",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.05,
+            "b_mm": 2.55,
+            "pct": 44.5
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.36,
+            "b_mm": 2.57,
+            "pct": 47.9
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.23,
+            "b_mm": 2.63,
+            "pct": 45.9
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 2.19,
+            "b_mm": 2.17,
+            "pct": 50.3
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.39,
+            "b_mm": 2.48,
+            "pct": 49.0
+           },
+           {
+            "at": "right",
+            "a_mm": 2.13,
+            "b_mm": 2.42,
+            "pct": 46.8
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/030-front.jpg",
+         "measured": "2026-12-09"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Gem Mint 10",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": []
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front lr",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": {
+        "front": {
+         "findings": [],
+         "suspects": [
+          {
+           "id": "R1",
+           "kind": "reflection",
+           "side": "bl",
+           "x": 6.23,
+           "y": 98.8,
+           "r": 3.46,
+           "text": "왼쪽 아래 모서리: 배경 천의 결이 카드 가장자리에 붙어 잡혀서 모양을 판정할 수 없어요. 무늬 없는 천 위에서 다시 찍거나 루페로 확인하세요"
+          }
+         ],
+         "notes": [
+          "왼쪽 테두리가 배경과 거의 같은 색으로 찍혀(은박 반사·그림자) 카드와 배경을 색으로 구분할 수 없어요. 직접 준 꼭짓점을 믿고 감정했고, 이 변과 그 모서리에서 나온 판정은 흠이 아니라 판정 불가로 표시했어요",
+          "앞면은 모서리 모양만 봐요. 노란·은색 테두리는 흰 점과 대비가 약해 옆면 검사를 하지 않아요"
+         ],
+         "warnings": [],
+         "checked": "2026-12-09"
+        }
+       },
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/030-짜랑고우거 AR 119-front.jpg"
+       }
+      },
+      {
+       "no": 31,
+       "name": "나옹 AR 120",
+       "front": "cards/01-내 덱/01-30주년 확장팩/031-나옹 AR 120-front.jpg",
+       "back": null,
+       "order": 13,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "30.1/69.9 (좌/우)",
+         "tb_text": "54.6/45.4 (상/하)",
+         "ratio_lr": 69.9,
+         "ratio_tb": 54.6,
+         "border_mm": {
+          "left": 2.44,
+          "top": 2.57,
+          "right": 5.68,
+          "bottom": 2.14
+         },
+         "confidence": "medium",
+         "source": "manual-refined",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": null,
+            "b_mm": null,
+            "pct": null
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.46,
+            "b_mm": 4.96,
+            "pct": 33.1
+           },
+           {
+            "at": "bottom",
+            "a_mm": null,
+            "b_mm": null,
+            "pct": null
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 2.35,
+            "b_mm": 1.71,
+            "pct": 57.9
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.65,
+            "b_mm": 2.19,
+            "pct": 54.7
+           },
+           {
+            "at": "right",
+            "a_mm": 2.55,
+            "b_mm": 1.9,
+            "pct": 57.3
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/031-front.jpg",
+         "measured": "2026-12-09"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "7",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": [
+           "front lr 69.9 — 7 기준 70에 0.1%p 여유뿐"
+          ]
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "7",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": [
+           "front lr 69.9 — 7 기준 70에 0.1%p 여유뿐"
+          ]
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": null,
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": []
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "8",
+          "limited_by": "front lr",
+          "verified": false,
+          "near_boundary": [
+           "front lr 69.9 — 8 기준 70에 0.1%p 여유뿐"
+          ]
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": null,
+          "limited_by": "front lr",
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/031-나옹 AR 120-front.jpg"
+       }
+      },
+      {
+       "no": 32,
+       "name": "메타몽 AR 121",
+       "front": "cards/01-내 덱/01-30주년 확장팩/032-메타몽 AR 121-front.jpg",
+       "back": null,
+       "order": 14,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "48.4/51.6 (좌/우)",
+         "tb_text": "53.7/46.3 (상/하)",
+         "ratio_lr": 51.6,
+         "ratio_tb": 53.7,
+         "border_mm": {
+          "left": 2.42,
+          "top": 2.58,
+          "right": 2.58,
+          "bottom": 2.22
+         },
+         "confidence": "medium",
+         "source": "manual-refined",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.36,
+            "b_mm": 2.6,
+            "pct": 47.6
+           },
+           {
+            "at": "middle",
+            "a_mm": null,
+            "b_mm": null,
+            "pct": null
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.35,
+            "b_mm": 2.56,
+            "pct": 47.9
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 2.4,
+            "b_mm": 1.91,
+            "pct": 55.7
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.59,
+            "b_mm": 2.21,
+            "pct": 54.0
+           },
+           {
+            "at": "right",
+            "a_mm": 2.45,
+            "b_mm": 2.12,
+            "pct": 53.6
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/032-front.jpg",
+         "measured": "2026-12-09"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/032-메타몽 AR 121-front.jpg"
+       }
+      },
+      {
+       "no": 33,
+       "name": "파밀리쥐 AR 123",
+       "front": "cards/01-내 덱/01-30주년 확장팩/033-파밀리쥐 AR 123-front.jpg",
+       "back": null,
+       "order": 15,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "45.2/54.8 (좌/우)",
+         "tb_text": "50.1/49.9 (상/하)",
+         "ratio_lr": 54.8,
+         "ratio_tb": 50.1,
+         "border_mm": {
+          "left": 2.24,
+          "top": 2.43,
+          "right": 2.71,
+          "bottom": 2.42
+         },
+         "confidence": "high",
+         "source": "manual-refined",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": null,
+            "b_mm": null,
+            "pct": null
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.28,
+            "b_mm": 2.7,
+            "pct": 45.8
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.16,
+            "b_mm": 2.52,
+            "pct": 46.1
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 2.29,
+            "b_mm": 2.07,
+            "pct": 52.6
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.41,
+            "b_mm": 2.42,
+            "pct": 49.9
+           },
+           {
+            "at": "right",
+            "a_mm": 2.26,
+            "b_mm": 2.33,
+            "pct": 49.2
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/033-front.jpg",
+         "measured": "2026-12-09"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": [
+           "front lr 54.8 — 10 기준 55에 0.2%p 여유뿐"
+          ]
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": [
+           "front lr 54.8 — Gem Mint 10 기준 55에 0.2%p 여유뿐"
+          ]
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Gem Mint 10",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": [
+           "front lr 54.8 — Gem Mint 10 기준 55에 0.2%p 여유뿐"
+          ]
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front lr",
+          "verified": false,
+          "near_boundary": [
+           "front lr 54.8 — 9.5 기준 55에 0.2%p 여유뿐"
+          ]
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/033-파밀리쥐 AR 123-front.jpg"
+       }
+      },
+      {
        "no": 5,
        "name": "피카츄ex SAR 127",
        "front": "cards/01-내 덱/01-30주년 확장팩/005-피카츄ex SAR 127-front.jpg",
        "back": "cards/01-내 덱/01-30주년 확장팩/005-피카츄ex SAR 127-back.jpg",
-       "order": 1,
+       "order": 16,
        "rarity": "SAR",
        "kind": "ex",
        "reprint": false,
@@ -368,7 +2160,7 @@ window.CARD_DATA = {
        "name": "피카츄ex SAR 127",
        "front": "cards/01-내 덱/01-30주년 확장팩/006-피카츄ex SAR 127-front.jpg",
        "back": "cards/01-내 덱/01-30주년 확장팩/006-피카츄ex SAR 127-back.jpg",
-       "order": 2,
+       "order": 17,
        "rarity": "SAR",
        "kind": "ex",
        "reprint": false,
@@ -625,7 +2417,7 @@ window.CARD_DATA = {
        "name": "피카츄ex SAR 127",
        "front": "cards/01-내 덱/01-30주년 확장팩/007-피카츄ex SAR 127-front.jpg",
        "back": "cards/01-내 덱/01-30주년 확장팩/007-피카츄ex SAR 127-back.jpg",
-       "order": 3,
+       "order": 18,
        "rarity": "SAR",
        "kind": "ex",
        "reprint": false,
@@ -883,7 +2675,7 @@ window.CARD_DATA = {
        "name": "피카츄ex SAR 127",
        "front": "cards/01-내 덱/01-30주년 확장팩/011-피카츄ex SAR 127-front.jpg",
        "back": null,
-       "order": 4,
+       "order": 19,
        "rarity": "SAR",
        "kind": "ex",
        "reprint": false,
@@ -1004,7 +2796,7 @@ window.CARD_DATA = {
        "name": "뮤츠ex SAR 128",
        "front": "cards/01-내 덱/01-30주년 확장팩/001-뮤츠ex SAR 128-front.jpg",
        "back": "cards/01-내 덱/01-30주년 확장팩/001-뮤츠ex SAR 128-back.jpg",
-       "order": 5,
+       "order": 20,
        "rarity": "SAR",
        "kind": "ex",
        "reprint": false,
@@ -1150,7 +2942,7 @@ window.CARD_DATA = {
        "name": "팬텀ex SAR 131",
        "front": "cards/01-내 덱/01-30주년 확장팩/010-팬텀ex SAR 131-front.jpg",
        "back": null,
-       "order": 6,
+       "order": 21,
        "rarity": "SAR",
        "kind": "ex",
        "reprint": false,
@@ -1263,7 +3055,7 @@ window.CARD_DATA = {
        "name": "복각 리자몽 137",
        "front": "cards/01-내 덱/01-30주년 확장팩/002-복각 리자몽 137-front.jpg",
        "back": "cards/01-내 덱/01-30주년 확장팩/002-복각 리자몽 137-back.jpg",
-       "order": 7,
+       "order": 22,
        "rarity": null,
        "kind": "pokemon",
        "reprint": true,
@@ -1410,7 +3202,7 @@ window.CARD_DATA = {
        "name": "복각 민화의 푸린 139",
        "front": "cards/01-내 덱/01-30주년 확장팩/013-복각 민화의 푸린 139-front.jpg",
        "back": null,
-       "order": 8,
+       "order": 23,
        "rarity": null,
        "kind": "pokemon",
        "reprint": true,
@@ -1523,7 +3315,7 @@ window.CARD_DATA = {
        "name": "복각 루기아 142",
        "front": "cards/01-내 덱/01-30주년 확장팩/008-복각 루기아 142-front.jpg",
        "back": "cards/01-내 덱/01-30주년 확장팩/008-복각 루기아 142-back.jpg",
-       "order": 9,
+       "order": 24,
        "rarity": null,
        "kind": "pokemon",
        "reprint": true,
@@ -1887,7 +3679,7 @@ window.CARD_DATA = {
        "name": "복각 루기아 142",
        "front": "cards/01-내 덱/01-30주년 확장팩/012-복각 루기아 142-front.jpg",
        "back": null,
-       "order": 10,
+       "order": 25,
        "rarity": null,
        "kind": "pokemon",
        "reprint": true,
@@ -1995,7 +3787,7 @@ window.CARD_DATA = {
        "name": "복각 핫삼ex 145",
        "front": "cards/01-내 덱/01-30주년 확장팩/014-복각 핫삼ex 145-front.jpg",
        "back": null,
-       "order": 11,
+       "order": 26,
        "rarity": null,
        "kind": "ex",
        "reprint": true,
@@ -2116,7 +3908,7 @@ window.CARD_DATA = {
        "name": "복각 팬텀 150",
        "front": "cards/01-내 덱/01-30주년 확장팩/003-복각 팬텀 150-front.jpg",
        "back": "cards/01-내 덱/01-30주년 확장팩/003-복각 팬텀 150-back.jpg",
-       "order": 12,
+       "order": 27,
        "rarity": null,
        "kind": "pokemon",
        "reprint": true,
@@ -2256,7 +4048,7 @@ window.CARD_DATA = {
        "name": "복각 N 153",
        "front": "cards/01-내 덱/01-30주년 확장팩/004-복각 N 153-front.jpg",
        "back": "cards/01-내 덱/01-30주년 확장팩/004-복각 N 153-back.jpg",
-       "order": 13,
+       "order": 28,
        "rarity": null,
        "kind": "trainer",
        "reprint": true,
@@ -2508,7 +4300,7 @@ window.CARD_DATA = {
        "name": "복각 레쿠쟈EX 154",
        "front": "cards/01-내 덱/01-30주년 확장팩/015-복각 레쿠쟈EX 154-front.jpg",
        "back": null,
-       "order": 14,
+       "order": 29,
        "rarity": null,
        "kind": "ex",
        "reprint": true,
@@ -2623,7 +4415,7 @@ window.CARD_DATA = {
        "name": "솔가레오GX 158",
        "front": "cards/01-내 덱/01-30주년 확장팩/016-솔가레오GX 158-front.jpg",
        "back": null,
-       "order": 15,
+       "order": 30,
        "rarity": null,
        "kind": "pokemon",
        "reprint": false,
@@ -2766,7 +4558,7 @@ window.CARD_DATA = {
        "name": "매시붕GX 159",
        "front": "cards/01-내 덱/01-30주년 확장팩/009-매시붕GX 159-front.jpg",
        "back": "cards/01-내 덱/01-30주년 확장팩/009-매시붕GX 159-back.jpg",
-       "order": 16,
+       "order": 31,
        "rarity": null,
        "kind": "pokemon",
        "reprint": false,
@@ -3123,7 +4915,7 @@ window.CARD_DATA = {
        "name": "매시붕GX 159",
        "front": "cards/01-내 덱/01-30주년 확장팩/017-매시붕GX 159-front.jpg",
        "back": null,
-       "order": 17,
+       "order": 32,
        "rarity": null,
        "kind": "pokemon",
        "reprint": false,
@@ -3266,7 +5058,7 @@ window.CARD_DATA = {
        "name": "자시안V 161",
        "front": "cards/01-내 덱/01-30주년 확장팩/018-자시안V 161-front.jpg",
        "back": null,
-       "order": 18,
+       "order": 33,
        "rarity": null,
        "kind": "pokemon",
        "reprint": false,

@@ -1,0 +1,98 @@
+{
+ "front": {
+  "lr_text": "47.9/52.1 (좌/우)",
+  "tb_text": "50.5/49.5 (상/하)",
+  "ratio_lr": 52.1,
+  "ratio_tb": 50.5,
+  "border_mm": {
+   "left": 2.38,
+   "top": 2.55,
+   "right": 2.6,
+   "bottom": 2.5
+  },
+  "confidence": "high",
+  "source": "manual",
+  "outline": "corners-hint",
+  "points": {
+   "lr": [
+    {
+     "at": "top",
+     "a_mm": 2.15,
+     "b_mm": 2.47,
+     "pct": 46.6
+    },
+    {
+     "at": "middle",
+     "a_mm": 2.42,
+     "b_mm": 2.64,
+     "pct": 47.8
+    },
+    {
+     "at": "bottom",
+     "a_mm": 2.45,
+     "b_mm": 2.49,
+     "pct": 49.6
+    }
+   ],
+   "tb": [
+    {
+     "at": "left",
+     "a_mm": 2.42,
+     "b_mm": 2.44,
+     "pct": 49.8
+    },
+    {
+     "at": "middle",
+     "a_mm": 2.47,
+     "b_mm": 2.3,
+     "pct": 51.8
+    },
+    {
+     "at": "right",
+     "a_mm": 2.24,
+     "b_mm": 1.94,
+     "pct": 53.6
+    }
+   ]
+  },
+  "overlay": "centering/01-내 덱/01-30주년 확장팩/026-front.jpg",
+  "measured": "2026-12-09"
+ },
+ "grades": {
+  "psa": {
+   "name": "PSA",
+   "grade": "10",
+   "limited_by": null,
+   "verified": true,
+   "near_boundary": []
+  },
+  "cgc": {
+   "name": "CGC",
+   "grade": "Gem Mint 10",
+   "limited_by": "front lr",
+   "verified": true,
+   "near_boundary": []
+  },
+  "tag": {
+   "name": "TAG",
+   "grade": "Gem Mint 10",
+   "limited_by": "front lr",
+   "verified": true,
+   "near_boundary": []
+  },
+  "bgs": {
+   "name": "BGS (센터링 서브그레이드)",
+   "grade": "9.5",
+   "limited_by": "front lr",
+   "verified": false,
+   "near_boundary": []
+  },
+  "brg": {
+   "name": "BRG",
+   "grade": "10",
+   "limited_by": null,
+   "verified": false,
+   "near_boundary": []
+  }
+ }
+}

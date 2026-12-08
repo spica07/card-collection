@@ -1,98 +1,98 @@
 {
  "front": {
-  "lr_text": "48.7/51.3 (좌/우)",
-  "tb_text": "34.8/65.2 (상/하)",
-  "ratio_lr": 51.3,
-  "ratio_tb": 65.2,
+  "lr_text": "53.4/46.6 (좌/우)",
+  "tb_text": "35.5/64.5 (상/하)",
+  "ratio_lr": 53.4,
+  "ratio_tb": 64.5,
   "border_mm": {
-   "left": 0.99,
-   "top": 1.29,
-   "right": 1.05,
-   "bottom": 2.42
+   "left": 2.69,
+   "top": 1.67,
+   "right": 2.34,
+   "bottom": 3.03
   },
   "confidence": "medium",
   "source": "auto",
-  "outline": "auto",
+  "outline": "corners-hint",
   "points": {
    "lr": [
     {
      "at": "top",
-     "a_mm": 0.91,
-     "b_mm": 1.02,
-     "pct": 46.9
+     "a_mm": 2.65,
+     "b_mm": 2.21,
+     "pct": 54.5
     },
     {
      "at": "middle",
-     "a_mm": 0.99,
-     "b_mm": 1.06,
-     "pct": 48.4
+     "a_mm": 2.78,
+     "b_mm": 2.39,
+     "pct": 53.8
     },
     {
      "at": "bottom",
-     "a_mm": 1.03,
-     "b_mm": 0.97,
-     "pct": 51.6
+     "a_mm": 2.56,
+     "b_mm": 2.24,
+     "pct": 53.3
     }
    ],
    "tb": [
     {
      "at": "left",
-     "a_mm": 1.45,
-     "b_mm": 2.61,
-     "pct": 35.7
+     "a_mm": null,
+     "b_mm": null,
+     "pct": null
     },
     {
      "at": "middle",
-     "a_mm": 1.24,
-     "b_mm": 2.33,
-     "pct": 34.8
+     "a_mm": null,
+     "b_mm": null,
+     "pct": null
     },
     {
      "at": "right",
-     "a_mm": 1.51,
-     "b_mm": 2.51,
-     "pct": 37.6
+     "a_mm": 2.89,
+     "b_mm": 3.19,
+     "pct": 47.5
     }
    ]
   },
   "overlay": "centering/01-내 덱/06-크림슨헤이즈/007-front.jpg",
-  "measured": "2026-12-08"
+  "measured": "2026-12-09"
  },
  "grades": {
   "psa": {
    "name": "PSA",
-   "grade": "7",
+   "grade": "8",
    "limited_by": "front tb",
    "verified": true,
    "near_boundary": [
-    "front tb 65.2 — 8 기준 65까지 0.2%p 차이"
+    "front tb 64.5 — 8 기준 65에 0.5%p 여유뿐"
    ]
   },
   "cgc": {
    "name": "CGC",
-   "grade": "7",
+   "grade": "8",
    "limited_by": "front tb",
    "verified": true,
    "near_boundary": [
-    "front tb 65.2 — 8 기준 65까지 0.2%p 차이"
+    "front tb 64.5 — 8 기준 65에 0.5%p 여유뿐"
    ]
   },
   "tag": {
    "name": "TAG",
-   "grade": "7.5",
+   "grade": "8",
    "limited_by": "front tb",
    "verified": true,
    "near_boundary": [
-    "front tb 65.2 — 8 기준 65까지 0.2%p 차이"
+    "front tb 64.5 — 8 기준 65에 0.5%p 여유뿐"
    ]
   },
   "bgs": {
    "name": "BGS (센터링 서브그레이드)",
-   "grade": "8",
+   "grade": "8.5",
    "limited_by": "front tb",
    "verified": false,
    "near_boundary": [
-    "front tb 65.2 — 8.5 기준 65까지 0.2%p 차이"
+    "front tb 64.5 — 8.5 기준 65에 0.5%p 여유뿐"
    ]
   },
   "brg": {

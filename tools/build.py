@@ -8,7 +8,8 @@
   카드가 없는 덱도 목록에 남긴다(빈 덱 화면을 보여 주려고).
 - 카드 이름에 SAR, SR, AR 같은 레어도 표기가 있으면 rarity로 뽑는다(덱 화면의 '카드 구분' 필터).
 - 카드 종류(kind: ex/pokemon/trainer/energy)는 <번호>-info.json이 있으면 그 값, 없으면 이름의 ex로 정한다. 이름에 '복각'이 있으면 reprint.
-- 같은 번호의 front/back(또는 앞/뒤)이 카드 한 장이 된다. 번호 순서대로 보여 준다.
+- 같은 번호의 front/back(또는 앞/뒤)이 카드 한 장이 된다. 카드 이름 끝의 카드 번호(예: '뮤츠ex SAR 128'의 128,
+  카드 아래쪽 128/xxx) 순서대로 보여 준다. 카드 번호가 없는 카드는 그 뒤에 파일 번호 순서로.
 - 같은 폴더의 <번호>-centering.json(센터링 결과), <번호>-condition.json(모서리·옆면 상세 감정),
   <번호>-authentic.json(가짜 카드 점검, tools/authentic.py)이 있으면 카드에 붙인다.
 - 구분 기호는 - _ 공백 아무거나. 확장자는 jpg jpeg png webp gif.
@@ -47,6 +48,20 @@ def _set_key(folder: Path):
 
 RARITIES = ("MUR", "BWR", "SAR", "CSR", "CHR", "ACE", "SSR", "UR", "HR", "SR", "AR", "RRR", "RR", "PR", "TR", "R", "U", "C")
 RARITY_RE = re.compile(r"(?<![A-Za-z])(" + "|".join(RARITIES) + r")(?![A-Za-z])")
+
+
+CARD_NO_RE = re.compile(r"(?<!\d)(\d{1,3})\s*$")
+
+
+def card_no_of(name: str):
+    """'뮤츠ex SAR 128' → 128 (카드 아래쪽 번호). 이름 끝에 번호가 없으면 None."""
+    m = CARD_NO_RE.search(name or "")
+    return int(m.group(1)) if m else None
+
+
+def _card_order(c):
+    n = card_no_of(c["name"])
+    return (n is None, n or 0, c["no"])
 
 
 def rarity_of(name: str):
@@ -95,7 +110,9 @@ def scan_sets(deck_dir: Path, deck_name: str, warnings: list):
                 card["name"] = name
         if not by_no:
             continue
-        cards = [by_no[k] for k in sorted(by_no)]
+        cards = sorted(by_no.values(), key=_card_order)
+        for i, c in enumerate(cards, 1):
+            c["order"] = i  # 세트 안에서 보여 주는 순서(화면의 앞 번호). c["no"]는 파일 번호라 링크·잠금 키로 그대로 쓴다
         for c in cards:
             c["rarity"] = rarity_of(c["name"])
             ij = folder / f"{c['no']:03d}-info.json"

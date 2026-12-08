@@ -137,3 +137,14 @@ def test_kind_and_reprint(tmp_path):
     cards = data["decks"][0]["sets"][0]["cards"]
     assert [x["kind"] for x in cards] == ["ex", "pokemon", "trainer"]
     assert [x["reprint"] for x in cards] == [False, True, True]
+
+
+def test_cards_sorted_by_card_number_in_name(tmp_path):
+    s = tmp_path / "cards" / "01-내 덱" / "01-세트"
+    s.mkdir(parents=True)
+    for f in ["001-이브이 AR 078-front.jpg", "002-그우린차ex SAR 089-front.jpg",
+              "003-쁘사이저 AR 067-front.jpg", "004-번호없음-front.jpg", "005-이브이 AR 078-front.jpg"]:
+        (s / f).write_bytes(b"x")
+    data, _ = build.scan(tmp_path / "cards")
+    nos = [c["no"] for c in data["decks"][0]["sets"][0]["cards"]]
+    assert nos == [3, 1, 5, 2, 4]

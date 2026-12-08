@@ -1,5 +1,5 @@
 window.CARD_DATA = {
- "generated": "2026-12-08 21:58",
+ "generated": "2026-12-09 06:06",
  "decks": [
   {
    "name": "내 덱",
@@ -8,691 +8,11 @@ window.CARD_DATA = {
      "name": "30주년 확장팩",
      "cards": [
       {
-       "no": 1,
-       "name": "뮤츠ex SAR 128",
-       "front": "cards/01-내 덱/01-30주년 확장팩/001-뮤츠ex SAR 128-front.jpg",
-       "back": "cards/01-내 덱/01-30주년 확장팩/001-뮤츠ex SAR 128-back.jpg",
-       "rarity": "SAR",
-       "kind": "ex",
-       "reprint": false,
-       "centering": {
-        "front": {
-         "lr_text": "50.6/49.4 (좌/우)",
-         "tb_text": "49.0/51.0 (상/하)",
-         "ratio_lr": 50.6,
-         "ratio_tb": 51.0,
-         "border_mm": {
-          "left": 2.58,
-          "top": 2.33,
-          "right": 2.52,
-          "bottom": 2.42
-         },
-         "confidence": "medium",
-         "source": "auto",
-         "outline": "corners-hint",
-         "overlay": "centering/01-내 덱/01-30주년 확장팩/001-front.jpg",
-         "measured": "2026-11-20"
-        },
-        "back": {
-         "lr_text": "52.3/47.7 (좌/우)",
-         "tb_text": "48.6/51.4 (상/하)",
-         "ratio_lr": 52.3,
-         "ratio_tb": 51.4,
-         "border_mm": {
-          "left": 3.21,
-          "top": 3.29,
-          "right": 2.92,
-          "bottom": 3.48
-         },
-         "confidence": "high",
-         "source": "auto",
-         "outline": "corners-hint",
-         "overlay": "centering/01-내 덱/01-30주년 확장팩/001-back.jpg",
-         "measured": "2026-11-20"
-        },
-        "grades": {
-         "psa": {
-          "name": "PSA",
-          "grade": "10",
-          "limited_by": null,
-          "verified": true,
-          "near_boundary": []
-         },
-         "cgc": {
-          "name": "CGC",
-          "grade": "Gem Mint 10",
-          "limited_by": "front tb",
-          "verified": true,
-          "near_boundary": [
-           "front tb 51.0 — Pristine 10 기준 50까지 1.0%p 차이"
-          ]
-         },
-         "tag": {
-          "name": "TAG",
-          "grade": "Gem Mint 10",
-          "limited_by": "back lr",
-          "verified": true,
-          "near_boundary": [
-           "back lr 52.3 — Pristine 10 기준 52까지 0.3%p 차이"
-          ]
-         },
-         "bgs": {
-          "name": "BGS (센터링 서브그레이드)",
-          "grade": "9.5",
-          "limited_by": "front tb",
-          "verified": false,
-          "near_boundary": [
-           "front tb 51.0 — 10 기준 50까지 1.0%p 차이"
-          ]
-         },
-         "brg": {
-          "name": "BRG",
-          "grade": "10",
-          "limited_by": null,
-          "verified": false,
-          "near_boundary": []
-         }
-        }
-       },
-       "condition": null,
-       "authentic": {
-        "analyzed": "2026-12-08",
-        "baseline": 17,
-        "flags": 0,
-        "level": "ok",
-        "checks": [
-         {
-          "key": "back_art",
-          "label": "뒷면 그림 일치도",
-          "value": 0.982,
-          "lo": 0.904,
-          "hi": null,
-          "median": 0.969,
-          "ok": true,
-          "base": "deck",
-          "text": "98% (기준 90% 이상)"
-         },
-         {
-          "key": "back_hue",
-          "label": "뒷면 파란색",
-          "value": 289.9,
-          "lo": 284.47,
-          "hi": 296.33,
-          "median": 290.4,
-          "ok": true,
-          "base": "deck",
-          "text": "색상 290° (기준 284~296°)"
-         },
-         {
-          "key": "back_lr",
-          "label": "뒷면 테두리 폭(좌+우)",
-          "value": 6.13,
-          "lo": 5.71,
-          "hi": 6.61,
-          "median": 6.16,
-          "ok": true,
-          "base": "deck",
-          "text": "6.13mm (기준 5.71~6.61mm)"
-         },
-         {
-          "key": "back_tb",
-          "label": "뒷면 테두리 폭(상+하)",
-          "value": 6.77,
-          "lo": 6.25,
-          "hi": 7.45,
-          "median": 6.85,
-          "ok": true,
-          "base": "deck",
-          "text": "6.77mm (기준 6.25~7.45mm)"
-         }
-        ]
-       },
-       "thumb": {
-        "front": "thumbs/01-내 덱/01-30주년 확장팩/001-뮤츠ex SAR 128-front.jpg",
-        "back": "thumbs/01-내 덱/01-30주년 확장팩/001-뮤츠ex SAR 128-back.jpg"
-       }
-      },
-      {
-       "no": 2,
-       "name": "복각 리자몽 137",
-       "front": "cards/01-내 덱/01-30주년 확장팩/002-복각 리자몽 137-front.jpg",
-       "back": "cards/01-내 덱/01-30주년 확장팩/002-복각 리자몽 137-back.jpg",
-       "rarity": null,
-       "kind": "pokemon",
-       "reprint": true,
-       "centering": {
-        "front": {
-         "lr_text": "50.4/49.6 (좌/우)",
-         "tb_text": "50.1/49.9 (상/하)",
-         "ratio_lr": 50.4,
-         "ratio_tb": 50.1,
-         "border_mm": {
-          "left": 2.93,
-          "top": 3.32,
-          "right": 2.88,
-          "bottom": 3.3
-         },
-         "confidence": "medium",
-         "source": "manual-refined",
-         "outline": "auto",
-         "overlay": "centering/01-내 덱/01-30주년 확장팩/002-front.jpg",
-         "measured": "2026-11-20"
-        },
-        "back": {
-         "lr_text": "48.8/51.2 (좌/우)",
-         "tb_text": "48.7/51.3 (상/하)",
-         "ratio_lr": 51.2,
-         "ratio_tb": 51.3,
-         "border_mm": {
-          "left": 3.01,
-          "top": 3.37,
-          "right": 3.16,
-          "bottom": 3.55
-         },
-         "confidence": "high",
-         "source": "auto",
-         "outline": "auto",
-         "overlay": "centering/01-내 덱/01-30주년 확장팩/002-back.jpg",
-         "measured": "2026-11-20"
-        },
-        "grades": {
-         "psa": {
-          "name": "PSA",
-          "grade": "10",
-          "limited_by": null,
-          "verified": true,
-          "near_boundary": []
-         },
-         "cgc": {
-          "name": "CGC",
-          "grade": "Gem Mint 10",
-          "limited_by": "front lr",
-          "verified": true,
-          "near_boundary": [
-           "front lr 50.4 — Pristine 10 기준 50까지 0.4%p 차이"
-          ]
-         },
-         "tag": {
-          "name": "TAG",
-          "grade": "Pristine 10",
-          "limited_by": null,
-          "verified": true,
-          "near_boundary": [
-           "front lr 50.4 — Pristine 10 기준 51에 0.6%p 여유뿐",
-           "back tb 51.3 — Pristine 10 기준 52에 0.7%p 여유뿐"
-          ]
-         },
-         "bgs": {
-          "name": "BGS (센터링 서브그레이드)",
-          "grade": "9.5",
-          "limited_by": "front lr",
-          "verified": false,
-          "near_boundary": [
-           "front lr 50.4 — 10 기준 50까지 0.4%p 차이"
-          ]
-         },
-         "brg": {
-          "name": "BRG",
-          "grade": "10",
-          "limited_by": null,
-          "verified": false,
-          "near_boundary": []
-         }
-        }
-       },
-       "condition": null,
-       "authentic": {
-        "analyzed": "2026-12-08",
-        "baseline": 17,
-        "flags": 0,
-        "level": "ok",
-        "checks": [
-         {
-          "key": "back_art",
-          "label": "뒷면 그림 일치도",
-          "value": 0.976,
-          "lo": 0.898,
-          "hi": null,
-          "median": 0.969,
-          "ok": true,
-          "base": "deck",
-          "text": "98% (기준 90% 이상)"
-         },
-         {
-          "key": "back_hue",
-          "label": "뒷면 파란색",
-          "value": 289.4,
-          "lo": 284.47,
-          "hi": 296.33,
-          "median": 290.4,
-          "ok": true,
-          "base": "deck",
-          "text": "색상 289° (기준 284~296°)"
-         },
-         {
-          "key": "back_lr",
-          "label": "뒷면 테두리 폭(좌+우)",
-          "value": 6.17,
-          "lo": 5.596,
-          "hi": 6.664,
-          "median": 6.13,
-          "ok": true,
-          "base": "deck",
-          "text": "6.17mm (기준 5.60~6.66mm)"
-         },
-         {
-          "key": "back_tb",
-          "label": "뒷면 테두리 폭(상+하)",
-          "value": 6.92,
-          "lo": 6.25,
-          "hi": 7.45,
-          "median": 6.85,
-          "ok": true,
-          "base": "deck",
-          "text": "6.92mm (기준 6.25~7.45mm)"
-         }
-        ]
-       },
-       "thumb": {
-        "front": "thumbs/01-내 덱/01-30주년 확장팩/002-복각 리자몽 137-front.jpg",
-        "back": "thumbs/01-내 덱/01-30주년 확장팩/002-복각 리자몽 137-back.jpg"
-       }
-      },
-      {
-       "no": 3,
-       "name": "복각 팬텀 150",
-       "front": "cards/01-내 덱/01-30주년 확장팩/003-복각 팬텀 150-front.jpg",
-       "back": "cards/01-내 덱/01-30주년 확장팩/003-복각 팬텀 150-back.jpg",
-       "rarity": null,
-       "kind": "pokemon",
-       "reprint": true,
-       "centering": {
-        "front": {
-         "lr_text": "52.1/47.9 (좌/우)",
-         "tb_text": "50.3/49.7 (상/하)",
-         "ratio_lr": 52.1,
-         "ratio_tb": 50.3,
-         "border_mm": {
-          "left": 2.67,
-          "top": 2.48,
-          "right": 2.46,
-          "bottom": 2.45
-         },
-         "confidence": "medium",
-         "source": "auto",
-         "outline": "auto",
-         "overlay": "centering/01-내 덱/01-30주년 확장팩/003-front.jpg",
-         "measured": "2026-11-20"
-        },
-        "back": {
-         "lr_text": "48.8/51.2 (좌/우)",
-         "tb_text": "49.7/50.3 (상/하)",
-         "ratio_lr": 51.2,
-         "ratio_tb": 50.3,
-         "border_mm": {
-          "left": 2.99,
-          "top": 3.44,
-          "right": 3.14,
-          "bottom": 3.48
-         },
-         "confidence": "high",
-         "source": "auto",
-         "outline": "auto",
-         "overlay": "centering/01-내 덱/01-30주년 확장팩/003-back.jpg",
-         "measured": "2026-11-20"
-        },
-        "grades": {
-         "psa": {
-          "name": "PSA",
-          "grade": "10",
-          "limited_by": null,
-          "verified": true,
-          "near_boundary": []
-         },
-         "cgc": {
-          "name": "CGC",
-          "grade": "Gem Mint 10",
-          "limited_by": "front lr",
-          "verified": true,
-          "near_boundary": []
-         },
-         "tag": {
-          "name": "TAG",
-          "grade": "Gem Mint 10",
-          "limited_by": "front lr",
-          "verified": true,
-          "near_boundary": []
-         },
-         "bgs": {
-          "name": "BGS (센터링 서브그레이드)",
-          "grade": "9.5",
-          "limited_by": "front lr",
-          "verified": false,
-          "near_boundary": []
-         },
-         "brg": {
-          "name": "BRG",
-          "grade": "10",
-          "limited_by": null,
-          "verified": false,
-          "near_boundary": []
-         }
-        }
-       },
-       "condition": null,
-       "authentic": {
-        "analyzed": "2026-12-08",
-        "baseline": 17,
-        "flags": 0,
-        "level": "ok",
-        "checks": [
-         {
-          "key": "back_art",
-          "label": "뒷면 그림 일치도",
-          "value": 0.957,
-          "lo": 0.923,
-          "hi": null,
-          "median": 0.973,
-          "ok": true,
-          "base": "deck",
-          "text": "96% (기준 92% 이상)"
-         },
-         {
-          "key": "back_hue",
-          "label": "뒷면 파란색",
-          "value": 290.9,
-          "lo": 284.47,
-          "hi": 296.33,
-          "median": 290.4,
-          "ok": true,
-          "base": "deck",
-          "text": "색상 291° (기준 284~296°)"
-         },
-         {
-          "key": "back_lr",
-          "label": "뒷면 테두리 폭(좌+우)",
-          "value": 6.13,
-          "lo": 5.71,
-          "hi": 6.61,
-          "median": 6.16,
-          "ok": true,
-          "base": "deck",
-          "text": "6.13mm (기준 5.71~6.61mm)"
-         },
-         {
-          "key": "back_tb",
-          "label": "뒷면 테두리 폭(상+하)",
-          "value": 6.92,
-          "lo": 6.25,
-          "hi": 7.45,
-          "median": 6.85,
-          "ok": true,
-          "base": "deck",
-          "text": "6.92mm (기준 6.25~7.45mm)"
-         }
-        ]
-       },
-       "thumb": {
-        "front": "thumbs/01-내 덱/01-30주년 확장팩/003-복각 팬텀 150-front.jpg",
-        "back": "thumbs/01-내 덱/01-30주년 확장팩/003-복각 팬텀 150-back.jpg"
-       }
-      },
-      {
-       "no": 4,
-       "name": "복각 N 153",
-       "front": "cards/01-내 덱/01-30주년 확장팩/004-복각 N 153-front.jpg",
-       "back": "cards/01-내 덱/01-30주년 확장팩/004-복각 N 153-back.jpg",
-       "rarity": null,
-       "kind": "trainer",
-       "reprint": true,
-       "centering": {
-        "front": {
-         "lr_text": "52.6/47.4 (좌/우)",
-         "tb_text": "51.9/48.1 (상/하)",
-         "ratio_lr": 52.6,
-         "ratio_tb": 51.9,
-         "border_mm": {
-          "left": 2.65,
-          "top": 2.33,
-          "right": 2.38,
-          "bottom": 2.16
-         },
-         "confidence": "medium",
-         "source": "manual-refined",
-         "outline": "auto",
-         "overlay": "centering/01-내 덱/01-30주년 확장팩/004-front.jpg",
-         "measured": "2026-11-21"
-        },
-        "back": {
-         "lr_text": "49.4/50.6 (좌/우)",
-         "tb_text": "49.0/51.0 (상/하)",
-         "ratio_lr": 50.6,
-         "ratio_tb": 51.0,
-         "border_mm": {
-          "left": 3.06,
-          "top": 3.36,
-          "right": 3.13,
-          "bottom": 3.49
-         },
-         "confidence": "high",
-         "source": "auto",
-         "outline": "corners-hint",
-         "overlay": "centering/01-내 덱/01-30주년 확장팩/004-back.jpg",
-         "measured": "2026-11-21"
-        },
-        "grades": {
-         "psa": {
-          "name": "PSA",
-          "grade": "10",
-          "limited_by": null,
-          "verified": true,
-          "near_boundary": []
-         },
-         "cgc": {
-          "name": "CGC",
-          "grade": "Gem Mint 10",
-          "limited_by": "front lr",
-          "verified": true,
-          "near_boundary": []
-         },
-         "tag": {
-          "name": "TAG",
-          "grade": "Gem Mint 10",
-          "limited_by": "front lr",
-          "verified": true,
-          "near_boundary": []
-         },
-         "bgs": {
-          "name": "BGS (센터링 서브그레이드)",
-          "grade": "9.5",
-          "limited_by": "front lr",
-          "verified": false,
-          "near_boundary": []
-         },
-         "brg": {
-          "name": "BRG",
-          "grade": "10",
-          "limited_by": null,
-          "verified": false,
-          "near_boundary": []
-         }
-        }
-       },
-       "condition": {
-        "front": {
-         "findings": [],
-         "suspects": [],
-         "notes": [
-          "앞면은 모서리 모양만 봐요. 노란·은색 테두리는 흰 점과 대비가 약해 옆면 검사를 하지 않아요"
-         ],
-         "warnings": [],
-         "checked": "2026-11-21"
-        },
-        "back": {
-         "findings": [
-          {
-           "id": 1,
-           "kind": "corner_whitening",
-           "side": "tr",
-           "x": 97.9,
-           "y": 0.35,
-           "r": 2.56,
-           "text": "오른쪽 위 모서리 끝 흰 점, 넓이 0.04mm²"
-          },
-          {
-           "id": 2,
-           "kind": "border_spot",
-           "side": "top",
-           "x": 64.31,
-           "y": 2.49,
-           "r": 1.59,
-           "text": "위쪽 테두리, 왼쪽에서 40.5mm, 가장자리에서 2.2mm 안쪽: 흰 점, 크기 0.22mm. 인쇄 점이나 찍힘일 수 있고, 먼지라면 불어 내고 다시 찍으면 사라져요"
-          },
-          {
-           "id": 3,
-           "kind": "edge_whitening",
-           "side": "left",
-           "x": 0.09,
-           "y": 52.3,
-           "r": 1.57,
-           "text": "왼쪽 옆면, 위에서 46.0mm: 흰 점, 길이 0.2mm, 안쪽으로 0.11mm"
-          },
-          {
-           "id": 4,
-           "kind": "edge_whitening",
-           "side": "left",
-           "x": 0.09,
-           "y": 69.99,
-           "r": 1.57,
-           "text": "왼쪽 옆면, 위에서 61.6mm: 흰 점, 길이 0.4mm, 안쪽으로 0.11mm"
-          }
-         ],
-         "suspects": [
-          {
-           "id": "R1",
-           "kind": "reflection",
-           "side": "tl",
-           "x": 3.5,
-           "y": 0.39,
-           "r": 2.84,
-           "text": "왼쪽 위 모서리: 끝에 흰 부분(0.25mm²)이 있지만 모서리 테두리 전체가 밝게 찍혔어요(99%). 조명 반사일 가능성이 커요. 조명 방향을 바꿔 다시 찍어 확인하세요"
-          },
-          {
-           "id": "R2",
-           "kind": "reflection",
-           "side": "top",
-           "x": 49.98,
-           "y": 0.0,
-           "r": 8.64,
-           "text": "위쪽 옆면: 잘린 면 전체가 빛을 받아 밝게 찍혀서 흰 점을 가려낼 수 없어요. 조명을 반대쪽에서 비추고 다시 찍으면 확인할 수 있어요"
-          },
-          {
-           "id": "R3",
-           "kind": "reflection",
-           "side": "top",
-           "x": 8.79,
-           "y": 1.69,
-           "r": 4.29,
-           "text": "위쪽 옆면, 왼쪽에서 5.5mm 근처 4mm 구간: 테두리가 넓게 밝게 찍혔어요(조명 반사). 여기서는 흰 점이 가려지거나 반대로 흰 점처럼 보일 수 있어서, 조명 방향을 바꿔 다시 찍어 확인하세요"
-          },
-          {
-           "id": "R4",
-           "kind": "reflection",
-           "side": "right",
-           "x": 99.96,
-           "y": 50.0,
-           "r": 11.94,
-           "text": "오른쪽 옆면: 잘린 면 전체가 빛을 받아 밝게 찍혀서 흰 점을 가려낼 수 없어요. 조명을 반대쪽에서 비추고 다시 찍으면 확인할 수 있어요"
-          },
-          {
-           "id": "R5",
-           "kind": "reflection",
-           "side": "bottom",
-           "x": 86.53,
-           "y": 98.28,
-           "r": 8.91,
-           "text": "아래쪽 옆면, 왼쪽에서 54.5mm 근처 10mm 구간: 테두리가 넓게 밝게 찍혔어요(조명 반사). 여기서는 흰 점이 가려지거나 반대로 흰 점처럼 보일 수 있어서, 조명 방향을 바꿔 다시 찍어 확인하세요"
-          },
-          {
-           "id": "R6",
-           "kind": "reflection",
-           "side": "left",
-           "x": 2.36,
-           "y": 6.23,
-           "r": 4.23,
-           "text": "왼쪽 옆면, 위에서 5.5mm 근처 4mm 구간: 테두리가 넓게 밝게 찍혔어요(조명 반사). 여기서는 흰 점이 가려지거나 반대로 흰 점처럼 보일 수 있어서, 조명 방향을 바꿔 다시 찍어 확인하세요"
-          }
-         ],
-         "notes": [
-          "자동 외곽이 카드와 안 맞아 카드 색으로 외곽을 다시 잡았어요. 전체 이미지에서 외곽이 맞는지 확인하세요",
-          "가장자리 0.1mm 안쪽에만 걸친 아주 얇은 밝은 점 5곳은 뺐어요. 잘린 면의 반사나 천 보풀과 구분이 안 되는 크기예요. 루페로 직접 보면 확인할 수 있어요"
-         ],
-         "warnings": [],
-         "checked": "2026-11-21"
-        }
-       },
-       "authentic": {
-        "analyzed": "2026-12-08",
-        "baseline": 17,
-        "flags": 0,
-        "level": "ok",
-        "checks": [
-         {
-          "key": "back_art",
-          "label": "뒷면 그림 일치도",
-          "value": 0.98,
-          "lo": 0.898,
-          "hi": null,
-          "median": 0.969,
-          "ok": true,
-          "base": "deck",
-          "text": "98% (기준 90% 이상)"
-         },
-         {
-          "key": "back_hue",
-          "label": "뒷면 파란색",
-          "value": 290.9,
-          "lo": 284.47,
-          "hi": 296.33,
-          "median": 290.4,
-          "ok": true,
-          "base": "deck",
-          "text": "색상 291° (기준 284~296°)"
-         },
-         {
-          "key": "back_lr",
-          "label": "뒷면 테두리 폭(좌+우)",
-          "value": 6.19,
-          "lo": 5.596,
-          "hi": 6.664,
-          "median": 6.13,
-          "ok": true,
-          "base": "deck",
-          "text": "6.19mm (기준 5.60~6.66mm)"
-         },
-         {
-          "key": "back_tb",
-          "label": "뒷면 테두리 폭(상+하)",
-          "value": 6.85,
-          "lo": 6.25,
-          "hi": 7.45,
-          "median": 6.85,
-          "ok": true,
-          "base": "deck",
-          "text": "6.85mm (기준 6.25~7.45mm)"
-         }
-        ]
-       },
-       "thumb": {
-        "front": "thumbs/01-내 덱/01-30주년 확장팩/004-복각 N 153-front.jpg",
-        "back": "thumbs/01-내 덱/01-30주년 확장팩/004-복각 N 153-back.jpg"
-       }
-      },
-      {
        "no": 5,
        "name": "피카츄ex SAR 127",
        "front": "cards/01-내 덱/01-30주년 확장팩/005-피카츄ex SAR 127-front.jpg",
        "back": "cards/01-내 덱/01-30주년 확장팩/005-피카츄ex SAR 127-back.jpg",
+       "order": 1,
        "rarity": "SAR",
        "kind": "ex",
        "reprint": false,
@@ -987,7 +307,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-08",
+        "analyzed": "2026-12-09",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -1048,6 +368,7 @@ window.CARD_DATA = {
        "name": "피카츄ex SAR 127",
        "front": "cards/01-내 덱/01-30주년 확장팩/006-피카츄ex SAR 127-front.jpg",
        "back": "cards/01-내 덱/01-30주년 확장팩/006-피카츄ex SAR 127-back.jpg",
+       "order": 2,
        "rarity": "SAR",
        "kind": "ex",
        "reprint": false,
@@ -1243,7 +564,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-08",
+        "analyzed": "2026-12-09",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -1304,6 +625,7 @@ window.CARD_DATA = {
        "name": "피카츄ex SAR 127",
        "front": "cards/01-내 덱/01-30주년 확장팩/007-피카츄ex SAR 127-front.jpg",
        "back": "cards/01-내 덱/01-30주년 확장팩/007-피카츄ex SAR 127-back.jpg",
+       "order": 3,
        "rarity": "SAR",
        "kind": "ex",
        "reprint": false,
@@ -1500,7 +822,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-08",
+        "analyzed": "2026-12-09",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -1557,10 +879,304 @@ window.CARD_DATA = {
        }
       },
       {
+       "no": 1,
+       "name": "뮤츠ex SAR 128",
+       "front": "cards/01-내 덱/01-30주년 확장팩/001-뮤츠ex SAR 128-front.jpg",
+       "back": "cards/01-내 덱/01-30주년 확장팩/001-뮤츠ex SAR 128-back.jpg",
+       "order": 4,
+       "rarity": "SAR",
+       "kind": "ex",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "50.6/49.4 (좌/우)",
+         "tb_text": "49.0/51.0 (상/하)",
+         "ratio_lr": 50.6,
+         "ratio_tb": 51.0,
+         "border_mm": {
+          "left": 2.58,
+          "top": 2.33,
+          "right": 2.52,
+          "bottom": 2.42
+         },
+         "confidence": "medium",
+         "source": "auto",
+         "outline": "corners-hint",
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/001-front.jpg",
+         "measured": "2026-11-20"
+        },
+        "back": {
+         "lr_text": "52.3/47.7 (좌/우)",
+         "tb_text": "48.6/51.4 (상/하)",
+         "ratio_lr": 52.3,
+         "ratio_tb": 51.4,
+         "border_mm": {
+          "left": 3.21,
+          "top": 3.29,
+          "right": 2.92,
+          "bottom": 3.48
+         },
+         "confidence": "high",
+         "source": "auto",
+         "outline": "corners-hint",
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/001-back.jpg",
+         "measured": "2026-11-20"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 51.0 — Pristine 10 기준 50까지 1.0%p 차이"
+          ]
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Gem Mint 10",
+          "limited_by": "back lr",
+          "verified": true,
+          "near_boundary": [
+           "back lr 52.3 — Pristine 10 기준 52까지 0.3%p 차이"
+          ]
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": [
+           "front tb 51.0 — 10 기준 50까지 1.0%p 차이"
+          ]
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": {
+        "analyzed": "2026-12-09",
+        "baseline": 17,
+        "flags": 0,
+        "level": "ok",
+        "checks": [
+         {
+          "key": "back_art",
+          "label": "뒷면 그림 일치도",
+          "value": 0.982,
+          "lo": 0.904,
+          "hi": null,
+          "median": 0.969,
+          "ok": true,
+          "base": "deck",
+          "text": "98% (기준 90% 이상)"
+         },
+         {
+          "key": "back_hue",
+          "label": "뒷면 파란색",
+          "value": 289.9,
+          "lo": 284.47,
+          "hi": 296.33,
+          "median": 290.4,
+          "ok": true,
+          "base": "deck",
+          "text": "색상 290° (기준 284~296°)"
+         },
+         {
+          "key": "back_lr",
+          "label": "뒷면 테두리 폭(좌+우)",
+          "value": 6.13,
+          "lo": 5.71,
+          "hi": 6.61,
+          "median": 6.16,
+          "ok": true,
+          "base": "deck",
+          "text": "6.13mm (기준 5.71~6.61mm)"
+         },
+         {
+          "key": "back_tb",
+          "label": "뒷면 테두리 폭(상+하)",
+          "value": 6.77,
+          "lo": 6.25,
+          "hi": 7.45,
+          "median": 6.85,
+          "ok": true,
+          "base": "deck",
+          "text": "6.77mm (기준 6.25~7.45mm)"
+         }
+        ]
+       },
+       "thumb": {
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/001-뮤츠ex SAR 128-front.jpg",
+        "back": "thumbs/01-내 덱/01-30주년 확장팩/001-뮤츠ex SAR 128-back.jpg"
+       }
+      },
+      {
+       "no": 2,
+       "name": "복각 리자몽 137",
+       "front": "cards/01-내 덱/01-30주년 확장팩/002-복각 리자몽 137-front.jpg",
+       "back": "cards/01-내 덱/01-30주년 확장팩/002-복각 리자몽 137-back.jpg",
+       "order": 5,
+       "rarity": null,
+       "kind": "pokemon",
+       "reprint": true,
+       "centering": {
+        "front": {
+         "lr_text": "50.4/49.6 (좌/우)",
+         "tb_text": "50.1/49.9 (상/하)",
+         "ratio_lr": 50.4,
+         "ratio_tb": 50.1,
+         "border_mm": {
+          "left": 2.93,
+          "top": 3.32,
+          "right": 2.88,
+          "bottom": 3.3
+         },
+         "confidence": "medium",
+         "source": "manual-refined",
+         "outline": "auto",
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/002-front.jpg",
+         "measured": "2026-11-20"
+        },
+        "back": {
+         "lr_text": "48.8/51.2 (좌/우)",
+         "tb_text": "48.7/51.3 (상/하)",
+         "ratio_lr": 51.2,
+         "ratio_tb": 51.3,
+         "border_mm": {
+          "left": 3.01,
+          "top": 3.37,
+          "right": 3.16,
+          "bottom": 3.55
+         },
+         "confidence": "high",
+         "source": "auto",
+         "outline": "auto",
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/002-back.jpg",
+         "measured": "2026-11-20"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": [
+           "front lr 50.4 — Pristine 10 기준 50까지 0.4%p 차이"
+          ]
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Pristine 10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": [
+           "front lr 50.4 — Pristine 10 기준 51에 0.6%p 여유뿐",
+           "back tb 51.3 — Pristine 10 기준 52에 0.7%p 여유뿐"
+          ]
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front lr",
+          "verified": false,
+          "near_boundary": [
+           "front lr 50.4 — 10 기준 50까지 0.4%p 차이"
+          ]
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": {
+        "analyzed": "2026-12-09",
+        "baseline": 17,
+        "flags": 0,
+        "level": "ok",
+        "checks": [
+         {
+          "key": "back_art",
+          "label": "뒷면 그림 일치도",
+          "value": 0.976,
+          "lo": 0.898,
+          "hi": null,
+          "median": 0.969,
+          "ok": true,
+          "base": "deck",
+          "text": "98% (기준 90% 이상)"
+         },
+         {
+          "key": "back_hue",
+          "label": "뒷면 파란색",
+          "value": 289.4,
+          "lo": 284.47,
+          "hi": 296.33,
+          "median": 290.4,
+          "ok": true,
+          "base": "deck",
+          "text": "색상 289° (기준 284~296°)"
+         },
+         {
+          "key": "back_lr",
+          "label": "뒷면 테두리 폭(좌+우)",
+          "value": 6.17,
+          "lo": 5.596,
+          "hi": 6.664,
+          "median": 6.13,
+          "ok": true,
+          "base": "deck",
+          "text": "6.17mm (기준 5.60~6.66mm)"
+         },
+         {
+          "key": "back_tb",
+          "label": "뒷면 테두리 폭(상+하)",
+          "value": 6.92,
+          "lo": 6.25,
+          "hi": 7.45,
+          "median": 6.85,
+          "ok": true,
+          "base": "deck",
+          "text": "6.92mm (기준 6.25~7.45mm)"
+         }
+        ]
+       },
+       "thumb": {
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/002-복각 리자몽 137-front.jpg",
+        "back": "thumbs/01-내 덱/01-30주년 확장팩/002-복각 리자몽 137-back.jpg"
+       }
+      },
+      {
        "no": 8,
        "name": "복각 루기아 142",
        "front": "cards/01-내 덱/01-30주년 확장팩/008-복각 루기아 142-front.jpg",
        "back": "cards/01-내 덱/01-30주년 확장팩/008-복각 루기아 142-back.jpg",
+       "order": 6,
        "rarity": null,
        "kind": "pokemon",
        "reprint": true,
@@ -1863,7 +1479,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-08",
+        "analyzed": "2026-12-09",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -1920,10 +1536,403 @@ window.CARD_DATA = {
        }
       },
       {
+       "no": 3,
+       "name": "복각 팬텀 150",
+       "front": "cards/01-내 덱/01-30주년 확장팩/003-복각 팬텀 150-front.jpg",
+       "back": "cards/01-내 덱/01-30주년 확장팩/003-복각 팬텀 150-back.jpg",
+       "order": 7,
+       "rarity": null,
+       "kind": "pokemon",
+       "reprint": true,
+       "centering": {
+        "front": {
+         "lr_text": "52.1/47.9 (좌/우)",
+         "tb_text": "50.3/49.7 (상/하)",
+         "ratio_lr": 52.1,
+         "ratio_tb": 50.3,
+         "border_mm": {
+          "left": 2.67,
+          "top": 2.48,
+          "right": 2.46,
+          "bottom": 2.45
+         },
+         "confidence": "medium",
+         "source": "auto",
+         "outline": "auto",
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/003-front.jpg",
+         "measured": "2026-11-20"
+        },
+        "back": {
+         "lr_text": "48.8/51.2 (좌/우)",
+         "tb_text": "49.7/50.3 (상/하)",
+         "ratio_lr": 51.2,
+         "ratio_tb": 50.3,
+         "border_mm": {
+          "left": 2.99,
+          "top": 3.44,
+          "right": 3.14,
+          "bottom": 3.48
+         },
+         "confidence": "high",
+         "source": "auto",
+         "outline": "auto",
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/003-back.jpg",
+         "measured": "2026-11-20"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Gem Mint 10",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": []
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front lr",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": {
+        "analyzed": "2026-12-09",
+        "baseline": 17,
+        "flags": 0,
+        "level": "ok",
+        "checks": [
+         {
+          "key": "back_art",
+          "label": "뒷면 그림 일치도",
+          "value": 0.957,
+          "lo": 0.923,
+          "hi": null,
+          "median": 0.973,
+          "ok": true,
+          "base": "deck",
+          "text": "96% (기준 92% 이상)"
+         },
+         {
+          "key": "back_hue",
+          "label": "뒷면 파란색",
+          "value": 290.9,
+          "lo": 284.47,
+          "hi": 296.33,
+          "median": 290.4,
+          "ok": true,
+          "base": "deck",
+          "text": "색상 291° (기준 284~296°)"
+         },
+         {
+          "key": "back_lr",
+          "label": "뒷면 테두리 폭(좌+우)",
+          "value": 6.13,
+          "lo": 5.71,
+          "hi": 6.61,
+          "median": 6.16,
+          "ok": true,
+          "base": "deck",
+          "text": "6.13mm (기준 5.71~6.61mm)"
+         },
+         {
+          "key": "back_tb",
+          "label": "뒷면 테두리 폭(상+하)",
+          "value": 6.92,
+          "lo": 6.25,
+          "hi": 7.45,
+          "median": 6.85,
+          "ok": true,
+          "base": "deck",
+          "text": "6.92mm (기준 6.25~7.45mm)"
+         }
+        ]
+       },
+       "thumb": {
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/003-복각 팬텀 150-front.jpg",
+        "back": "thumbs/01-내 덱/01-30주년 확장팩/003-복각 팬텀 150-back.jpg"
+       }
+      },
+      {
+       "no": 4,
+       "name": "복각 N 153",
+       "front": "cards/01-내 덱/01-30주년 확장팩/004-복각 N 153-front.jpg",
+       "back": "cards/01-내 덱/01-30주년 확장팩/004-복각 N 153-back.jpg",
+       "order": 8,
+       "rarity": null,
+       "kind": "trainer",
+       "reprint": true,
+       "centering": {
+        "front": {
+         "lr_text": "52.6/47.4 (좌/우)",
+         "tb_text": "51.9/48.1 (상/하)",
+         "ratio_lr": 52.6,
+         "ratio_tb": 51.9,
+         "border_mm": {
+          "left": 2.65,
+          "top": 2.33,
+          "right": 2.38,
+          "bottom": 2.16
+         },
+         "confidence": "medium",
+         "source": "manual-refined",
+         "outline": "auto",
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/004-front.jpg",
+         "measured": "2026-11-21"
+        },
+        "back": {
+         "lr_text": "49.4/50.6 (좌/우)",
+         "tb_text": "49.0/51.0 (상/하)",
+         "ratio_lr": 50.6,
+         "ratio_tb": 51.0,
+         "border_mm": {
+          "left": 3.06,
+          "top": 3.36,
+          "right": 3.13,
+          "bottom": 3.49
+         },
+         "confidence": "high",
+         "source": "auto",
+         "outline": "corners-hint",
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/004-back.jpg",
+         "measured": "2026-11-21"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Gem Mint 10",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": []
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front lr",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": {
+        "front": {
+         "findings": [],
+         "suspects": [],
+         "notes": [
+          "앞면은 모서리 모양만 봐요. 노란·은색 테두리는 흰 점과 대비가 약해 옆면 검사를 하지 않아요"
+         ],
+         "warnings": [],
+         "checked": "2026-11-21"
+        },
+        "back": {
+         "findings": [
+          {
+           "id": 1,
+           "kind": "corner_whitening",
+           "side": "tr",
+           "x": 97.9,
+           "y": 0.35,
+           "r": 2.56,
+           "text": "오른쪽 위 모서리 끝 흰 점, 넓이 0.04mm²"
+          },
+          {
+           "id": 2,
+           "kind": "border_spot",
+           "side": "top",
+           "x": 64.31,
+           "y": 2.49,
+           "r": 1.59,
+           "text": "위쪽 테두리, 왼쪽에서 40.5mm, 가장자리에서 2.2mm 안쪽: 흰 점, 크기 0.22mm. 인쇄 점이나 찍힘일 수 있고, 먼지라면 불어 내고 다시 찍으면 사라져요"
+          },
+          {
+           "id": 3,
+           "kind": "edge_whitening",
+           "side": "left",
+           "x": 0.09,
+           "y": 52.3,
+           "r": 1.57,
+           "text": "왼쪽 옆면, 위에서 46.0mm: 흰 점, 길이 0.2mm, 안쪽으로 0.11mm"
+          },
+          {
+           "id": 4,
+           "kind": "edge_whitening",
+           "side": "left",
+           "x": 0.09,
+           "y": 69.99,
+           "r": 1.57,
+           "text": "왼쪽 옆면, 위에서 61.6mm: 흰 점, 길이 0.4mm, 안쪽으로 0.11mm"
+          }
+         ],
+         "suspects": [
+          {
+           "id": "R1",
+           "kind": "reflection",
+           "side": "tl",
+           "x": 3.5,
+           "y": 0.39,
+           "r": 2.84,
+           "text": "왼쪽 위 모서리: 끝에 흰 부분(0.25mm²)이 있지만 모서리 테두리 전체가 밝게 찍혔어요(99%). 조명 반사일 가능성이 커요. 조명 방향을 바꿔 다시 찍어 확인하세요"
+          },
+          {
+           "id": "R2",
+           "kind": "reflection",
+           "side": "top",
+           "x": 49.98,
+           "y": 0.0,
+           "r": 8.64,
+           "text": "위쪽 옆면: 잘린 면 전체가 빛을 받아 밝게 찍혀서 흰 점을 가려낼 수 없어요. 조명을 반대쪽에서 비추고 다시 찍으면 확인할 수 있어요"
+          },
+          {
+           "id": "R3",
+           "kind": "reflection",
+           "side": "top",
+           "x": 8.79,
+           "y": 1.69,
+           "r": 4.29,
+           "text": "위쪽 옆면, 왼쪽에서 5.5mm 근처 4mm 구간: 테두리가 넓게 밝게 찍혔어요(조명 반사). 여기서는 흰 점이 가려지거나 반대로 흰 점처럼 보일 수 있어서, 조명 방향을 바꿔 다시 찍어 확인하세요"
+          },
+          {
+           "id": "R4",
+           "kind": "reflection",
+           "side": "right",
+           "x": 99.96,
+           "y": 50.0,
+           "r": 11.94,
+           "text": "오른쪽 옆면: 잘린 면 전체가 빛을 받아 밝게 찍혀서 흰 점을 가려낼 수 없어요. 조명을 반대쪽에서 비추고 다시 찍으면 확인할 수 있어요"
+          },
+          {
+           "id": "R5",
+           "kind": "reflection",
+           "side": "bottom",
+           "x": 86.53,
+           "y": 98.28,
+           "r": 8.91,
+           "text": "아래쪽 옆면, 왼쪽에서 54.5mm 근처 10mm 구간: 테두리가 넓게 밝게 찍혔어요(조명 반사). 여기서는 흰 점이 가려지거나 반대로 흰 점처럼 보일 수 있어서, 조명 방향을 바꿔 다시 찍어 확인하세요"
+          },
+          {
+           "id": "R6",
+           "kind": "reflection",
+           "side": "left",
+           "x": 2.36,
+           "y": 6.23,
+           "r": 4.23,
+           "text": "왼쪽 옆면, 위에서 5.5mm 근처 4mm 구간: 테두리가 넓게 밝게 찍혔어요(조명 반사). 여기서는 흰 점이 가려지거나 반대로 흰 점처럼 보일 수 있어서, 조명 방향을 바꿔 다시 찍어 확인하세요"
+          }
+         ],
+         "notes": [
+          "자동 외곽이 카드와 안 맞아 카드 색으로 외곽을 다시 잡았어요. 전체 이미지에서 외곽이 맞는지 확인하세요",
+          "가장자리 0.1mm 안쪽에만 걸친 아주 얇은 밝은 점 5곳은 뺐어요. 잘린 면의 반사나 천 보풀과 구분이 안 되는 크기예요. 루페로 직접 보면 확인할 수 있어요"
+         ],
+         "warnings": [],
+         "checked": "2026-11-21"
+        }
+       },
+       "authentic": {
+        "analyzed": "2026-12-09",
+        "baseline": 17,
+        "flags": 0,
+        "level": "ok",
+        "checks": [
+         {
+          "key": "back_art",
+          "label": "뒷면 그림 일치도",
+          "value": 0.98,
+          "lo": 0.898,
+          "hi": null,
+          "median": 0.969,
+          "ok": true,
+          "base": "deck",
+          "text": "98% (기준 90% 이상)"
+         },
+         {
+          "key": "back_hue",
+          "label": "뒷면 파란색",
+          "value": 290.9,
+          "lo": 284.47,
+          "hi": 296.33,
+          "median": 290.4,
+          "ok": true,
+          "base": "deck",
+          "text": "색상 291° (기준 284~296°)"
+         },
+         {
+          "key": "back_lr",
+          "label": "뒷면 테두리 폭(좌+우)",
+          "value": 6.19,
+          "lo": 5.596,
+          "hi": 6.664,
+          "median": 6.13,
+          "ok": true,
+          "base": "deck",
+          "text": "6.19mm (기준 5.60~6.66mm)"
+         },
+         {
+          "key": "back_tb",
+          "label": "뒷면 테두리 폭(상+하)",
+          "value": 6.85,
+          "lo": 6.25,
+          "hi": 7.45,
+          "median": 6.85,
+          "ok": true,
+          "base": "deck",
+          "text": "6.85mm (기준 6.25~7.45mm)"
+         }
+        ]
+       },
+       "thumb": {
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/004-복각 N 153-front.jpg",
+        "back": "thumbs/01-내 덱/01-30주년 확장팩/004-복각 N 153-back.jpg"
+       }
+      },
+      {
        "no": 9,
        "name": "매시붕GX 159",
        "front": "cards/01-내 덱/01-30주년 확장팩/009-매시붕GX 159-front.jpg",
        "back": "cards/01-내 덱/01-30주년 확장팩/009-매시붕GX 159-back.jpg",
+       "order": 9,
        "rarity": null,
        "kind": "pokemon",
        "reprint": false,
@@ -2219,7 +2228,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-08",
+        "analyzed": "2026-12-09",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -2285,6 +2294,7 @@ window.CARD_DATA = {
        "name": "서퍼 SR 085",
        "front": "cards/01-내 덱/02-낙원드래고나/001-서퍼 SR 085-front.jpg",
        "back": "cards/01-내 덱/02-낙원드래고나/001-서퍼 SR 085-back.jpg",
+       "order": 1,
        "rarity": "SR",
        "kind": "trainer",
        "reprint": false,
@@ -2508,7 +2518,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-08",
+        "analyzed": "2026-12-09",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -2574,6 +2584,7 @@ window.CARD_DATA = {
        "name": "몰드류ex SR 163",
        "front": "cards/01-내 덱/03-블랙볼트/001-몰드류ex SR 163-front.jpg",
        "back": "cards/01-내 덱/03-블랙볼트/001-몰드류ex SR 163-back.jpg",
+       "order": 1,
        "rarity": "SR",
        "kind": "ex",
        "reprint": false,
@@ -2803,7 +2814,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-08",
+        "analyzed": "2026-12-09",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -2869,6 +2880,7 @@ window.CARD_DATA = {
        "name": "엘풍ex SR 159",
        "front": "cards/01-내 덱/04-화이트플레어/001-엘풍ex SR 159-front.jpg",
        "back": "cards/01-내 덱/04-화이트플레어/001-엘풍ex SR 159-back.jpg",
+       "order": 1,
        "rarity": "SR",
        "kind": "ex",
        "reprint": false,
@@ -3023,7 +3035,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-08",
+        "analyzed": "2026-12-09",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -3085,453 +3097,11 @@ window.CARD_DATA = {
      "name": "스톰에메랄다",
      "cards": [
       {
-       "no": 1,
-       "name": "그란돈 AR 084",
-       "front": "cards/01-내 덱/05-스톰에메랄다/001-그란돈 AR 084-front.jpg",
-       "back": "cards/01-내 덱/05-스톰에메랄다/001-그란돈 AR 084-back.jpg",
-       "rarity": "AR",
-       "kind": "pokemon",
-       "reprint": false,
-       "centering": {
-        "front": {
-         "lr_text": "50.4/49.6 (좌/우)",
-         "tb_text": "50.5/49.5 (상/하)",
-         "ratio_lr": 50.4,
-         "ratio_tb": 50.5,
-         "border_mm": {
-          "left": 2.54,
-          "top": 2.49,
-          "right": 2.49,
-          "bottom": 2.44
-         },
-         "confidence": "high",
-         "source": "auto",
-         "outline": "corners-hint",
-         "overlay": "centering/01-내 덱/05-스톰에메랄다/001-front.jpg",
-         "measured": "2026-11-22"
-        },
-        "back": {
-         "lr_text": "46.9/53.1 (좌/우)",
-         "tb_text": "52.1/47.9 (상/하)",
-         "ratio_lr": 53.1,
-         "ratio_tb": 52.1,
-         "border_mm": {
-          "left": 2.92,
-          "top": 3.52,
-          "right": 3.31,
-          "bottom": 3.24
-         },
-         "confidence": "medium",
-         "source": "auto",
-         "outline": "corners-hint",
-         "overlay": "centering/01-내 덱/05-스톰에메랄다/001-back.jpg",
-         "measured": "2026-11-22"
-        },
-        "grades": {
-         "psa": {
-          "name": "PSA",
-          "grade": "10",
-          "limited_by": null,
-          "verified": true,
-          "near_boundary": []
-         },
-         "cgc": {
-          "name": "CGC",
-          "grade": "Gem Mint 10",
-          "limited_by": "front tb",
-          "verified": true,
-          "near_boundary": [
-           "front tb 50.5 — Pristine 10 기준 50까지 0.5%p 차이"
-          ]
-         },
-         "tag": {
-          "name": "TAG",
-          "grade": "Gem Mint 10",
-          "limited_by": "back lr",
-          "verified": true,
-          "near_boundary": []
-         },
-         "bgs": {
-          "name": "BGS (센터링 서브그레이드)",
-          "grade": "9.5",
-          "limited_by": "front tb",
-          "verified": false,
-          "near_boundary": [
-           "front tb 50.5 — 10 기준 50까지 0.5%p 차이"
-          ]
-         },
-         "brg": {
-          "name": "BRG",
-          "grade": "10",
-          "limited_by": null,
-          "verified": false,
-          "near_boundary": []
-         }
-        }
-       },
-       "condition": {
-        "front": {
-         "findings": [],
-         "suspects": [
-          {
-           "id": "R1",
-           "kind": "reflection",
-           "side": "br",
-           "x": 98.05,
-           "y": 98.66,
-           "r": 3.45,
-           "text": "오른쪽 아래 모서리: 배경 천의 결이 카드 가장자리에 붙어 잡혀서 모양을 판정할 수 없어요. 무늬 없는 천 위에서 다시 찍거나 루페로 확인하세요"
-          }
-         ],
-         "notes": [
-          "앞면은 모서리 모양만 봐요. 노란·은색 테두리는 흰 점과 대비가 약해 옆면 검사를 하지 않아요"
-         ],
-         "warnings": [],
-         "checked": "2026-11-22"
-        }
-       },
-       "authentic": {
-        "analyzed": "2026-12-08",
-        "baseline": 17,
-        "flags": 0,
-        "level": "ok",
-        "checks": [
-         {
-          "key": "back_art",
-          "label": "뒷면 그림 일치도",
-          "value": 0.955,
-          "lo": 0.923,
-          "hi": null,
-          "median": 0.973,
-          "ok": true,
-          "base": "deck",
-          "text": "96% (기준 92% 이상)"
-         },
-         {
-          "key": "back_hue",
-          "label": "뒷면 파란색",
-          "value": 290.4,
-          "lo": 284.47,
-          "hi": 296.33,
-          "median": 290.4,
-          "ok": true,
-          "base": "deck",
-          "text": "색상 290° (기준 284~296°)"
-         },
-         {
-          "key": "back_lr",
-          "label": "뒷면 테두리 폭(좌+우)",
-          "value": 6.23,
-          "lo": 5.68,
-          "hi": 6.58,
-          "median": 6.13,
-          "ok": true,
-          "base": "deck",
-          "text": "6.23mm (기준 5.68~6.58mm)"
-         },
-         {
-          "key": "back_tb",
-          "label": "뒷면 테두리 폭(상+하)",
-          "value": 6.76,
-          "lo": 6.25,
-          "hi": 7.45,
-          "median": 6.85,
-          "ok": true,
-          "base": "deck",
-          "text": "6.76mm (기준 6.25~7.45mm)"
-         }
-        ]
-       },
-       "thumb": {
-        "front": "thumbs/01-내 덱/05-스톰에메랄다/001-그란돈 AR 084-front.jpg",
-        "back": "thumbs/01-내 덱/05-스톰에메랄다/001-그란돈 AR 084-back.jpg"
-       }
-      },
-      {
-       "no": 2,
-       "name": "그란돈 AR 084",
-       "front": "cards/01-내 덱/05-스톰에메랄다/002-그란돈 AR 084-front.jpg",
-       "back": "cards/01-내 덱/05-스톰에메랄다/002-그란돈 AR 084-back.jpg",
-       "rarity": "AR",
-       "kind": "pokemon",
-       "reprint": false,
-       "centering": {
-        "front": {
-         "lr_text": "48.7/51.3 (좌/우)",
-         "tb_text": "51.9/48.1 (상/하)",
-         "ratio_lr": 51.3,
-         "ratio_tb": 51.9,
-         "border_mm": {
-          "left": 2.45,
-          "top": 2.55,
-          "right": 2.58,
-          "bottom": 2.37
-         },
-         "confidence": "high",
-         "source": "auto",
-         "outline": "corners-hint",
-         "overlay": "centering/01-내 덱/05-스톰에메랄다/002-front.jpg",
-         "measured": "2026-11-22"
-        },
-        "back": {
-         "lr_text": "48.4/51.6 (좌/우)",
-         "tb_text": "50.9/49.1 (상/하)",
-         "ratio_lr": 51.6,
-         "ratio_tb": 50.9,
-         "border_mm": {
-          "left": 2.96,
-          "top": 3.43,
-          "right": 3.15,
-          "bottom": 3.31
-         },
-         "confidence": "medium",
-         "source": "auto",
-         "outline": "corners-hint",
-         "overlay": "centering/01-내 덱/05-스톰에메랄다/002-back.jpg",
-         "measured": "2026-11-22"
-        },
-        "grades": {
-         "psa": {
-          "name": "PSA",
-          "grade": "10",
-          "limited_by": null,
-          "verified": true,
-          "near_boundary": []
-         },
-         "cgc": {
-          "name": "CGC",
-          "grade": "Gem Mint 10",
-          "limited_by": "front tb",
-          "verified": true,
-          "near_boundary": []
-         },
-         "tag": {
-          "name": "TAG",
-          "grade": "Gem Mint 10",
-          "limited_by": "front tb",
-          "verified": true,
-          "near_boundary": [
-           "front tb 51.9 — Pristine 10 기준 51까지 0.9%p 차이"
-          ]
-         },
-         "bgs": {
-          "name": "BGS (센터링 서브그레이드)",
-          "grade": "9.5",
-          "limited_by": "front tb",
-          "verified": false,
-          "near_boundary": []
-         },
-         "brg": {
-          "name": "BRG",
-          "grade": "10",
-          "limited_by": null,
-          "verified": false,
-          "near_boundary": []
-         }
-        }
-       },
-       "condition": {
-        "front": {
-         "findings": [],
-         "suspects": [
-          {
-           "id": "R1",
-           "kind": "reflection",
-           "side": "tr",
-           "x": 98.11,
-           "y": 1.32,
-           "r": 3.48,
-           "text": "오른쪽 위 모서리: 배경 천의 결이 카드 가장자리에 붙어 잡혀서 모양을 판정할 수 없어요. 무늬 없는 천 위에서 다시 찍거나 루페로 확인하세요"
-          },
-          {
-           "id": "R2",
-           "kind": "reflection",
-           "side": "br",
-           "x": 98.03,
-           "y": 98.62,
-           "r": 3.48,
-           "text": "오른쪽 아래 모서리: 배경 천의 결이 카드 가장자리에 붙어 잡혀서 모양을 판정할 수 없어요. 무늬 없는 천 위에서 다시 찍거나 루페로 확인하세요"
-          }
-         ],
-         "notes": [
-          "앞면은 모서리 모양만 봐요. 노란·은색 테두리는 흰 점과 대비가 약해 옆면 검사를 하지 않아요"
-         ],
-         "warnings": [],
-         "checked": "2026-11-22"
-        },
-        "back": {
-         "findings": [
-          {
-           "id": 1,
-           "kind": "corner_chip",
-           "side": "br",
-           "x": 99.16,
-           "y": 97.47,
-           "r": 2.05,
-           "text": "오른쪽 아래 모서리: 둥근 선보다 깎이거나 눌린 자리, 깊이 0.49mm"
-          },
-          {
-           "id": 2,
-           "kind": "corner_whitening",
-           "side": "bl",
-           "x": 1.07,
-           "y": 98.26,
-           "r": 3.09,
-           "text": "왼쪽 아래 모서리 끝 흰 점, 넓이 0.04mm²"
-          },
-          {
-           "id": 3,
-           "kind": "border_spot",
-           "side": "top",
-           "x": 83.23,
-           "y": 1.14,
-           "r": 1.59,
-           "text": "위쪽 테두리, 왼쪽에서 52.4mm, 가장자리에서 1.0mm 안쪽: 흰 점, 크기 0.11mm. 인쇄 점이나 찍힘일 수 있고, 먼지라면 불어 내고 다시 찍으면 사라져요"
-          },
-          {
-           "id": 4,
-           "kind": "edge_whitening",
-           "side": "bottom",
-           "x": 8.19,
-           "y": 99.91,
-           "r": 1.57,
-           "text": "아래쪽 옆면, 왼쪽에서 5.2mm: 흰 점, 길이 0.1mm, 안쪽으로 0.11mm"
-          },
-          {
-           "id": 5,
-           "kind": "edge_whitening",
-           "side": "left",
-           "x": 0.09,
-           "y": 19.66,
-           "r": 1.57,
-           "text": "왼쪽 옆면, 위에서 17.3mm: 흰 점, 길이 0.3mm, 안쪽으로 0.11mm"
-          }
-         ],
-         "suspects": [
-          {
-           "id": "R1",
-           "kind": "reflection",
-           "side": "tr",
-           "x": 98.12,
-           "y": 1.29,
-           "r": 3.63,
-           "text": "오른쪽 위 모서리: 끝에 흰 부분(0.33mm²)이 있지만 모서리 테두리 전체가 밝게 찍혔어요(100%). 조명 반사일 가능성이 커요. 조명 방향을 바꿔 다시 찍어 확인하세요"
-          },
-          {
-           "id": "R2",
-           "kind": "reflection",
-           "side": "br",
-           "x": 98.66,
-           "y": 98.58,
-           "r": 3.5,
-           "text": "오른쪽 아래 모서리: 끝에 흰 부분(0.07mm²)이 있지만 모서리 테두리 전체가 밝게 찍혔어요(85%). 조명 반사일 가능성이 커요. 조명 방향을 바꿔 다시 찍어 확인하세요"
-          },
-          {
-           "id": "R3",
-           "kind": "reflection",
-           "side": "top",
-           "x": 49.98,
-           "y": 0.0,
-           "r": 8.65,
-           "text": "위쪽 옆면: 잘린 면 전체가 빛을 받아 밝게 찍혀서 흰 점을 가려낼 수 없어요. 조명을 반대쪽에서 비추고 다시 찍으면 확인할 수 있어요"
-          },
-          {
-           "id": "R4",
-           "kind": "reflection",
-           "side": "right",
-           "x": 99.96,
-           "y": 50.0,
-           "r": 11.95,
-           "text": "오른쪽 옆면: 잘린 면 전체가 빛을 받아 밝게 찍혀서 흰 점을 가려낼 수 없어요. 조명을 반대쪽에서 비추고 다시 찍으면 확인할 수 있어요"
-          },
-          {
-           "id": "R5",
-           "kind": "reflection",
-           "side": "right",
-           "x": 97.6,
-           "y": 78.16,
-           "r": 22.38,
-           "text": "오른쪽 옆면, 위에서 68.8mm 근처 27mm 구간: 테두리가 넓게 밝게 찍혔어요(조명 반사). 여기서는 흰 점이 가려지거나 반대로 흰 점처럼 보일 수 있어서, 조명 방향을 바꿔 다시 찍어 확인하세요"
-          },
-          {
-           "id": "R6",
-           "kind": "reflection",
-           "side": "bottom",
-           "x": 93.26,
-           "y": 99.88,
-           "r": 1.57,
-           "text": "아래쪽 옆면, 왼쪽에서 58.8mm: 흰 부분이 카드 밖까지 이어져요. 천 보풀이나 먼지가 가장자리에 걸친 것일 수 있어요. 털어 내고 다시 찍어 확인하세요"
-          }
-         ],
-         "notes": [
-          "가장자리 0.1mm 안쪽에만 걸친 아주 얇은 밝은 점 18곳은 뺐어요. 잘린 면의 반사나 천 보풀과 구분이 안 되는 크기예요. 루페로 직접 보면 확인할 수 있어요"
-         ],
-         "warnings": [],
-         "checked": "2026-11-22"
-        }
-       },
-       "authentic": {
-        "analyzed": "2026-12-08",
-        "baseline": 17,
-        "flags": 0,
-        "level": "ok",
-        "checks": [
-         {
-          "key": "back_art",
-          "label": "뒷면 그림 일치도",
-          "value": 0.973,
-          "lo": 0.898,
-          "hi": null,
-          "median": 0.969,
-          "ok": true,
-          "base": "deck",
-          "text": "97% (기준 90% 이상)"
-         },
-         {
-          "key": "back_hue",
-          "label": "뒷면 파란색",
-          "value": 289.4,
-          "lo": 284.47,
-          "hi": 296.33,
-          "median": 290.4,
-          "ok": true,
-          "base": "deck",
-          "text": "색상 289° (기준 284~296°)"
-         },
-         {
-          "key": "back_lr",
-          "label": "뒷면 테두리 폭(좌+우)",
-          "value": 6.11,
-          "lo": 5.71,
-          "hi": 6.61,
-          "median": 6.16,
-          "ok": true,
-          "base": "deck",
-          "text": "6.11mm (기준 5.71~6.61mm)"
-         },
-         {
-          "key": "back_tb",
-          "label": "뒷면 테두리 폭(상+하)",
-          "value": 6.74,
-          "lo": 6.25,
-          "hi": 7.45,
-          "median": 6.85,
-          "ok": true,
-          "base": "deck",
-          "text": "6.74mm (기준 6.25~7.45mm)"
-         }
-        ]
-       },
-       "thumb": {
-        "front": "thumbs/01-내 덱/05-스톰에메랄다/002-그란돈 AR 084-front.jpg",
-        "back": "thumbs/01-내 덱/05-스톰에메랄다/002-그란돈 AR 084-back.jpg"
-       }
-      },
-      {
        "no": 3,
        "name": "가디 AR 078",
        "front": "cards/01-내 덱/05-스톰에메랄다/003-가디 AR 078-front.jpg",
        "back": "cards/01-내 덱/05-스톰에메랄다/003-가디 AR 078-back.jpg",
+       "order": 1,
        "rarity": "AR",
        "kind": "pokemon",
        "reprint": false,
@@ -3636,7 +3206,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-08",
+        "analyzed": "2026-12-09",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -3697,6 +3267,7 @@ window.CARD_DATA = {
        "name": "찌르성게 AR 082",
        "front": "cards/01-내 덱/05-스톰에메랄다/004-찌르성게 AR 082-front.jpg",
        "back": "cards/01-내 덱/05-스톰에메랄다/004-찌르성게 AR 082-back.jpg",
+       "order": 2,
        "rarity": "AR",
        "kind": "pokemon",
        "reprint": false,
@@ -3934,7 +3505,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-08",
+        "analyzed": "2026-12-09",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -3991,10 +3562,456 @@ window.CARD_DATA = {
        }
       },
       {
+       "no": 1,
+       "name": "그란돈 AR 084",
+       "front": "cards/01-내 덱/05-스톰에메랄다/001-그란돈 AR 084-front.jpg",
+       "back": "cards/01-내 덱/05-스톰에메랄다/001-그란돈 AR 084-back.jpg",
+       "order": 3,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "50.4/49.6 (좌/우)",
+         "tb_text": "50.5/49.5 (상/하)",
+         "ratio_lr": 50.4,
+         "ratio_tb": 50.5,
+         "border_mm": {
+          "left": 2.54,
+          "top": 2.49,
+          "right": 2.49,
+          "bottom": 2.44
+         },
+         "confidence": "high",
+         "source": "auto",
+         "outline": "corners-hint",
+         "overlay": "centering/01-내 덱/05-스톰에메랄다/001-front.jpg",
+         "measured": "2026-11-22"
+        },
+        "back": {
+         "lr_text": "46.9/53.1 (좌/우)",
+         "tb_text": "52.1/47.9 (상/하)",
+         "ratio_lr": 53.1,
+         "ratio_tb": 52.1,
+         "border_mm": {
+          "left": 2.92,
+          "top": 3.52,
+          "right": 3.31,
+          "bottom": 3.24
+         },
+         "confidence": "medium",
+         "source": "auto",
+         "outline": "corners-hint",
+         "overlay": "centering/01-내 덱/05-스톰에메랄다/001-back.jpg",
+         "measured": "2026-11-22"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 50.5 — Pristine 10 기준 50까지 0.5%p 차이"
+          ]
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Gem Mint 10",
+          "limited_by": "back lr",
+          "verified": true,
+          "near_boundary": []
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": [
+           "front tb 50.5 — 10 기준 50까지 0.5%p 차이"
+          ]
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": {
+        "front": {
+         "findings": [],
+         "suspects": [
+          {
+           "id": "R1",
+           "kind": "reflection",
+           "side": "br",
+           "x": 98.05,
+           "y": 98.66,
+           "r": 3.45,
+           "text": "오른쪽 아래 모서리: 배경 천의 결이 카드 가장자리에 붙어 잡혀서 모양을 판정할 수 없어요. 무늬 없는 천 위에서 다시 찍거나 루페로 확인하세요"
+          }
+         ],
+         "notes": [
+          "앞면은 모서리 모양만 봐요. 노란·은색 테두리는 흰 점과 대비가 약해 옆면 검사를 하지 않아요"
+         ],
+         "warnings": [],
+         "checked": "2026-11-22"
+        }
+       },
+       "authentic": {
+        "analyzed": "2026-12-09",
+        "baseline": 17,
+        "flags": 0,
+        "level": "ok",
+        "checks": [
+         {
+          "key": "back_art",
+          "label": "뒷면 그림 일치도",
+          "value": 0.955,
+          "lo": 0.923,
+          "hi": null,
+          "median": 0.973,
+          "ok": true,
+          "base": "deck",
+          "text": "96% (기준 92% 이상)"
+         },
+         {
+          "key": "back_hue",
+          "label": "뒷면 파란색",
+          "value": 290.4,
+          "lo": 284.47,
+          "hi": 296.33,
+          "median": 290.4,
+          "ok": true,
+          "base": "deck",
+          "text": "색상 290° (기준 284~296°)"
+         },
+         {
+          "key": "back_lr",
+          "label": "뒷면 테두리 폭(좌+우)",
+          "value": 6.23,
+          "lo": 5.68,
+          "hi": 6.58,
+          "median": 6.13,
+          "ok": true,
+          "base": "deck",
+          "text": "6.23mm (기준 5.68~6.58mm)"
+         },
+         {
+          "key": "back_tb",
+          "label": "뒷면 테두리 폭(상+하)",
+          "value": 6.76,
+          "lo": 6.25,
+          "hi": 7.45,
+          "median": 6.85,
+          "ok": true,
+          "base": "deck",
+          "text": "6.76mm (기준 6.25~7.45mm)"
+         }
+        ]
+       },
+       "thumb": {
+        "front": "thumbs/01-내 덱/05-스톰에메랄다/001-그란돈 AR 084-front.jpg",
+        "back": "thumbs/01-내 덱/05-스톰에메랄다/001-그란돈 AR 084-back.jpg"
+       }
+      },
+      {
+       "no": 2,
+       "name": "그란돈 AR 084",
+       "front": "cards/01-내 덱/05-스톰에메랄다/002-그란돈 AR 084-front.jpg",
+       "back": "cards/01-내 덱/05-스톰에메랄다/002-그란돈 AR 084-back.jpg",
+       "order": 4,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "48.7/51.3 (좌/우)",
+         "tb_text": "51.9/48.1 (상/하)",
+         "ratio_lr": 51.3,
+         "ratio_tb": 51.9,
+         "border_mm": {
+          "left": 2.45,
+          "top": 2.55,
+          "right": 2.58,
+          "bottom": 2.37
+         },
+         "confidence": "high",
+         "source": "auto",
+         "outline": "corners-hint",
+         "overlay": "centering/01-내 덱/05-스톰에메랄다/002-front.jpg",
+         "measured": "2026-11-22"
+        },
+        "back": {
+         "lr_text": "48.4/51.6 (좌/우)",
+         "tb_text": "50.9/49.1 (상/하)",
+         "ratio_lr": 51.6,
+         "ratio_tb": 50.9,
+         "border_mm": {
+          "left": 2.96,
+          "top": 3.43,
+          "right": 3.15,
+          "bottom": 3.31
+         },
+         "confidence": "medium",
+         "source": "auto",
+         "outline": "corners-hint",
+         "overlay": "centering/01-내 덱/05-스톰에메랄다/002-back.jpg",
+         "measured": "2026-11-22"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 51.9 — Pristine 10 기준 51까지 0.9%p 차이"
+          ]
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": {
+        "front": {
+         "findings": [],
+         "suspects": [
+          {
+           "id": "R1",
+           "kind": "reflection",
+           "side": "tr",
+           "x": 98.11,
+           "y": 1.32,
+           "r": 3.48,
+           "text": "오른쪽 위 모서리: 배경 천의 결이 카드 가장자리에 붙어 잡혀서 모양을 판정할 수 없어요. 무늬 없는 천 위에서 다시 찍거나 루페로 확인하세요"
+          },
+          {
+           "id": "R2",
+           "kind": "reflection",
+           "side": "br",
+           "x": 98.03,
+           "y": 98.62,
+           "r": 3.48,
+           "text": "오른쪽 아래 모서리: 배경 천의 결이 카드 가장자리에 붙어 잡혀서 모양을 판정할 수 없어요. 무늬 없는 천 위에서 다시 찍거나 루페로 확인하세요"
+          }
+         ],
+         "notes": [
+          "앞면은 모서리 모양만 봐요. 노란·은색 테두리는 흰 점과 대비가 약해 옆면 검사를 하지 않아요"
+         ],
+         "warnings": [],
+         "checked": "2026-11-22"
+        },
+        "back": {
+         "findings": [
+          {
+           "id": 1,
+           "kind": "corner_chip",
+           "side": "br",
+           "x": 99.16,
+           "y": 97.47,
+           "r": 2.05,
+           "text": "오른쪽 아래 모서리: 둥근 선보다 깎이거나 눌린 자리, 깊이 0.49mm"
+          },
+          {
+           "id": 2,
+           "kind": "corner_whitening",
+           "side": "bl",
+           "x": 1.07,
+           "y": 98.26,
+           "r": 3.09,
+           "text": "왼쪽 아래 모서리 끝 흰 점, 넓이 0.04mm²"
+          },
+          {
+           "id": 3,
+           "kind": "border_spot",
+           "side": "top",
+           "x": 83.23,
+           "y": 1.14,
+           "r": 1.59,
+           "text": "위쪽 테두리, 왼쪽에서 52.4mm, 가장자리에서 1.0mm 안쪽: 흰 점, 크기 0.11mm. 인쇄 점이나 찍힘일 수 있고, 먼지라면 불어 내고 다시 찍으면 사라져요"
+          },
+          {
+           "id": 4,
+           "kind": "edge_whitening",
+           "side": "bottom",
+           "x": 8.19,
+           "y": 99.91,
+           "r": 1.57,
+           "text": "아래쪽 옆면, 왼쪽에서 5.2mm: 흰 점, 길이 0.1mm, 안쪽으로 0.11mm"
+          },
+          {
+           "id": 5,
+           "kind": "edge_whitening",
+           "side": "left",
+           "x": 0.09,
+           "y": 19.66,
+           "r": 1.57,
+           "text": "왼쪽 옆면, 위에서 17.3mm: 흰 점, 길이 0.3mm, 안쪽으로 0.11mm"
+          }
+         ],
+         "suspects": [
+          {
+           "id": "R1",
+           "kind": "reflection",
+           "side": "tr",
+           "x": 98.12,
+           "y": 1.29,
+           "r": 3.63,
+           "text": "오른쪽 위 모서리: 끝에 흰 부분(0.33mm²)이 있지만 모서리 테두리 전체가 밝게 찍혔어요(100%). 조명 반사일 가능성이 커요. 조명 방향을 바꿔 다시 찍어 확인하세요"
+          },
+          {
+           "id": "R2",
+           "kind": "reflection",
+           "side": "br",
+           "x": 98.66,
+           "y": 98.58,
+           "r": 3.5,
+           "text": "오른쪽 아래 모서리: 끝에 흰 부분(0.07mm²)이 있지만 모서리 테두리 전체가 밝게 찍혔어요(85%). 조명 반사일 가능성이 커요. 조명 방향을 바꿔 다시 찍어 확인하세요"
+          },
+          {
+           "id": "R3",
+           "kind": "reflection",
+           "side": "top",
+           "x": 49.98,
+           "y": 0.0,
+           "r": 8.65,
+           "text": "위쪽 옆면: 잘린 면 전체가 빛을 받아 밝게 찍혀서 흰 점을 가려낼 수 없어요. 조명을 반대쪽에서 비추고 다시 찍으면 확인할 수 있어요"
+          },
+          {
+           "id": "R4",
+           "kind": "reflection",
+           "side": "right",
+           "x": 99.96,
+           "y": 50.0,
+           "r": 11.95,
+           "text": "오른쪽 옆면: 잘린 면 전체가 빛을 받아 밝게 찍혀서 흰 점을 가려낼 수 없어요. 조명을 반대쪽에서 비추고 다시 찍으면 확인할 수 있어요"
+          },
+          {
+           "id": "R5",
+           "kind": "reflection",
+           "side": "right",
+           "x": 97.6,
+           "y": 78.16,
+           "r": 22.38,
+           "text": "오른쪽 옆면, 위에서 68.8mm 근처 27mm 구간: 테두리가 넓게 밝게 찍혔어요(조명 반사). 여기서는 흰 점이 가려지거나 반대로 흰 점처럼 보일 수 있어서, 조명 방향을 바꿔 다시 찍어 확인하세요"
+          },
+          {
+           "id": "R6",
+           "kind": "reflection",
+           "side": "bottom",
+           "x": 93.26,
+           "y": 99.88,
+           "r": 1.57,
+           "text": "아래쪽 옆면, 왼쪽에서 58.8mm: 흰 부분이 카드 밖까지 이어져요. 천 보풀이나 먼지가 가장자리에 걸친 것일 수 있어요. 털어 내고 다시 찍어 확인하세요"
+          }
+         ],
+         "notes": [
+          "가장자리 0.1mm 안쪽에만 걸친 아주 얇은 밝은 점 18곳은 뺐어요. 잘린 면의 반사나 천 보풀과 구분이 안 되는 크기예요. 루페로 직접 보면 확인할 수 있어요"
+         ],
+         "warnings": [],
+         "checked": "2026-11-22"
+        }
+       },
+       "authentic": {
+        "analyzed": "2026-12-09",
+        "baseline": 17,
+        "flags": 0,
+        "level": "ok",
+        "checks": [
+         {
+          "key": "back_art",
+          "label": "뒷면 그림 일치도",
+          "value": 0.973,
+          "lo": 0.898,
+          "hi": null,
+          "median": 0.969,
+          "ok": true,
+          "base": "deck",
+          "text": "97% (기준 90% 이상)"
+         },
+         {
+          "key": "back_hue",
+          "label": "뒷면 파란색",
+          "value": 289.4,
+          "lo": 284.47,
+          "hi": 296.33,
+          "median": 290.4,
+          "ok": true,
+          "base": "deck",
+          "text": "색상 289° (기준 284~296°)"
+         },
+         {
+          "key": "back_lr",
+          "label": "뒷면 테두리 폭(좌+우)",
+          "value": 6.11,
+          "lo": 5.71,
+          "hi": 6.61,
+          "median": 6.16,
+          "ok": true,
+          "base": "deck",
+          "text": "6.11mm (기준 5.71~6.61mm)"
+         },
+         {
+          "key": "back_tb",
+          "label": "뒷면 테두리 폭(상+하)",
+          "value": 6.74,
+          "lo": 6.25,
+          "hi": 7.45,
+          "median": 6.85,
+          "ok": true,
+          "base": "deck",
+          "text": "6.74mm (기준 6.25~7.45mm)"
+         }
+        ]
+       },
+       "thumb": {
+        "front": "thumbs/01-내 덱/05-스톰에메랄다/002-그란돈 AR 084-front.jpg",
+        "back": "thumbs/01-내 덱/05-스톰에메랄다/002-그란돈 AR 084-back.jpg"
+       }
+      },
+      {
        "no": 5,
        "name": "파비코리 AR 087",
        "front": "cards/01-내 덱/05-스톰에메랄다/005-파비코리 AR 087-front.jpg",
        "back": "cards/01-내 덱/05-스톰에메랄다/005-파비코리 AR 087-back.jpg",
+       "order": 5,
        "rarity": "AR",
        "kind": "pokemon",
        "reprint": false,
@@ -4143,7 +4160,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-08",
+        "analyzed": "2026-12-09",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -4204,6 +4221,7 @@ window.CARD_DATA = {
        "name": "라이코ex SR 092",
        "front": "cards/01-내 덱/05-스톰에메랄다/006-라이코ex SR 092-front.jpg",
        "back": null,
+       "order": 6,
        "rarity": "SR",
        "kind": "ex",
        "reprint": false,
@@ -4316,6 +4334,7 @@ window.CARD_DATA = {
        "name": "모험 랜턴 SR 097",
        "front": "cards/01-내 덱/05-스톰에메랄다/007-모험 랜턴 SR 097-front.jpg",
        "back": null,
+       "order": 7,
        "rarity": "SR",
        "kind": "trainer",
        "reprint": false,
@@ -4429,10 +4448,513 @@ window.CARD_DATA = {
      "name": "크림슨헤이즈",
      "cards": [
       {
-       "no": 1,
-       "name": "이브이 AR",
-       "front": "cards/01-내 덱/06-크림슨헤이즈/001-이브이 AR-front.jpg",
+       "no": 4,
+       "name": "쁘사이저 AR 067",
+       "front": "cards/01-내 덱/06-크림슨헤이즈/004-쁘사이저 AR 067-front.jpg",
        "back": null,
+       "order": 1,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": null,
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/06-크림슨헤이즈/004-쁘사이저 AR 067-front.jpg"
+       }
+      },
+      {
+       "no": 9,
+       "name": "차데스 AR 068",
+       "front": "cards/01-내 덱/06-크림슨헤이즈/009-차데스 AR 068-front.jpg",
+       "back": null,
+       "order": 2,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "47.7/52.3 (좌/우)",
+         "tb_text": "52.7/47.3 (상/하)",
+         "ratio_lr": 52.3,
+         "ratio_tb": 52.7,
+         "border_mm": {
+          "left": 2.35,
+          "top": 2.53,
+          "right": 2.58,
+          "bottom": 2.27
+         },
+         "confidence": "medium",
+         "source": "auto",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.25,
+            "b_mm": 2.56,
+            "pct": 46.8
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.4,
+            "b_mm": 2.58,
+            "pct": 48.2
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.28,
+            "b_mm": 2.51,
+            "pct": 47.7
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 2.74,
+            "b_mm": 2.42,
+            "pct": 53.1
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.47,
+            "b_mm": 2.24,
+            "pct": 52.5
+           },
+           {
+            "at": "right",
+            "a_mm": 2.63,
+            "b_mm": 2.45,
+            "pct": 51.8
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/06-크림슨헤이즈/009-front.jpg",
+         "measured": "2026-12-09"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/06-크림슨헤이즈/009-차데스 AR 068-front.jpg"
+       }
+      },
+      {
+       "no": 11,
+       "name": "피오네 AR 071",
+       "front": "cards/01-내 덱/06-크림슨헤이즈/011-피오네 AR 071-front.jpg",
+       "back": null,
+       "order": 3,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "47.7/52.3 (좌/우)",
+         "tb_text": "51.8/48.2 (상/하)",
+         "ratio_lr": 52.3,
+         "ratio_tb": 51.8,
+         "border_mm": {
+          "left": 2.34,
+          "top": 2.49,
+          "right": 2.57,
+          "bottom": 2.31
+         },
+         "confidence": "high",
+         "source": "auto",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.21,
+            "b_mm": 2.59,
+            "pct": 46.0
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.39,
+            "b_mm": 2.57,
+            "pct": 48.2
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.21,
+            "b_mm": 2.34,
+            "pct": 48.6
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 2.51,
+            "b_mm": 2.34,
+            "pct": 51.7
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.49,
+            "b_mm": 2.31,
+            "pct": 51.8
+           },
+           {
+            "at": "right",
+            "a_mm": 2.47,
+            "b_mm": 2.37,
+            "pct": 51.0
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/06-크림슨헤이즈/011-front.jpg",
+         "measured": "2026-12-09"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Gem Mint 10",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": []
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front lr",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/06-크림슨헤이즈/011-피오네 AR 071-front.jpg"
+       }
+      },
+      {
+       "no": 3,
+       "name": "러브로스 AR 074",
+       "front": "cards/01-내 덱/06-크림슨헤이즈/003-러브로스 AR 074-front.jpg",
+       "back": null,
+       "order": 4,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": null,
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/06-크림슨헤이즈/003-러브로스 AR 074-front.jpg"
+       }
+      },
+      {
+       "no": 8,
+       "name": "러브로스 AR 074",
+       "front": "cards/01-내 덱/06-크림슨헤이즈/008-러브로스 AR 074-front.jpg",
+       "back": null,
+       "order": 5,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "52.5/47.5 (좌/우)",
+         "tb_text": "49.1/50.9 (상/하)",
+         "ratio_lr": 52.5,
+         "ratio_tb": 50.9,
+         "border_mm": {
+          "left": 2.61,
+          "top": 2.45,
+          "right": 2.37,
+          "bottom": 2.55
+         },
+         "confidence": "medium",
+         "source": "auto",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.44,
+            "b_mm": 2.07,
+            "pct": 54.1
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.64,
+            "b_mm": 2.46,
+            "pct": 51.8
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.04,
+            "b_mm": 2.14,
+            "pct": 48.8
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 2.35,
+            "b_mm": 2.52,
+            "pct": 48.2
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.46,
+            "b_mm": 2.54,
+            "pct": 49.2
+           },
+           {
+            "at": "right",
+            "a_mm": 2.42,
+            "b_mm": 2.55,
+            "pct": 48.7
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/06-크림슨헤이즈/008-front.jpg",
+         "measured": "2026-12-09"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Gem Mint 10",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": []
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front lr",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/06-크림슨헤이즈/008-러브로스 AR 074-front.jpg"
+       }
+      },
+      {
+       "no": 6,
+       "name": "히스이 가디 AR 075",
+       "front": "cards/01-내 덱/06-크림슨헤이즈/006-히스이 가디 AR 075-front.jpg",
+       "back": null,
+       "order": 6,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": null,
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/06-크림슨헤이즈/006-히스이 가디 AR 075-front.jpg"
+       }
+      },
+      {
+       "no": 10,
+       "name": "대코파스 AR 076",
+       "front": "cards/01-내 덱/06-크림슨헤이즈/010-대코파스 AR 076-front.jpg",
+       "back": null,
+       "order": 7,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "51.3/48.7 (좌/우)",
+         "tb_text": "49.3/50.7 (상/하)",
+         "ratio_lr": 51.3,
+         "ratio_tb": 50.7,
+         "border_mm": {
+          "left": 2.56,
+          "top": 2.45,
+          "right": 2.43,
+          "bottom": 2.51
+         },
+         "confidence": "high",
+         "source": "manual-refined",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": null,
+            "b_mm": null,
+            "pct": null
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.64,
+            "b_mm": 2.49,
+            "pct": 51.5
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.2,
+            "b_mm": 2.12,
+            "pct": 50.9
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 2.43,
+            "b_mm": 2.43,
+            "pct": 50.0
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.43,
+            "b_mm": 2.52,
+            "pct": 49.2
+           },
+           {
+            "at": "right",
+            "a_mm": 2.62,
+            "b_mm": 2.52,
+            "pct": 51.0
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/06-크림슨헤이즈/010-front.jpg",
+         "measured": "2026-12-09"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Gem Mint 10",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": [
+           "front lr 51.3 — Pristine 10 기준 51까지 0.3%p 차이"
+          ]
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front lr",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/06-크림슨헤이즈/010-대코파스 AR 076-front.jpg"
+       }
+      },
+      {
+       "no": 1,
+       "name": "이브이 AR 078",
+       "front": "cards/01-내 덱/06-크림슨헤이즈/001-이브이 AR 078-front.jpg",
+       "back": null,
+       "order": 8,
        "rarity": "AR",
        "kind": "pokemon",
        "reprint": false,
@@ -4547,59 +5069,15 @@ window.CARD_DATA = {
        },
        "authentic": null,
        "thumb": {
-        "front": "thumbs/01-내 덱/06-크림슨헤이즈/001-이브이 AR-front.jpg"
-       }
-      },
-      {
-       "no": 2,
-       "name": "그우린차ex SAR",
-       "front": "cards/01-내 덱/06-크림슨헤이즈/002-그우린차ex SAR-front.jpg",
-       "back": null,
-       "rarity": "SAR",
-       "kind": "ex",
-       "reprint": false,
-       "centering": null,
-       "condition": null,
-       "authentic": null,
-       "thumb": {
-        "front": "thumbs/01-내 덱/06-크림슨헤이즈/002-그우린차ex SAR-front.jpg"
-       }
-      },
-      {
-       "no": 3,
-       "name": "러브로스 AR",
-       "front": "cards/01-내 덱/06-크림슨헤이즈/003-러브로스 AR-front.jpg",
-       "back": null,
-       "rarity": "AR",
-       "kind": "pokemon",
-       "reprint": false,
-       "centering": null,
-       "condition": null,
-       "authentic": null,
-       "thumb": {
-        "front": "thumbs/01-내 덱/06-크림슨헤이즈/003-러브로스 AR-front.jpg"
-       }
-      },
-      {
-       "no": 4,
-       "name": "쁘사이저 AR",
-       "front": "cards/01-내 덱/06-크림슨헤이즈/004-쁘사이저 AR-front.jpg",
-       "back": null,
-       "rarity": "AR",
-       "kind": "pokemon",
-       "reprint": false,
-       "centering": null,
-       "condition": null,
-       "authentic": null,
-       "thumb": {
-        "front": "thumbs/01-내 덱/06-크림슨헤이즈/004-쁘사이저 AR-front.jpg"
+        "front": "thumbs/01-내 덱/06-크림슨헤이즈/001-이브이 AR 078-front.jpg"
        }
       },
       {
        "no": 5,
-       "name": "무쇠가시ex SR",
-       "front": "cards/01-내 덱/06-크림슨헤이즈/005-무쇠가시ex SR-front.jpg",
+       "name": "무쇠가시ex SR 081",
+       "front": "cards/01-내 덱/06-크림슨헤이즈/005-무쇠가시ex SR 081-front.jpg",
        "back": null,
+       "order": 9,
        "rarity": "SR",
        "kind": "ex",
        "reprint": false,
@@ -4607,179 +5085,77 @@ window.CARD_DATA = {
        "condition": null,
        "authentic": null,
        "thumb": {
-        "front": "thumbs/01-내 덱/06-크림슨헤이즈/005-무쇠가시ex SR-front.jpg"
+        "front": "thumbs/01-내 덱/06-크림슨헤이즈/005-무쇠가시ex SR 081-front.jpg"
        }
       },
       {
-       "no": 6,
-       "name": "히스이 가디 AR",
-       "front": "cards/01-내 덱/06-크림슨헤이즈/006-히스이 가디 AR-front.jpg",
+       "no": 12,
+       "name": "다투곰 붉은달ex SR 084",
+       "front": "cards/01-내 덱/06-크림슨헤이즈/012-다투곰 붉은달ex SR 084-front.jpg",
        "back": null,
-       "rarity": "AR",
-       "kind": "pokemon",
-       "reprint": false,
-       "centering": null,
-       "condition": null,
-       "authentic": null,
-       "thumb": {
-        "front": "thumbs/01-내 덱/06-크림슨헤이즈/006-히스이 가디 AR-front.jpg"
-       }
-      },
-      {
-       "no": 7,
-       "name": "수련의 돌봄 SR",
-       "front": "cards/01-내 덱/06-크림슨헤이즈/007-수련의 돌봄 SR-front.jpg",
-       "back": null,
+       "order": 10,
        "rarity": "SR",
-       "kind": "trainer",
+       "kind": "ex",
        "reprint": false,
        "centering": {
         "front": {
-         "lr_text": "48.7/51.3 (좌/우)",
-         "tb_text": "34.8/65.2 (상/하)",
-         "ratio_lr": 51.3,
-         "ratio_tb": 65.2,
+         "lr_text": "53.3/46.7 (좌/우)",
+         "tb_text": "53.0/47.0 (상/하)",
+         "ratio_lr": 53.3,
+         "ratio_tb": 53.0,
          "border_mm": {
-          "left": 0.99,
-          "top": 1.29,
-          "right": 1.05,
-          "bottom": 2.42
+          "left": 2.78,
+          "top": 3.15,
+          "right": 2.44,
+          "bottom": 2.8
          },
          "confidence": "medium",
          "source": "auto",
-         "outline": "auto",
+         "outline": "corners-hint",
          "points": {
           "lr": [
            {
             "at": "top",
-            "a_mm": 0.91,
-            "b_mm": 1.02,
-            "pct": 46.9
+            "a_mm": 2.54,
+            "b_mm": 2.33,
+            "pct": 52.1
            },
            {
             "at": "middle",
-            "a_mm": 0.99,
-            "b_mm": 1.06,
-            "pct": 48.4
+            "a_mm": 2.81,
+            "b_mm": 2.45,
+            "pct": 53.4
            },
            {
             "at": "bottom",
-            "a_mm": 1.03,
-            "b_mm": 0.97,
-            "pct": 51.6
+            "a_mm": 2.59,
+            "b_mm": 2.17,
+            "pct": 54.4
            }
           ],
           "tb": [
            {
             "at": "left",
-            "a_mm": 1.45,
-            "b_mm": 2.61,
-            "pct": 35.7
+            "a_mm": 3.35,
+            "b_mm": 2.86,
+            "pct": 54.0
            },
            {
             "at": "middle",
-            "a_mm": 1.24,
-            "b_mm": 2.33,
-            "pct": 34.8
+            "a_mm": 3.07,
+            "b_mm": 2.79,
+            "pct": 52.4
            },
            {
             "at": "right",
-            "a_mm": 1.51,
-            "b_mm": 2.51,
-            "pct": 37.6
+            "a_mm": 3.15,
+            "b_mm": 2.76,
+            "pct": 53.3
            }
           ]
          },
-         "overlay": "centering/01-내 덱/06-크림슨헤이즈/007-front.jpg",
-         "measured": "2026-12-08"
-        },
-        "grades": {
-         "psa": {
-          "name": "PSA",
-          "grade": "7",
-          "limited_by": "front tb",
-          "verified": true,
-          "near_boundary": [
-           "front tb 65.2 — 8 기준 65까지 0.2%p 차이"
-          ]
-         },
-         "cgc": {
-          "name": "CGC",
-          "grade": "7",
-          "limited_by": "front tb",
-          "verified": true,
-          "near_boundary": [
-           "front tb 65.2 — 8 기준 65까지 0.2%p 차이"
-          ]
-         },
-         "tag": {
-          "name": "TAG",
-          "grade": "7.5",
-          "limited_by": "front tb",
-          "verified": true,
-          "near_boundary": [
-           "front tb 65.2 — 8 기준 65까지 0.2%p 차이"
-          ]
-         },
-         "bgs": {
-          "name": "BGS (센터링 서브그레이드)",
-          "grade": "8",
-          "limited_by": "front tb",
-          "verified": false,
-          "near_boundary": [
-           "front tb 65.2 — 8.5 기준 65까지 0.2%p 차이"
-          ]
-         },
-         "brg": {
-          "name": "BRG",
-          "grade": null,
-          "limited_by": "front tb",
-          "verified": false,
-          "near_boundary": []
-         }
-        }
-       },
-       "condition": null,
-       "authentic": null,
-       "thumb": {
-        "front": "thumbs/01-내 덱/06-크림슨헤이즈/007-수련의 돌봄 SR-front.jpg"
-       }
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "친구 덱",
-   "sets": [
-    {
-     "name": "30주년 확장팩",
-     "cards": [
-      {
-       "no": 1,
-       "name": "복각 피카츄 136",
-       "front": "cards/02-친구 덱/01-30주년 확장팩/001-복각 피카츄 136-front.jpg",
-       "back": null,
-       "rarity": null,
-       "kind": "pokemon",
-       "reprint": true,
-       "centering": {
-        "front": {
-         "lr_text": "47.2/52.8 (좌/우)",
-         "tb_text": "48.4/51.6 (상/하)",
-         "ratio_lr": 52.8,
-         "ratio_tb": 51.6,
-         "border_mm": {
-          "left": 2.29,
-          "top": 2.35,
-          "right": 2.55,
-          "bottom": 2.5
-         },
-         "confidence": "medium",
-         "source": "auto",
-         "outline": "auto",
-         "overlay": "centering/02-친구 덱/01-30주년 확장팩/001-front.jpg",
-         "measured": "2026-11-21"
+         "overlay": "centering/01-내 덱/06-크림슨헤이즈/012-front.jpg",
+         "measured": "2026-12-09"
         },
         "grades": {
          "psa": {
@@ -4819,37 +5195,259 @@ window.CARD_DATA = {
          }
         }
        },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/06-크림슨헤이즈/012-다투곰 붉은달ex SR 084-front.jpg"
+       }
+      },
+      {
+       "no": 7,
+       "name": "수련의 돌봄 SR 087",
+       "front": "cards/01-내 덱/06-크림슨헤이즈/007-수련의 돌봄 SR 087-front.jpg",
+       "back": null,
+       "order": 11,
+       "rarity": "SR",
+       "kind": "trainer",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "53.4/46.6 (좌/우)",
+         "tb_text": "35.5/64.5 (상/하)",
+         "ratio_lr": 53.4,
+         "ratio_tb": 64.5,
+         "border_mm": {
+          "left": 2.69,
+          "top": 1.67,
+          "right": 2.34,
+          "bottom": 3.03
+         },
+         "confidence": "medium",
+         "source": "auto",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.65,
+            "b_mm": 2.21,
+            "pct": 54.5
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.78,
+            "b_mm": 2.39,
+            "pct": 53.8
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.56,
+            "b_mm": 2.24,
+            "pct": 53.3
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": null,
+            "b_mm": null,
+            "pct": null
+           },
+           {
+            "at": "middle",
+            "a_mm": null,
+            "b_mm": null,
+            "pct": null
+           },
+           {
+            "at": "right",
+            "a_mm": 2.89,
+            "b_mm": 3.19,
+            "pct": 47.5
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/06-크림슨헤이즈/007-front.jpg",
+         "measured": "2026-12-09"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "8",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 64.5 — 8 기준 65에 0.5%p 여유뿐"
+          ]
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "8",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 64.5 — 8 기준 65에 0.5%p 여유뿐"
+          ]
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "8",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 64.5 — 8 기준 65에 0.5%p 여유뿐"
+          ]
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "8.5",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": [
+           "front tb 64.5 — 8.5 기준 65에 0.5%p 여유뿐"
+          ]
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": null,
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
        "condition": {
         "front": {
          "findings": [
           {
            "id": 1,
            "kind": "corner_chip",
-           "side": "br",
-           "x": 90.74,
-           "y": 100.0,
-           "r": 1.65,
-           "text": "오른쪽 아래 모서리: 둥근 선보다 깎이거나 눌린 자리, 깊이 0.24mm"
+           "side": "tr",
+           "x": 98.48,
+           "y": 2.25,
+           "r": 2.61,
+           "text": "오른쪽 위 모서리: 둥근 선보다 깎이거나 눌린 자리, 깊이 0.84mm"
+          },
+          {
+           "id": 2,
+           "kind": "corner_chip",
+           "side": "tr",
+           "x": 97.78,
+           "y": 5.42,
+           "r": 6.02,
+           "text": "오른쪽 위 모서리: 둥근 선보다 깎이거나 눌린 자리, 깊이 3.00mm"
+          },
+          {
+           "id": 3,
+           "kind": "corner_chip",
+           "side": "tr",
+           "x": 99.07,
+           "y": 5.62,
+           "r": 1.75,
+           "text": "오른쪽 위 모서리: 둥근 선보다 깎이거나 눌린 자리, 깊이 0.30mm"
           }
          ],
-         "suspects": [],
+         "suspects": [
+          {
+           "id": "R1",
+           "kind": "reflection",
+           "side": "bl",
+           "x": 8.45,
+           "y": 98.6,
+           "r": 3.44,
+           "text": "왼쪽 아래 모서리: 배경 천의 결이 카드 가장자리에 붙어 잡혀서 모양을 판정할 수 없어요. 무늬 없는 천 위에서 다시 찍거나 루페로 확인하세요"
+          },
+          {
+           "id": "R2",
+           "kind": "corner_chip",
+           "side": "tl",
+           "x": 1.68,
+           "y": 1.61,
+           "r": 3.02,
+           "text": "왼쪽 위 모서리: 둥근 선보다 깎이거나 눌린 자리, 깊이 1.10mm (이 자리는 테두리가 배경과 같은 색으로 찍혀 흠인지 판정할 수 없어요. 루페로 직접 확인하세요)"
+          },
+          {
+           "id": "R3",
+           "kind": "corner_chip",
+           "side": "br",
+           "x": 99.23,
+           "y": 98.52,
+           "r": 2.13,
+           "text": "오른쪽 아래 모서리: 둥근 선보다 깎이거나 눌린 자리, 깊이 0.54mm (이 자리는 테두리가 배경과 같은 색으로 찍혀 흠인지 판정할 수 없어요. 루페로 직접 확인하세요)"
+          },
+          {
+           "id": "R4",
+           "kind": "corner_chip",
+           "side": "br",
+           "x": 95.86,
+           "y": 94.59,
+           "r": 8.09,
+           "text": "오른쪽 아래 모서리: 둥근 선보다 깎이거나 눌린 자리, 깊이 4.30mm (이 자리는 테두리가 배경과 같은 색으로 찍혀 흠인지 판정할 수 없어요. 루페로 직접 확인하세요)"
+          },
+          {
+           "id": "R5",
+           "kind": "corner_chip",
+           "side": "br",
+           "x": 91.11,
+           "y": 96.12,
+           "r": 7.13,
+           "text": "오른쪽 아래 모서리: 둥근 선보다 깎이거나 눌린 자리, 깊이 3.69mm (이 자리는 테두리가 배경과 같은 색으로 찍혀 흠인지 판정할 수 없어요. 루페로 직접 확인하세요)"
+          },
+          {
+           "id": "R6",
+           "kind": "corner_chip",
+           "side": "br",
+           "x": 99.86,
+           "y": 94.97,
+           "r": 2.1,
+           "text": "오른쪽 아래 모서리: 둥근 선보다 깎이거나 눌린 자리, 깊이 0.52mm (이 자리는 테두리가 배경과 같은 색으로 찍혀 흠인지 판정할 수 없어요. 루페로 직접 확인하세요)"
+          }
+         ],
          "notes": [
+          "아래쪽, 왼쪽 테두리가 배경과 거의 같은 색으로 찍혀(은박 반사·그림자) 카드와 배경을 색으로 구분할 수 없어요. 직접 준 꼭짓점을 믿고 감정했고, 이 변과 그 모서리에서 나온 판정은 흠이 아니라 판정 불가로 표시했어요",
           "앞면은 모서리 모양만 봐요. 노란·은색 테두리는 흰 점과 대비가 약해 옆면 검사를 하지 않아요"
          ],
          "warnings": [],
-         "checked": "2026-11-21"
+         "checked": "2026-12-09"
         }
        },
        "authentic": null,
        "thumb": {
-        "front": "thumbs/02-친구 덱/01-30주년 확장팩/001-복각 피카츄 136-front.jpg"
+        "front": "thumbs/01-내 덱/06-크림슨헤이즈/007-수련의 돌봄 SR 087-front.jpg"
        }
       },
+      {
+       "no": 2,
+       "name": "그우린차ex SAR 089",
+       "front": "cards/01-내 덱/06-크림슨헤이즈/002-그우린차ex SAR 089-front.jpg",
+       "back": null,
+       "order": 12,
+       "rarity": "SAR",
+       "kind": "ex",
+       "reprint": false,
+       "centering": null,
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/06-크림슨헤이즈/002-그우린차ex SAR 089-front.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "친구 덱",
+   "sets": [
+    {
+     "name": "30주년 확장팩",
+     "cards": [
       {
        "no": 2,
        "name": "뮤ex SAR 129",
        "front": "cards/02-친구 덱/01-30주년 확장팩/002-뮤ex SAR 129-front.jpg",
        "back": null,
+       "order": 1,
        "rarity": "SAR",
        "kind": "ex",
        "reprint": false,
@@ -4936,10 +5534,102 @@ window.CARD_DATA = {
        }
       },
       {
+       "no": 1,
+       "name": "복각 피카츄 136",
+       "front": "cards/02-친구 덱/01-30주년 확장팩/001-복각 피카츄 136-front.jpg",
+       "back": null,
+       "order": 2,
+       "rarity": null,
+       "kind": "pokemon",
+       "reprint": true,
+       "centering": {
+        "front": {
+         "lr_text": "47.2/52.8 (좌/우)",
+         "tb_text": "48.4/51.6 (상/하)",
+         "ratio_lr": 52.8,
+         "ratio_tb": 51.6,
+         "border_mm": {
+          "left": 2.29,
+          "top": 2.35,
+          "right": 2.55,
+          "bottom": 2.5
+         },
+         "confidence": "medium",
+         "source": "auto",
+         "outline": "auto",
+         "overlay": "centering/02-친구 덱/01-30주년 확장팩/001-front.jpg",
+         "measured": "2026-11-21"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Gem Mint 10",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": []
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front lr",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": {
+        "front": {
+         "findings": [
+          {
+           "id": 1,
+           "kind": "corner_chip",
+           "side": "br",
+           "x": 90.74,
+           "y": 100.0,
+           "r": 1.65,
+           "text": "오른쪽 아래 모서리: 둥근 선보다 깎이거나 눌린 자리, 깊이 0.24mm"
+          }
+         ],
+         "suspects": [],
+         "notes": [
+          "앞면은 모서리 모양만 봐요. 노란·은색 테두리는 흰 점과 대비가 약해 옆면 검사를 하지 않아요"
+         ],
+         "warnings": [],
+         "checked": "2026-11-21"
+        }
+       },
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/02-친구 덱/01-30주년 확장팩/001-복각 피카츄 136-front.jpg"
+       }
+      },
+      {
        "no": 3,
        "name": "복각 리자몽 137",
        "front": "cards/02-친구 덱/01-30주년 확장팩/003-복각 리자몽 137-front.jpg",
        "back": null,
+       "order": 3,
        "rarity": null,
        "kind": "pokemon",
        "reprint": true,
@@ -5015,6 +5705,7 @@ window.CARD_DATA = {
        "name": "마리의 프라이드 SR",
        "front": "cards/02-친구 덱/02-스타트덱100/001-마리의 프라이드 SR-front.jpg",
        "back": "cards/02-친구 덱/02-스타트덱100/001-마리의 프라이드 SR-back.jpg",
+       "order": 1,
        "rarity": "SR",
        "kind": "trainer",
        "reprint": false,
@@ -5101,7 +5792,7 @@ window.CARD_DATA = {
        },
        "condition": null,
        "authentic": {
-        "analyzed": "2026-12-08",
+        "analyzed": "2026-12-09",
         "baseline": 17,
         "flags": 0,
         "level": "ok",

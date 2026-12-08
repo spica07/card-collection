@@ -117,6 +117,7 @@
   // 한글·공백 파일 이름을 file://에서도 열리게
   const src = (p) => p.split("/").map(encodeURIComponent).join("/");
   const label = (c) => c.name || `${c.no}번 카드`;
+  const seq = (c) => String(c.order || c.no).padStart(3, "0");
   const keyOf = (c) => cardKey(decks[deckIdx].name, c.set, c);
   const cardUrl = (c) => location.href.split("#")[0] + "#card=" + encodeURIComponent(keyOf(c));
 
@@ -343,7 +344,7 @@
           thumb.append(badge);
         }
         const meta = el("div", "card-meta");
-        meta.append(el("span", "no", String(c.no).padStart(3, "0")), el("span", "name", label(c)));
+        meta.append(el("span", "no", seq(c)), el("span", "name", label(c)));
         btn.append(thumb, meta);
         btn.addEventListener("click", () => openViewer(idx));
         grid.append(btn);
@@ -544,7 +545,7 @@
     flip.classList.toggle("flipped", side === "back");
     const v = visible();
     const setLine = document.getElementById("viewer-set");
-    setLine.textContent = `${c.set} · ${String(c.no).padStart(3, "0")}`;
+    setLine.textContent = `${c.set} · ${seq(c)}`;
     if (v.length > 1 && v.indexOf(i) !== -1) setLine.append(el("span", "pos", `${v.indexOf(i) + 1} / ${v.length}`));
     document.getElementById("viewer-name").textContent = label(c);
     renderVerdict(c);
@@ -749,7 +750,7 @@
   }
 
   function renderInspector(c) {
-    document.getElementById("insp-set").textContent = `${c.set} · ${String(c.no).padStart(3, "0")} · 상세 감정`;
+    document.getElementById("insp-set").textContent = `${c.set} · ${seq(c)} · 상세 감정`;
     document.getElementById("insp-title").textContent = label(c);
     inspBody.replaceChildren();
     const sides = ["front", "back"].filter((w) => c.condition[w]);

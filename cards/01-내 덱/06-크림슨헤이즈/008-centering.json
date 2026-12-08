@@ -1,0 +1,98 @@
+{
+ "front": {
+  "lr_text": "52.5/47.5 (좌/우)",
+  "tb_text": "49.1/50.9 (상/하)",
+  "ratio_lr": 52.5,
+  "ratio_tb": 50.9,
+  "border_mm": {
+   "left": 2.61,
+   "top": 2.45,
+   "right": 2.37,
+   "bottom": 2.55
+  },
+  "confidence": "medium",
+  "source": "auto",
+  "outline": "corners-hint",
+  "points": {
+   "lr": [
+    {
+     "at": "top",
+     "a_mm": 2.44,
+     "b_mm": 2.07,
+     "pct": 54.1
+    },
+    {
+     "at": "middle",
+     "a_mm": 2.64,
+     "b_mm": 2.46,
+     "pct": 51.8
+    },
+    {
+     "at": "bottom",
+     "a_mm": 2.04,
+     "b_mm": 2.14,
+     "pct": 48.8
+    }
+   ],
+   "tb": [
+    {
+     "at": "left",
+     "a_mm": 2.35,
+     "b_mm": 2.52,
+     "pct": 48.2
+    },
+    {
+     "at": "middle",
+     "a_mm": 2.46,
+     "b_mm": 2.54,
+     "pct": 49.2
+    },
+    {
+     "at": "right",
+     "a_mm": 2.42,
+     "b_mm": 2.55,
+     "pct": 48.7
+    }
+   ]
+  },
+  "overlay": "centering/01-내 덱/06-크림슨헤이즈/008-front.jpg",
+  "measured": "2026-12-09"
+ },
+ "grades": {
+  "psa": {
+   "name": "PSA",
+   "grade": "10",
+   "limited_by": null,
+   "verified": true,
+   "near_boundary": []
+  },
+  "cgc": {
+   "name": "CGC",
+   "grade": "Gem Mint 10",
+   "limited_by": "front lr",
+   "verified": true,
+   "near_boundary": []
+  },
+  "tag": {
+   "name": "TAG",
+   "grade": "Gem Mint 10",
+   "limited_by": "front lr",
+   "verified": true,
+   "near_boundary": []
+  },
+  "bgs": {
+   "name": "BGS (센터링 서브그레이드)",
+   "grade": "9.5",
+   "limited_by": "front lr",
+   "verified": false,
+   "near_boundary": []
+  },
+  "brg": {
+   "name": "BRG",
+   "grade": "10",
+   "limited_by": null,
+   "verified": false,
+   "near_boundary": []
+  }
+ }
+}

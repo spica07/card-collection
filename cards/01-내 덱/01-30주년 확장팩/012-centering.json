@@ -1,0 +1,63 @@
+{
+ "front": {
+  "lr_text": "69.3/30.7 (좌/우)",
+  "tb_text": "48.7/51.3 (상/하)",
+  "ratio_lr": 69.3,
+  "ratio_tb": 51.3,
+  "border_mm": {
+   "left": 7.24,
+   "top": 3.26,
+   "right": 3.21,
+   "bottom": 3.43
+  },
+  "confidence": "medium",
+  "source": "auto",
+  "outline": "corners-hint",
+  "points": {
+   "lr": [
+    {
+     "at": "top",
+     "a_mm": 7.44,
+     "b_mm": 3.15,
+     "pct": 70.2
+    },
+    {
+     "at": "middle",
+     "a_mm": null,
+     "b_mm": null,
+     "pct": null
+    },
+    {
+     "at": "bottom",
+     "a_mm": 7.63,
+     "b_mm": 3.31,
+     "pct": 69.7
+    }
+   ],
+   "tb": [
+    {
+     "at": "left",
+     "a_mm": null,
+     "b_mm": null,
+     "pct": null
+    },
+    {
+     "at": "middle",
+     "a_mm": 3.29,
+     "b_mm": 3.46,
+     "pct": 48.8
+    },
+    {
+     "at": "right",
+     "a_mm": 3.07,
+     "b_mm": 3.35,
+     "pct": 47.8
+    }
+   ]
+  },
+  "overlay": "centering/01-내 덱/01-30주년 확장팩/012-front.jpg",
+  "measured": "2026-12-09",
+  "design_frame": true
+ },
+ "grades": null
+}

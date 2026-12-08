@@ -1,5 +1,5 @@
 window.CARD_DATA = {
- "generated": "2026-12-09 06:06",
+ "generated": "2026-12-09 06:26",
  "decks": [
   {
    "name": "내 덱",
@@ -879,11 +879,132 @@ window.CARD_DATA = {
        }
       },
       {
+       "no": 11,
+       "name": "피카츄ex SAR 127",
+       "front": "cards/01-내 덱/01-30주년 확장팩/011-피카츄ex SAR 127-front.jpg",
+       "back": null,
+       "order": 4,
+       "rarity": "SAR",
+       "kind": "ex",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "54.2/45.8 (좌/우)",
+         "tb_text": "51.1/48.9 (상/하)",
+         "ratio_lr": 54.2,
+         "ratio_tb": 51.1,
+         "border_mm": {
+          "left": 2.65,
+          "top": 2.7,
+          "right": 2.24,
+          "bottom": 2.58
+         },
+         "confidence": "high",
+         "source": "manual-refined",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.64,
+            "b_mm": 2.14,
+            "pct": 55.3
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.67,
+            "b_mm": 2.35,
+            "pct": 53.1
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.55,
+            "b_mm": 2.87,
+            "pct": 47.0
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 2.82,
+            "b_mm": 2.39,
+            "pct": 54.2
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.8,
+            "b_mm": 2.61,
+            "pct": 51.8
+           },
+           {
+            "at": "right",
+            "a_mm": 2.49,
+            "b_mm": 2.35,
+            "pct": 51.4
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/011-front.jpg",
+         "measured": "2026-12-09"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": [
+           "front lr 54.2 — 10 기준 55에 0.8%p 여유뿐"
+          ]
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": [
+           "front lr 54.2 — Gem Mint 10 기준 55에 0.8%p 여유뿐"
+          ]
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Gem Mint 10",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": [
+           "front lr 54.2 — Gem Mint 10 기준 55에 0.8%p 여유뿐"
+          ]
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front lr",
+          "verified": false,
+          "near_boundary": [
+           "front lr 54.2 — 9.5 기준 55에 0.8%p 여유뿐"
+          ]
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/011-피카츄ex SAR 127-front.jpg"
+       }
+      },
+      {
        "no": 1,
        "name": "뮤츠ex SAR 128",
        "front": "cards/01-내 덱/01-30주년 확장팩/001-뮤츠ex SAR 128-front.jpg",
        "back": "cards/01-내 덱/01-30주년 확장팩/001-뮤츠ex SAR 128-back.jpg",
-       "order": 4,
+       "order": 5,
        "rarity": "SAR",
        "kind": "ex",
        "reprint": false,
@@ -1025,11 +1146,124 @@ window.CARD_DATA = {
        }
       },
       {
+       "no": 10,
+       "name": "팬텀ex SAR 131",
+       "front": "cards/01-내 덱/01-30주년 확장팩/010-팬텀ex SAR 131-front.jpg",
+       "back": null,
+       "order": 6,
+       "rarity": "SAR",
+       "kind": "ex",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "50.6/49.4 (좌/우)",
+         "tb_text": "52.1/47.9 (상/하)",
+         "ratio_lr": 50.6,
+         "ratio_tb": 52.1,
+         "border_mm": {
+          "left": 2.58,
+          "top": 3.66,
+          "right": 2.52,
+          "bottom": 3.36
+         },
+         "confidence": "medium",
+         "source": "auto",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.25,
+            "b_mm": 2.53,
+            "pct": 47.0
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.61,
+            "b_mm": 2.62,
+            "pct": 50.0
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.54,
+            "b_mm": 2.84,
+            "pct": 47.2
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 3.92,
+            "b_mm": 2.33,
+            "pct": 62.7
+           },
+           {
+            "at": "middle",
+            "a_mm": 3.59,
+            "b_mm": 3.11,
+            "pct": 53.6
+           },
+           {
+            "at": "right",
+            "a_mm": 2.47,
+            "b_mm": 3.1,
+            "pct": 44.3
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/010-front.jpg",
+         "measured": "2026-12-09"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/010-팬텀ex SAR 131-front.jpg"
+       }
+      },
+      {
        "no": 2,
        "name": "복각 리자몽 137",
        "front": "cards/01-내 덱/01-30주년 확장팩/002-복각 리자몽 137-front.jpg",
        "back": "cards/01-내 덱/01-30주년 확장팩/002-복각 리자몽 137-back.jpg",
-       "order": 5,
+       "order": 7,
        "rarity": null,
        "kind": "pokemon",
        "reprint": true,
@@ -1176,7 +1410,7 @@ window.CARD_DATA = {
        "name": "복각 루기아 142",
        "front": "cards/01-내 덱/01-30주년 확장팩/008-복각 루기아 142-front.jpg",
        "back": "cards/01-내 덱/01-30주년 확장팩/008-복각 루기아 142-back.jpg",
-       "order": 6,
+       "order": 8,
        "rarity": null,
        "kind": "pokemon",
        "reprint": true,
@@ -1536,11 +1770,119 @@ window.CARD_DATA = {
        }
       },
       {
+       "no": 12,
+       "name": "복각 루기아 142",
+       "front": "cards/01-내 덱/01-30주년 확장팩/012-복각 루기아 142-front.jpg",
+       "back": null,
+       "order": 9,
+       "rarity": null,
+       "kind": "pokemon",
+       "reprint": true,
+       "centering": {
+        "front": {
+         "lr_text": "69.3/30.7 (좌/우)",
+         "tb_text": "48.7/51.3 (상/하)",
+         "ratio_lr": 69.3,
+         "ratio_tb": 51.3,
+         "border_mm": {
+          "left": 7.24,
+          "top": 3.26,
+          "right": 3.21,
+          "bottom": 3.43
+         },
+         "confidence": "medium",
+         "source": "auto",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 7.44,
+            "b_mm": 3.15,
+            "pct": 70.2
+           },
+           {
+            "at": "middle",
+            "a_mm": null,
+            "b_mm": null,
+            "pct": null
+           },
+           {
+            "at": "bottom",
+            "a_mm": 7.63,
+            "b_mm": 3.31,
+            "pct": 69.7
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": null,
+            "b_mm": null,
+            "pct": null
+           },
+           {
+            "at": "middle",
+            "a_mm": 3.29,
+            "b_mm": 3.46,
+            "pct": 48.8
+           },
+           {
+            "at": "right",
+            "a_mm": 3.07,
+            "b_mm": 3.35,
+            "pct": 47.8
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/012-front.jpg",
+         "measured": "2026-12-09",
+         "design_frame": true
+        },
+        "grades": null
+       },
+       "condition": {
+        "front": {
+         "findings": [],
+         "suspects": [
+          {
+           "id": "R1",
+           "kind": "reflection",
+           "side": "br",
+           "x": 97.76,
+           "y": 97.6,
+           "r": 3.51,
+           "text": "오른쪽 아래 모서리: 배경 천의 결이 카드 가장자리에 붙어 잡혀서 모양을 판정할 수 없어요. 무늬 없는 천 위에서 다시 찍거나 루페로 확인하세요"
+          },
+          {
+           "id": "R2",
+           "kind": "reflection",
+           "side": "bl",
+           "x": 8.73,
+           "y": 92.78,
+           "r": 3.51,
+           "text": "왼쪽 아래 모서리: 배경 천의 결이 카드 가장자리에 붙어 잡혀서 모양을 판정할 수 없어요. 무늬 없는 천 위에서 다시 찍거나 루페로 확인하세요"
+          }
+         ],
+         "notes": [
+          "아래쪽 테두리가 배경과 거의 같은 색으로 찍혀(은박 반사·그림자) 카드와 배경을 색으로 구분할 수 없어요. 직접 준 꼭짓점을 믿고 감정했고, 이 변과 그 모서리에서 나온 판정은 흠이 아니라 판정 불가로 표시했어요",
+          "앞면은 모서리 모양만 봐요. 노란·은색 테두리는 흰 점과 대비가 약해 옆면 검사를 하지 않아요"
+         ],
+         "warnings": [],
+         "checked": "2026-12-09"
+        }
+       },
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/012-복각 루기아 142-front.jpg"
+       }
+      },
+      {
        "no": 3,
        "name": "복각 팬텀 150",
        "front": "cards/01-내 덱/01-30주년 확장팩/003-복각 팬텀 150-front.jpg",
        "back": "cards/01-내 덱/01-30주년 확장팩/003-복각 팬텀 150-back.jpg",
-       "order": 7,
+       "order": 10,
        "rarity": null,
        "kind": "pokemon",
        "reprint": true,
@@ -1680,7 +2022,7 @@ window.CARD_DATA = {
        "name": "복각 N 153",
        "front": "cards/01-내 덱/01-30주년 확장팩/004-복각 N 153-front.jpg",
        "back": "cards/01-내 덱/01-30주년 확장팩/004-복각 N 153-back.jpg",
-       "order": 8,
+       "order": 11,
        "rarity": null,
        "kind": "trainer",
        "reprint": true,
@@ -1932,7 +2274,7 @@ window.CARD_DATA = {
        "name": "매시붕GX 159",
        "front": "cards/01-내 덱/01-30주년 확장팩/009-매시붕GX 159-front.jpg",
        "back": "cards/01-내 덱/01-30주년 확장팩/009-매시붕GX 159-back.jpg",
-       "order": 9,
+       "order": 12,
        "rarity": null,
        "kind": "pokemon",
        "reprint": false,

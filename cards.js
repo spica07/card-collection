@@ -1,5 +1,5 @@
 window.CARD_DATA = {
- "generated": "2026-12-09 07:21",
+ "generated": "2026-12-09 07:45",
  "decks": [
   {
    "name": "내 덱",
@@ -4412,13 +4412,13 @@ window.CARD_DATA = {
       },
       {
        "no": 16,
-       "name": "솔가레오GX 158",
-       "front": "cards/01-내 덱/01-30주년 확장팩/016-솔가레오GX 158-front.jpg",
+       "name": "복각 솔가레오GX 158",
+       "front": "cards/01-내 덱/01-30주년 확장팩/016-복각 솔가레오GX 158-front.jpg",
        "back": null,
        "order": 30,
        "rarity": null,
        "kind": "pokemon",
-       "reprint": false,
+       "reprint": true,
        "centering": {
         "front": {
          "lr_text": "46.9/53.1 (좌/우)",
@@ -4550,18 +4550,18 @@ window.CARD_DATA = {
        },
        "authentic": null,
        "thumb": {
-        "front": "thumbs/01-내 덱/01-30주년 확장팩/016-솔가레오GX 158-front.jpg"
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/016-복각 솔가레오GX 158-front.jpg"
        }
       },
       {
        "no": 9,
-       "name": "매시붕GX 159",
-       "front": "cards/01-내 덱/01-30주년 확장팩/009-매시붕GX 159-front.jpg",
+       "name": "복각 매시붕GX 159",
+       "front": "cards/01-내 덱/01-30주년 확장팩/009-복각 매시붕GX 159-front.jpg",
        "back": "cards/01-내 덱/01-30주년 확장팩/009-매시붕GX 159-back.jpg",
        "order": 31,
        "rarity": null,
        "kind": "pokemon",
-       "reprint": false,
+       "reprint": true,
        "centering": {
         "front": {
          "lr_text": "54.3/45.7 (좌/우)",
@@ -4906,19 +4906,19 @@ window.CARD_DATA = {
         ]
        },
        "thumb": {
-        "front": "thumbs/01-내 덱/01-30주년 확장팩/009-매시붕GX 159-front.jpg",
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/009-복각 매시붕GX 159-front.jpg",
         "back": "thumbs/01-내 덱/01-30주년 확장팩/009-매시붕GX 159-back.jpg"
        }
       },
       {
        "no": 17,
-       "name": "매시붕GX 159",
-       "front": "cards/01-내 덱/01-30주년 확장팩/017-매시붕GX 159-front.jpg",
+       "name": "복각 매시붕GX 159",
+       "front": "cards/01-내 덱/01-30주년 확장팩/017-복각 매시붕GX 159-front.jpg",
        "back": null,
        "order": 32,
        "rarity": null,
        "kind": "pokemon",
-       "reprint": false,
+       "reprint": true,
        "centering": {
         "front": {
          "lr_text": "53.6/46.4 (좌/우)",
@@ -5050,18 +5050,18 @@ window.CARD_DATA = {
        },
        "authentic": null,
        "thumb": {
-        "front": "thumbs/01-내 덱/01-30주년 확장팩/017-매시붕GX 159-front.jpg"
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/017-복각 매시붕GX 159-front.jpg"
        }
       },
       {
        "no": 18,
-       "name": "자시안V 161",
-       "front": "cards/01-내 덱/01-30주년 확장팩/018-자시안V 161-front.jpg",
+       "name": "복각 자시안V 161",
+       "front": "cards/01-내 덱/01-30주년 확장팩/018-복각 자시안V 161-front.jpg",
        "back": null,
        "order": 33,
        "rarity": null,
        "kind": "pokemon",
-       "reprint": false,
+       "reprint": true,
        "centering": {
         "front": {
          "lr_text": "53.4/46.6 (좌/우)",
@@ -5212,7 +5212,7 @@ window.CARD_DATA = {
        },
        "authentic": null,
        "thumb": {
-        "front": "thumbs/01-내 덱/01-30주년 확장팩/018-자시안V 161-front.jpg"
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/018-복각 자시안V 161-front.jpg"
        }
       }
      ]

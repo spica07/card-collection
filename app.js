@@ -97,9 +97,10 @@
     { id: "family", label: "레어도 계열", keyOf: (c) => familyOf(c.rarity),
       values: () => ["illust", "full", "normal", "none"],
       text: (k) => ({ illust: "일러스트 (AR, SAR, CHR, CSR)", full: "풀아트·골드 (SR, UR, MUR…)", normal: "일반 (RR 이하)", none: "표기 없음" })[k] },
-    { id: "rarity", label: "레어도", keyOf: (c) => c.rarity || "none", basic: true,
-      values: () => RARITY_ORDER.concat("none"),
-      text: (k) => (k === "none" ? "표기 없음" : k) },
+    // 레어도 표기가 없는 복각 카드는 '복각'으로 묶는다(30주년 복각처럼 카드에 레어도가 안 찍힌 것)
+    { id: "rarity", label: "레어도", keyOf: (c) => c.rarity || (c.reprint ? "reprint" : "none"), basic: true,
+      values: () => RARITY_ORDER.concat("reprint", "none"),
+      text: (k) => (k === "none" ? "표기 없음" : k === "reprint" ? "복각" : k) },
     { id: "kind", label: "카드 종류", keyOf: (c) => c.kind || "pokemon",
       values: () => ["ex", "pokemon", "trainer", "energy"],
       text: (k) => ({ ex: "포켓몬 ex", pokemon: "포켓몬", trainer: "트레이너스", energy: "에너지" })[k] },

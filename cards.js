@@ -1,5 +1,5 @@
 window.CARD_DATA = {
- "generated": "2026-12-09 06:31",
+ "generated": "2026-12-09 06:34",
  "decks": [
   {
    "name": "내 덱",
@@ -3116,6 +3116,311 @@ window.CARD_DATA = {
        "thumb": {
         "front": "thumbs/01-내 덱/01-30주년 확장팩/009-매시붕GX 159-front.jpg",
         "back": "thumbs/01-내 덱/01-30주년 확장팩/009-매시붕GX 159-back.jpg"
+       }
+      },
+      {
+       "no": 17,
+       "name": "매시붕GX 159",
+       "front": "cards/01-내 덱/01-30주년 확장팩/017-매시붕GX 159-front.jpg",
+       "back": null,
+       "order": 17,
+       "rarity": null,
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "53.6/46.4 (좌/우)",
+         "tb_text": "63.9/36.1 (상/하)",
+         "ratio_lr": 53.6,
+         "ratio_tb": 63.9,
+         "border_mm": {
+          "left": 1.1,
+          "top": 1.21,
+          "right": 0.95,
+          "bottom": 0.68
+         },
+         "confidence": "high",
+         "source": "auto",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 0.98,
+            "b_mm": 0.91,
+            "pct": 51.8
+           },
+           {
+            "at": "middle",
+            "a_mm": 1.14,
+            "b_mm": 0.99,
+            "pct": 53.4
+           },
+           {
+            "at": "bottom",
+            "a_mm": 1.05,
+            "b_mm": 0.82,
+            "pct": 56.4
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 1.1,
+            "b_mm": 0.56,
+            "pct": 66.0
+           },
+           {
+            "at": "middle",
+            "a_mm": 1.25,
+            "b_mm": 0.68,
+            "pct": 64.8
+           },
+           {
+            "at": "right",
+            "a_mm": 1.04,
+            "b_mm": 0.61,
+            "pct": 62.9
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/017-front.jpg",
+         "measured": "2026-12-09"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "8",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "8",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "8",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "8.5",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": null,
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": {
+        "front": {
+         "findings": [],
+         "suspects": [
+          {
+           "id": "R1",
+           "kind": "reflection",
+           "side": "br",
+           "x": 97.87,
+           "y": 96.26,
+           "r": 3.55,
+           "text": "오른쪽 아래 모서리: 배경 천의 결이 카드 가장자리에 붙어 잡혀서 모양을 판정할 수 없어요. 무늬 없는 천 위에서 다시 찍거나 루페로 확인하세요"
+          },
+          {
+           "id": "R2",
+           "kind": "reflection",
+           "side": "bl",
+           "x": 0.0,
+           "y": 95.61,
+           "r": 3.55,
+           "text": "왼쪽 아래 모서리: 배경 천의 결이 카드 가장자리에 붙어 잡혀서 모양을 판정할 수 없어요. 무늬 없는 천 위에서 다시 찍거나 루페로 확인하세요"
+          }
+         ],
+         "notes": [
+          "아래쪽 테두리가 배경과 거의 같은 색으로 찍혀(은박 반사·그림자) 카드와 배경을 색으로 구분할 수 없어요. 직접 준 꼭짓점을 믿고 감정했고, 이 변과 그 모서리에서 나온 판정은 흠이 아니라 판정 불가로 표시했어요",
+          "앞면은 모서리 모양만 봐요. 노란·은색 테두리는 흰 점과 대비가 약해 옆면 검사를 하지 않아요"
+         ],
+         "warnings": [],
+         "checked": "2026-12-09"
+        }
+       },
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/017-매시붕GX 159-front.jpg"
+       }
+      },
+      {
+       "no": 18,
+       "name": "자시안V 161",
+       "front": "cards/01-내 덱/01-30주년 확장팩/018-자시안V 161-front.jpg",
+       "back": null,
+       "order": 18,
+       "rarity": null,
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "53.4/46.6 (좌/우)",
+         "tb_text": "43.8/56.2 (상/하)",
+         "ratio_lr": 53.4,
+         "ratio_tb": 56.2,
+         "border_mm": {
+          "left": 2.59,
+          "top": 2.14,
+          "right": 2.26,
+          "bottom": 2.75
+         },
+         "confidence": "high",
+         "source": "auto",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": null,
+            "b_mm": null,
+            "pct": null
+           },
+           {
+            "at": "middle",
+            "a_mm": 3.0,
+            "b_mm": 2.31,
+            "pct": 56.4
+           },
+           {
+            "at": "bottom",
+            "a_mm": null,
+            "b_mm": null,
+            "pct": null
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": null,
+            "b_mm": null,
+            "pct": null
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.19,
+            "b_mm": 2.79,
+            "pct": 44.0
+           },
+           {
+            "at": "right",
+            "a_mm": 2.08,
+            "b_mm": 2.71,
+            "pct": 43.5
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/018-front.jpg",
+         "measured": "2026-12-09"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": {
+        "front": {
+         "findings": [
+          {
+           "id": 1,
+           "kind": "corner_chip",
+           "side": "tl",
+           "x": 9.19,
+           "y": 1.39,
+           "r": 4.3,
+           "text": "왼쪽 위 모서리: 둥근 선보다 깎이거나 눌린 자리, 깊이 1.91mm"
+          },
+          {
+           "id": 2,
+           "kind": "corner_chip",
+           "side": "tl",
+           "x": 2.4,
+           "y": 2.35,
+           "r": 6.09,
+           "text": "왼쪽 위 모서리: 둥근 선보다 깎이거나 눌린 자리, 깊이 3.04mm"
+          }
+         ],
+         "suspects": [
+          {
+           "id": "R1",
+           "kind": "reflection",
+           "side": "br",
+           "x": 97.89,
+           "y": 94.07,
+           "r": 3.45,
+           "text": "오른쪽 아래 모서리: 배경 천의 결이 카드 가장자리에 붙어 잡혀서 모양을 판정할 수 없어요. 무늬 없는 천 위에서 다시 찍거나 루페로 확인하세요"
+          },
+          {
+           "id": "R2",
+           "kind": "reflection",
+           "side": "bl",
+           "x": 0.67,
+           "y": 95.44,
+           "r": 3.45,
+           "text": "왼쪽 아래 모서리: 배경 천의 결이 카드 가장자리에 붙어 잡혀서 모양을 판정할 수 없어요. 무늬 없는 천 위에서 다시 찍거나 루페로 확인하세요"
+          }
+         ],
+         "notes": [
+          "아래쪽 테두리가 배경과 거의 같은 색으로 찍혀(은박 반사·그림자) 카드와 배경을 색으로 구분할 수 없어요. 직접 준 꼭짓점을 믿고 감정했고, 이 변과 그 모서리에서 나온 판정은 흠이 아니라 판정 불가로 표시했어요",
+          "앞면은 모서리 모양만 봐요. 노란·은색 테두리는 흰 점과 대비가 약해 옆면 검사를 하지 않아요"
+         ],
+         "warnings": [],
+         "checked": "2026-12-09"
+        }
+       },
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/018-자시안V 161-front.jpg"
        }
       }
      ]

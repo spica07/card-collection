@@ -1,0 +1,106 @@
+{
+ "front": {
+  "lr_text": "48.7/51.3 (좌/우)",
+  "tb_text": "34.8/65.2 (상/하)",
+  "ratio_lr": 51.3,
+  "ratio_tb": 65.2,
+  "border_mm": {
+   "left": 0.99,
+   "top": 1.29,
+   "right": 1.05,
+   "bottom": 2.42
+  },
+  "confidence": "medium",
+  "source": "auto",
+  "outline": "auto",
+  "points": {
+   "lr": [
+    {
+     "at": "top",
+     "a_mm": 0.91,
+     "b_mm": 1.02,
+     "pct": 46.9
+    },
+    {
+     "at": "middle",
+     "a_mm": 0.99,
+     "b_mm": 1.06,
+     "pct": 48.4
+    },
+    {
+     "at": "bottom",
+     "a_mm": 1.03,
+     "b_mm": 0.97,
+     "pct": 51.6
+    }
+   ],
+   "tb": [
+    {
+     "at": "left",
+     "a_mm": 1.45,
+     "b_mm": 2.61,
+     "pct": 35.7
+    },
+    {
+     "at": "middle",
+     "a_mm": 1.24,
+     "b_mm": 2.33,
+     "pct": 34.8
+    },
+    {
+     "at": "right",
+     "a_mm": 1.51,
+     "b_mm": 2.51,
+     "pct": 37.6
+    }
+   ]
+  },
+  "overlay": "centering/01-내 덱/06-크림슨헤이즈/007-front.jpg",
+  "measured": "2026-12-08"
+ },
+ "grades": {
+  "psa": {
+   "name": "PSA",
+   "grade": "7",
+   "limited_by": "front tb",
+   "verified": true,
+   "near_boundary": [
+    "front tb 65.2 — 8 기준 65까지 0.2%p 차이"
+   ]
+  },
+  "cgc": {
+   "name": "CGC",
+   "grade": "7",
+   "limited_by": "front tb",
+   "verified": true,
+   "near_boundary": [
+    "front tb 65.2 — 8 기준 65까지 0.2%p 차이"
+   ]
+  },
+  "tag": {
+   "name": "TAG",
+   "grade": "7.5",
+   "limited_by": "front tb",
+   "verified": true,
+   "near_boundary": [
+    "front tb 65.2 — 8 기준 65까지 0.2%p 차이"
+   ]
+  },
+  "bgs": {
+   "name": "BGS (센터링 서브그레이드)",
+   "grade": "8",
+   "limited_by": "front tb",
+   "verified": false,
+   "near_boundary": [
+    "front tb 65.2 — 8.5 기준 65까지 0.2%p 차이"
+   ]
+  },
+  "brg": {
+   "name": "BRG",
+   "grade": null,
+   "limited_by": "front tb",
+   "verified": false,
+   "near_boundary": []
+  }
+ }
+}

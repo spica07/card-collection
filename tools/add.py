@@ -13,6 +13,7 @@
 - 카드를 못 찾으면 멈춘다. --raw를 주면 자르지 않고 원본 그대로 넣는다.
 - 모서리·옆면 상세 감정도 한다(condition.py). 흠 의심·반사 의심 지점을 카드 기준 %좌표로
   cards/<세트>/<번호>-condition.json에 저장하고, 덱의 크게 보기에서 카드 위에 빨간 번호로 보여 준다.
+- 뒷면을 덱의 다른 뒷면과 비교하는 가짜 카드 점검(tools/authentic.py)을 모든 카드에 다시 돌린다.
 - 끝나면 cards.js를 다시 만든다.
 """
 from __future__ import annotations
@@ -292,6 +293,9 @@ def main(argv=None):
     for p in written:
         print(f"넣었어요: {p.relative_to(ROOT)}")
     report(written)
+    if not a.raw:
+        import authentic  # 새 뒷면이 덱 기준에 들어가므로 모든 카드를 다시 점검한다
+        authentic.run(ROOT / "cards")
     build.main()
 
 

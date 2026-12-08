@@ -1,5 +1,5 @@
 window.CARD_DATA = {
- "generated": "2026-12-06 08:48",
+ "generated": "2026-12-08 21:58",
  "decks": [
   {
    "name": "내 덱",
@@ -95,6 +95,58 @@ window.CARD_DATA = {
         }
        },
        "condition": null,
+       "authentic": {
+        "analyzed": "2026-12-08",
+        "baseline": 17,
+        "flags": 0,
+        "level": "ok",
+        "checks": [
+         {
+          "key": "back_art",
+          "label": "뒷면 그림 일치도",
+          "value": 0.982,
+          "lo": 0.904,
+          "hi": null,
+          "median": 0.969,
+          "ok": true,
+          "base": "deck",
+          "text": "98% (기준 90% 이상)"
+         },
+         {
+          "key": "back_hue",
+          "label": "뒷면 파란색",
+          "value": 289.9,
+          "lo": 284.47,
+          "hi": 296.33,
+          "median": 290.4,
+          "ok": true,
+          "base": "deck",
+          "text": "색상 290° (기준 284~296°)"
+         },
+         {
+          "key": "back_lr",
+          "label": "뒷면 테두리 폭(좌+우)",
+          "value": 6.13,
+          "lo": 5.71,
+          "hi": 6.61,
+          "median": 6.16,
+          "ok": true,
+          "base": "deck",
+          "text": "6.13mm (기준 5.71~6.61mm)"
+         },
+         {
+          "key": "back_tb",
+          "label": "뒷면 테두리 폭(상+하)",
+          "value": 6.77,
+          "lo": 6.25,
+          "hi": 7.45,
+          "median": 6.85,
+          "ok": true,
+          "base": "deck",
+          "text": "6.77mm (기준 6.25~7.45mm)"
+         }
+        ]
+       },
        "thumb": {
         "front": "thumbs/01-내 덱/01-30주년 확장팩/001-뮤츠ex SAR 128-front.jpg",
         "back": "thumbs/01-내 덱/01-30주년 확장팩/001-뮤츠ex SAR 128-back.jpg"
@@ -189,6 +241,58 @@ window.CARD_DATA = {
         }
        },
        "condition": null,
+       "authentic": {
+        "analyzed": "2026-12-08",
+        "baseline": 17,
+        "flags": 0,
+        "level": "ok",
+        "checks": [
+         {
+          "key": "back_art",
+          "label": "뒷면 그림 일치도",
+          "value": 0.976,
+          "lo": 0.898,
+          "hi": null,
+          "median": 0.969,
+          "ok": true,
+          "base": "deck",
+          "text": "98% (기준 90% 이상)"
+         },
+         {
+          "key": "back_hue",
+          "label": "뒷면 파란색",
+          "value": 289.4,
+          "lo": 284.47,
+          "hi": 296.33,
+          "median": 290.4,
+          "ok": true,
+          "base": "deck",
+          "text": "색상 289° (기준 284~296°)"
+         },
+         {
+          "key": "back_lr",
+          "label": "뒷면 테두리 폭(좌+우)",
+          "value": 6.17,
+          "lo": 5.596,
+          "hi": 6.664,
+          "median": 6.13,
+          "ok": true,
+          "base": "deck",
+          "text": "6.17mm (기준 5.60~6.66mm)"
+         },
+         {
+          "key": "back_tb",
+          "label": "뒷면 테두리 폭(상+하)",
+          "value": 6.92,
+          "lo": 6.25,
+          "hi": 7.45,
+          "median": 6.85,
+          "ok": true,
+          "base": "deck",
+          "text": "6.92mm (기준 6.25~7.45mm)"
+         }
+        ]
+       },
        "thumb": {
         "front": "thumbs/01-내 덱/01-30주년 확장팩/002-복각 리자몽 137-front.jpg",
         "back": "thumbs/01-내 덱/01-30주년 확장팩/002-복각 리자몽 137-back.jpg"
@@ -276,6 +380,58 @@ window.CARD_DATA = {
         }
        },
        "condition": null,
+       "authentic": {
+        "analyzed": "2026-12-08",
+        "baseline": 17,
+        "flags": 0,
+        "level": "ok",
+        "checks": [
+         {
+          "key": "back_art",
+          "label": "뒷면 그림 일치도",
+          "value": 0.957,
+          "lo": 0.923,
+          "hi": null,
+          "median": 0.973,
+          "ok": true,
+          "base": "deck",
+          "text": "96% (기준 92% 이상)"
+         },
+         {
+          "key": "back_hue",
+          "label": "뒷면 파란색",
+          "value": 290.9,
+          "lo": 284.47,
+          "hi": 296.33,
+          "median": 290.4,
+          "ok": true,
+          "base": "deck",
+          "text": "색상 291° (기준 284~296°)"
+         },
+         {
+          "key": "back_lr",
+          "label": "뒷면 테두리 폭(좌+우)",
+          "value": 6.13,
+          "lo": 5.71,
+          "hi": 6.61,
+          "median": 6.16,
+          "ok": true,
+          "base": "deck",
+          "text": "6.13mm (기준 5.71~6.61mm)"
+         },
+         {
+          "key": "back_tb",
+          "label": "뒷면 테두리 폭(상+하)",
+          "value": 6.92,
+          "lo": 6.25,
+          "hi": 7.45,
+          "median": 6.85,
+          "ok": true,
+          "base": "deck",
+          "text": "6.92mm (기준 6.25~7.45mm)"
+         }
+        ]
+       },
        "thumb": {
         "front": "thumbs/01-내 덱/01-30주년 확장팩/003-복각 팬텀 150-front.jpg",
         "back": "thumbs/01-내 덱/01-30주년 확장팩/003-복각 팬텀 150-back.jpg"
@@ -474,6 +630,58 @@ window.CARD_DATA = {
          "warnings": [],
          "checked": "2026-11-21"
         }
+       },
+       "authentic": {
+        "analyzed": "2026-12-08",
+        "baseline": 17,
+        "flags": 0,
+        "level": "ok",
+        "checks": [
+         {
+          "key": "back_art",
+          "label": "뒷면 그림 일치도",
+          "value": 0.98,
+          "lo": 0.898,
+          "hi": null,
+          "median": 0.969,
+          "ok": true,
+          "base": "deck",
+          "text": "98% (기준 90% 이상)"
+         },
+         {
+          "key": "back_hue",
+          "label": "뒷면 파란색",
+          "value": 290.9,
+          "lo": 284.47,
+          "hi": 296.33,
+          "median": 290.4,
+          "ok": true,
+          "base": "deck",
+          "text": "색상 291° (기준 284~296°)"
+         },
+         {
+          "key": "back_lr",
+          "label": "뒷면 테두리 폭(좌+우)",
+          "value": 6.19,
+          "lo": 5.596,
+          "hi": 6.664,
+          "median": 6.13,
+          "ok": true,
+          "base": "deck",
+          "text": "6.19mm (기준 5.60~6.66mm)"
+         },
+         {
+          "key": "back_tb",
+          "label": "뒷면 테두리 폭(상+하)",
+          "value": 6.85,
+          "lo": 6.25,
+          "hi": 7.45,
+          "median": 6.85,
+          "ok": true,
+          "base": "deck",
+          "text": "6.85mm (기준 6.25~7.45mm)"
+         }
+        ]
        },
        "thumb": {
         "front": "thumbs/01-내 덱/01-30주년 확장팩/004-복각 N 153-front.jpg",
@@ -778,6 +986,58 @@ window.CARD_DATA = {
          "checked": "2026-11-25"
         }
        },
+       "authentic": {
+        "analyzed": "2026-12-08",
+        "baseline": 17,
+        "flags": 0,
+        "level": "ok",
+        "checks": [
+         {
+          "key": "back_art",
+          "label": "뒷면 그림 일치도",
+          "value": 0.941,
+          "lo": 0.923,
+          "hi": null,
+          "median": 0.973,
+          "ok": true,
+          "base": "deck",
+          "text": "94% (기준 92% 이상)"
+         },
+         {
+          "key": "back_hue",
+          "label": "뒷면 파란색",
+          "value": 292.0,
+          "lo": 284.47,
+          "hi": 296.33,
+          "median": 290.4,
+          "ok": true,
+          "base": "deck",
+          "text": "색상 292° (기준 284~296°)"
+         },
+         {
+          "key": "back_lr",
+          "label": "뒷면 테두리 폭(좌+우)",
+          "value": 6.27,
+          "lo": 5.68,
+          "hi": 6.58,
+          "median": 6.13,
+          "ok": true,
+          "base": "deck",
+          "text": "6.27mm (기준 5.68~6.58mm)"
+         },
+         {
+          "key": "back_tb",
+          "label": "뒷면 테두리 폭(상+하)",
+          "value": 7.13,
+          "lo": 6.25,
+          "hi": 7.45,
+          "median": 6.85,
+          "ok": true,
+          "base": "deck",
+          "text": "7.13mm (기준 6.25~7.45mm)"
+         }
+        ]
+       },
        "thumb": {
         "front": "thumbs/01-내 덱/01-30주년 확장팩/005-피카츄ex SAR 127-front.jpg",
         "back": "thumbs/01-내 덱/01-30주년 확장팩/005-피카츄ex SAR 127-back.jpg"
@@ -981,6 +1241,58 @@ window.CARD_DATA = {
          "warnings": [],
          "checked": "2026-11-25"
         }
+       },
+       "authentic": {
+        "analyzed": "2026-12-08",
+        "baseline": 17,
+        "flags": 0,
+        "level": "ok",
+        "checks": [
+         {
+          "key": "back_art",
+          "label": "뒷면 그림 일치도",
+          "value": 0.938,
+          "lo": 0.923,
+          "hi": null,
+          "median": 0.973,
+          "ok": true,
+          "base": "deck",
+          "text": "94% (기준 92% 이상)"
+         },
+         {
+          "key": "back_hue",
+          "label": "뒷면 파란색",
+          "value": 291.4,
+          "lo": 284.47,
+          "hi": 296.33,
+          "median": 290.4,
+          "ok": true,
+          "base": "deck",
+          "text": "색상 291° (기준 284~296°)"
+         },
+         {
+          "key": "back_lr",
+          "label": "뒷면 테두리 폭(좌+우)",
+          "value": 6.04,
+          "lo": 5.71,
+          "hi": 6.61,
+          "median": 6.16,
+          "ok": true,
+          "base": "deck",
+          "text": "6.04mm (기준 5.71~6.61mm)"
+         },
+         {
+          "key": "back_tb",
+          "label": "뒷면 테두리 폭(상+하)",
+          "value": 7.4,
+          "lo": 6.25,
+          "hi": 7.45,
+          "median": 6.85,
+          "ok": true,
+          "base": "deck",
+          "text": "7.40mm (기준 6.25~7.45mm)"
+         }
+        ]
        },
        "thumb": {
         "front": "thumbs/01-내 덱/01-30주년 확장팩/006-피카츄ex SAR 127-front.jpg",
@@ -1186,6 +1498,58 @@ window.CARD_DATA = {
          "warnings": [],
          "checked": "2026-11-25"
         }
+       },
+       "authentic": {
+        "analyzed": "2026-12-08",
+        "baseline": 17,
+        "flags": 0,
+        "level": "ok",
+        "checks": [
+         {
+          "key": "back_art",
+          "label": "뒷면 그림 일치도",
+          "value": 0.938,
+          "lo": 0.923,
+          "hi": null,
+          "median": 0.973,
+          "ok": true,
+          "base": "deck",
+          "text": "94% (기준 92% 이상)"
+         },
+         {
+          "key": "back_hue",
+          "label": "뒷면 파란색",
+          "value": 290.2,
+          "lo": 284.47,
+          "hi": 296.33,
+          "median": 290.4,
+          "ok": true,
+          "base": "deck",
+          "text": "색상 290° (기준 284~296°)"
+         },
+         {
+          "key": "back_lr",
+          "label": "뒷면 테두리 폭(좌+우)",
+          "value": 6.09,
+          "lo": 5.71,
+          "hi": 6.61,
+          "median": 6.16,
+          "ok": true,
+          "base": "deck",
+          "text": "6.09mm (기준 5.71~6.61mm)"
+         },
+         {
+          "key": "back_tb",
+          "label": "뒷면 테두리 폭(상+하)",
+          "value": 6.94,
+          "lo": 6.25,
+          "hi": 7.45,
+          "median": 6.85,
+          "ok": true,
+          "base": "deck",
+          "text": "6.94mm (기준 6.25~7.45mm)"
+         }
+        ]
        },
        "thumb": {
         "front": "thumbs/01-내 덱/01-30주년 확장팩/007-피카츄ex SAR 127-front.jpg",
@@ -1498,6 +1862,58 @@ window.CARD_DATA = {
          "checked": "2026-11-25"
         }
        },
+       "authentic": {
+        "analyzed": "2026-12-08",
+        "baseline": 17,
+        "flags": 0,
+        "level": "ok",
+        "checks": [
+         {
+          "key": "back_art",
+          "label": "뒷면 그림 일치도",
+          "value": 0.983,
+          "lo": 0.904,
+          "hi": null,
+          "median": 0.969,
+          "ok": true,
+          "base": "deck",
+          "text": "98% (기준 90% 이상)"
+         },
+         {
+          "key": "back_hue",
+          "label": "뒷면 파란색",
+          "value": 293.9,
+          "lo": 284.47,
+          "hi": 296.33,
+          "median": 290.4,
+          "ok": true,
+          "base": "deck",
+          "text": "색상 294° (기준 284~296°)"
+         },
+         {
+          "key": "back_lr",
+          "label": "뒷면 테두리 폭(좌+우)",
+          "value": 6.16,
+          "lo": 5.596,
+          "hi": 6.664,
+          "median": 6.13,
+          "ok": true,
+          "base": "deck",
+          "text": "6.16mm (기준 5.60~6.66mm)"
+         },
+         {
+          "key": "back_tb",
+          "label": "뒷면 테두리 폭(상+하)",
+          "value": 6.89,
+          "lo": 6.25,
+          "hi": 7.45,
+          "median": 6.85,
+          "ok": true,
+          "base": "deck",
+          "text": "6.89mm (기준 6.25~7.45mm)"
+         }
+        ]
+       },
        "thumb": {
         "front": "thumbs/01-내 덱/01-30주년 확장팩/008-복각 루기아 142-front.jpg",
         "back": "thumbs/01-내 덱/01-30주년 확장팩/008-복각 루기아 142-back.jpg"
@@ -1802,6 +2218,58 @@ window.CARD_DATA = {
          "checked": "2026-11-25"
         }
        },
+       "authentic": {
+        "analyzed": "2026-12-08",
+        "baseline": 17,
+        "flags": 0,
+        "level": "ok",
+        "checks": [
+         {
+          "key": "back_art",
+          "label": "뒷면 그림 일치도",
+          "value": 0.973,
+          "lo": 0.898,
+          "hi": null,
+          "median": 0.969,
+          "ok": true,
+          "base": "deck",
+          "text": "97% (기준 90% 이상)"
+         },
+         {
+          "key": "back_hue",
+          "label": "뒷면 파란색",
+          "value": 293.0,
+          "lo": 284.47,
+          "hi": 296.33,
+          "median": 290.4,
+          "ok": true,
+          "base": "deck",
+          "text": "색상 293° (기준 284~296°)"
+         },
+         {
+          "key": "back_lr",
+          "label": "뒷면 테두리 폭(좌+우)",
+          "value": 6.0,
+          "lo": 5.71,
+          "hi": 6.61,
+          "median": 6.16,
+          "ok": true,
+          "base": "deck",
+          "text": "6.00mm (기준 5.71~6.61mm)"
+         },
+         {
+          "key": "back_tb",
+          "label": "뒷면 테두리 폭(상+하)",
+          "value": 6.57,
+          "lo": 6.25,
+          "hi": 7.45,
+          "median": 6.85,
+          "ok": true,
+          "base": "deck",
+          "text": "6.57mm (기준 6.25~7.45mm)"
+         }
+        ]
+       },
        "thumb": {
         "front": "thumbs/01-내 덱/01-30주년 확장팩/009-매시붕GX 159-front.jpg",
         "back": "thumbs/01-내 덱/01-30주년 확장팩/009-매시붕GX 159-back.jpg"
@@ -2038,6 +2506,58 @@ window.CARD_DATA = {
          "warnings": [],
          "checked": "2026-11-21"
         }
+       },
+       "authentic": {
+        "analyzed": "2026-12-08",
+        "baseline": 17,
+        "flags": 0,
+        "level": "ok",
+        "checks": [
+         {
+          "key": "back_art",
+          "label": "뒷면 그림 일치도",
+          "value": 0.979,
+          "lo": 0.898,
+          "hi": null,
+          "median": 0.969,
+          "ok": true,
+          "base": "deck",
+          "text": "98% (기준 90% 이상)"
+         },
+         {
+          "key": "back_hue",
+          "label": "뒷면 파란색",
+          "value": 292.1,
+          "lo": 284.47,
+          "hi": 296.33,
+          "median": 290.4,
+          "ok": true,
+          "base": "deck",
+          "text": "색상 292° (기준 284~296°)"
+         },
+         {
+          "key": "back_lr",
+          "label": "뒷면 테두리 폭(좌+우)",
+          "value": 6.28,
+          "lo": 5.68,
+          "hi": 6.58,
+          "median": 6.13,
+          "ok": true,
+          "base": "deck",
+          "text": "6.28mm (기준 5.68~6.58mm)"
+         },
+         {
+          "key": "back_tb",
+          "label": "뒷면 테두리 폭(상+하)",
+          "value": 6.78,
+          "lo": 6.25,
+          "hi": 7.45,
+          "median": 6.85,
+          "ok": true,
+          "base": "deck",
+          "text": "6.78mm (기준 6.25~7.45mm)"
+         }
+        ]
        },
        "thumb": {
         "front": "thumbs/01-내 덱/02-낙원드래고나/001-서퍼 SR 085-front.jpg",
@@ -2282,6 +2802,58 @@ window.CARD_DATA = {
          "checked": "2026-11-21"
         }
        },
+       "authentic": {
+        "analyzed": "2026-12-08",
+        "baseline": 17,
+        "flags": 0,
+        "level": "ok",
+        "checks": [
+         {
+          "key": "back_art",
+          "label": "뒷면 그림 일치도",
+          "value": 0.969,
+          "lo": 0.92,
+          "hi": null,
+          "median": 0.973,
+          "ok": true,
+          "base": "deck",
+          "text": "97% (기준 92% 이상)"
+         },
+         {
+          "key": "back_hue",
+          "label": "뒷면 파란색",
+          "value": 288.7,
+          "lo": 284.47,
+          "hi": 296.33,
+          "median": 290.4,
+          "ok": true,
+          "base": "deck",
+          "text": "색상 289° (기준 284~296°)"
+         },
+         {
+          "key": "back_lr",
+          "label": "뒷면 테두리 폭(좌+우)",
+          "value": 6.32,
+          "lo": 5.68,
+          "hi": 6.58,
+          "median": 6.13,
+          "ok": true,
+          "base": "deck",
+          "text": "6.32mm (기준 5.68~6.58mm)"
+         },
+         {
+          "key": "back_tb",
+          "label": "뒷면 테두리 폭(상+하)",
+          "value": 6.88,
+          "lo": 6.25,
+          "hi": 7.45,
+          "median": 6.85,
+          "ok": true,
+          "base": "deck",
+          "text": "6.88mm (기준 6.25~7.45mm)"
+         }
+        ]
+       },
        "thumb": {
         "front": "thumbs/01-내 덱/03-블랙볼트/001-몰드류ex SR 163-front.jpg",
         "back": "thumbs/01-내 덱/03-블랙볼트/001-몰드류ex SR 163-back.jpg"
@@ -2450,6 +3022,58 @@ window.CARD_DATA = {
          "checked": "2026-11-21"
         }
        },
+       "authentic": {
+        "analyzed": "2026-12-08",
+        "baseline": 17,
+        "flags": 0,
+        "level": "ok",
+        "checks": [
+         {
+          "key": "back_art",
+          "label": "뒷면 그림 일치도",
+          "value": 0.975,
+          "lo": 0.898,
+          "hi": null,
+          "median": 0.969,
+          "ok": true,
+          "base": "deck",
+          "text": "98% (기준 90% 이상)"
+         },
+         {
+          "key": "back_hue",
+          "label": "뒷면 파란색",
+          "value": 287.2,
+          "lo": 284.47,
+          "hi": 296.33,
+          "median": 290.4,
+          "ok": true,
+          "base": "deck",
+          "text": "색상 287° (기준 284~296°)"
+         },
+         {
+          "key": "back_lr",
+          "label": "뒷면 테두리 폭(좌+우)",
+          "value": 6.34,
+          "lo": 5.68,
+          "hi": 6.58,
+          "median": 6.13,
+          "ok": true,
+          "base": "deck",
+          "text": "6.34mm (기준 5.68~6.58mm)"
+         },
+         {
+          "key": "back_tb",
+          "label": "뒷면 테두리 폭(상+하)",
+          "value": 6.85,
+          "lo": 6.25,
+          "hi": 7.45,
+          "median": 6.85,
+          "ok": true,
+          "base": "deck",
+          "text": "6.85mm (기준 6.25~7.45mm)"
+         }
+        ]
+       },
        "thumb": {
         "front": "thumbs/01-내 덱/04-화이트플레어/001-엘풍ex SR 159-front.jpg",
         "back": "thumbs/01-내 덱/04-화이트플레어/001-엘풍ex SR 159-back.jpg"
@@ -2565,6 +3189,58 @@ window.CARD_DATA = {
          "warnings": [],
          "checked": "2026-11-22"
         }
+       },
+       "authentic": {
+        "analyzed": "2026-12-08",
+        "baseline": 17,
+        "flags": 0,
+        "level": "ok",
+        "checks": [
+         {
+          "key": "back_art",
+          "label": "뒷면 그림 일치도",
+          "value": 0.955,
+          "lo": 0.923,
+          "hi": null,
+          "median": 0.973,
+          "ok": true,
+          "base": "deck",
+          "text": "96% (기준 92% 이상)"
+         },
+         {
+          "key": "back_hue",
+          "label": "뒷면 파란색",
+          "value": 290.4,
+          "lo": 284.47,
+          "hi": 296.33,
+          "median": 290.4,
+          "ok": true,
+          "base": "deck",
+          "text": "색상 290° (기준 284~296°)"
+         },
+         {
+          "key": "back_lr",
+          "label": "뒷면 테두리 폭(좌+우)",
+          "value": 6.23,
+          "lo": 5.68,
+          "hi": 6.58,
+          "median": 6.13,
+          "ok": true,
+          "base": "deck",
+          "text": "6.23mm (기준 5.68~6.58mm)"
+         },
+         {
+          "key": "back_tb",
+          "label": "뒷면 테두리 폭(상+하)",
+          "value": 6.76,
+          "lo": 6.25,
+          "hi": 7.45,
+          "median": 6.85,
+          "ok": true,
+          "base": "deck",
+          "text": "6.76mm (기준 6.25~7.45mm)"
+         }
+        ]
        },
        "thumb": {
         "front": "thumbs/01-내 덱/05-스톰에메랄다/001-그란돈 AR 084-front.jpg",
@@ -2794,6 +3470,58 @@ window.CARD_DATA = {
          "checked": "2026-11-22"
         }
        },
+       "authentic": {
+        "analyzed": "2026-12-08",
+        "baseline": 17,
+        "flags": 0,
+        "level": "ok",
+        "checks": [
+         {
+          "key": "back_art",
+          "label": "뒷면 그림 일치도",
+          "value": 0.973,
+          "lo": 0.898,
+          "hi": null,
+          "median": 0.969,
+          "ok": true,
+          "base": "deck",
+          "text": "97% (기준 90% 이상)"
+         },
+         {
+          "key": "back_hue",
+          "label": "뒷면 파란색",
+          "value": 289.4,
+          "lo": 284.47,
+          "hi": 296.33,
+          "median": 290.4,
+          "ok": true,
+          "base": "deck",
+          "text": "색상 289° (기준 284~296°)"
+         },
+         {
+          "key": "back_lr",
+          "label": "뒷면 테두리 폭(좌+우)",
+          "value": 6.11,
+          "lo": 5.71,
+          "hi": 6.61,
+          "median": 6.16,
+          "ok": true,
+          "base": "deck",
+          "text": "6.11mm (기준 5.71~6.61mm)"
+         },
+         {
+          "key": "back_tb",
+          "label": "뒷면 테두리 폭(상+하)",
+          "value": 6.74,
+          "lo": 6.25,
+          "hi": 7.45,
+          "median": 6.85,
+          "ok": true,
+          "base": "deck",
+          "text": "6.74mm (기준 6.25~7.45mm)"
+         }
+        ]
+       },
        "thumb": {
         "front": "thumbs/01-내 덱/05-스톰에메랄다/002-그란돈 AR 084-front.jpg",
         "back": "thumbs/01-내 덱/05-스톰에메랄다/002-그란돈 AR 084-back.jpg"
@@ -2906,6 +3634,58 @@ window.CARD_DATA = {
          "warnings": [],
          "checked": "2026-11-22"
         }
+       },
+       "authentic": {
+        "analyzed": "2026-12-08",
+        "baseline": 17,
+        "flags": 0,
+        "level": "ok",
+        "checks": [
+         {
+          "key": "back_art",
+          "label": "뒷면 그림 일치도",
+          "value": 0.974,
+          "lo": 0.898,
+          "hi": null,
+          "median": 0.969,
+          "ok": true,
+          "base": "deck",
+          "text": "97% (기준 90% 이상)"
+         },
+         {
+          "key": "back_hue",
+          "label": "뒷면 파란색",
+          "value": 288.8,
+          "lo": 284.47,
+          "hi": 296.33,
+          "median": 290.4,
+          "ok": true,
+          "base": "deck",
+          "text": "색상 289° (기준 284~296°)"
+         },
+         {
+          "key": "back_lr",
+          "label": "뒷면 테두리 폭(좌+우)",
+          "value": 6.11,
+          "lo": 5.71,
+          "hi": 6.61,
+          "median": 6.16,
+          "ok": true,
+          "base": "deck",
+          "text": "6.11mm (기준 5.71~6.61mm)"
+         },
+         {
+          "key": "back_tb",
+          "label": "뒷면 테두리 폭(상+하)",
+          "value": 6.74,
+          "lo": 6.25,
+          "hi": 7.45,
+          "median": 6.85,
+          "ok": true,
+          "base": "deck",
+          "text": "6.74mm (기준 6.25~7.45mm)"
+         }
+        ]
        },
        "thumb": {
         "front": "thumbs/01-내 덱/05-스톰에메랄다/003-가디 AR 078-front.jpg",
@@ -3153,6 +3933,58 @@ window.CARD_DATA = {
          "checked": "2026-11-22"
         }
        },
+       "authentic": {
+        "analyzed": "2026-12-08",
+        "baseline": 17,
+        "flags": 0,
+        "level": "ok",
+        "checks": [
+         {
+          "key": "back_art",
+          "label": "뒷면 그림 일치도",
+          "value": 0.953,
+          "lo": 0.923,
+          "hi": null,
+          "median": 0.973,
+          "ok": true,
+          "base": "deck",
+          "text": "95% (기준 92% 이상)"
+         },
+         {
+          "key": "back_hue",
+          "label": "뒷면 파란색",
+          "value": 290.6,
+          "lo": 284.47,
+          "hi": 296.33,
+          "median": 290.4,
+          "ok": true,
+          "base": "deck",
+          "text": "색상 291° (기준 284~296°)"
+         },
+         {
+          "key": "back_lr",
+          "label": "뒷면 테두리 폭(좌+우)",
+          "value": 5.82,
+          "lo": 5.71,
+          "hi": 6.61,
+          "median": 6.16,
+          "ok": true,
+          "base": "deck",
+          "text": "5.82mm (기준 5.71~6.61mm)"
+         },
+         {
+          "key": "back_tb",
+          "label": "뒷면 테두리 폭(상+하)",
+          "value": 6.39,
+          "lo": 6.25,
+          "hi": 7.45,
+          "median": 6.85,
+          "ok": true,
+          "base": "deck",
+          "text": "6.39mm (기준 6.25~7.45mm)"
+         }
+        ]
+       },
        "thumb": {
         "front": "thumbs/01-내 덱/05-스톰에메랄다/004-찌르성게 AR 082-front.jpg",
         "back": "thumbs/01-내 덱/05-스톰에메랄다/004-찌르성게 AR 082-back.jpg"
@@ -3310,6 +4142,58 @@ window.CARD_DATA = {
          "checked": "2026-11-22"
         }
        },
+       "authentic": {
+        "analyzed": "2026-12-08",
+        "baseline": 17,
+        "flags": 0,
+        "level": "ok",
+        "checks": [
+         {
+          "key": "back_art",
+          "label": "뒷면 그림 일치도",
+          "value": 0.966,
+          "lo": 0.92,
+          "hi": null,
+          "median": 0.973,
+          "ok": true,
+          "base": "deck",
+          "text": "97% (기준 92% 이상)"
+         },
+         {
+          "key": "back_hue",
+          "label": "뒷면 파란색",
+          "value": 290.4,
+          "lo": 284.47,
+          "hi": 296.33,
+          "median": 290.4,
+          "ok": true,
+          "base": "deck",
+          "text": "색상 290° (기준 284~296°)"
+         },
+         {
+          "key": "back_lr",
+          "label": "뒷면 테두리 폭(좌+우)",
+          "value": 6.11,
+          "lo": 5.71,
+          "hi": 6.61,
+          "median": 6.16,
+          "ok": true,
+          "base": "deck",
+          "text": "6.11mm (기준 5.71~6.61mm)"
+         },
+         {
+          "key": "back_tb",
+          "label": "뒷면 테두리 폭(상+하)",
+          "value": 6.76,
+          "lo": 6.25,
+          "hi": 7.45,
+          "median": 6.85,
+          "ok": true,
+          "base": "deck",
+          "text": "6.76mm (기준 6.25~7.45mm)"
+         }
+        ]
+       },
        "thumb": {
         "front": "thumbs/01-내 덱/05-스톰에메랄다/005-파비코리 AR 087-front.jpg",
         "back": "thumbs/01-내 덱/05-스톰에메랄다/005-파비코리 AR 087-back.jpg"
@@ -3422,6 +4306,7 @@ window.CARD_DATA = {
         }
        },
        "condition": null,
+       "authentic": null,
        "thumb": {
         "front": "thumbs/01-내 덱/05-스톰에메랄다/006-라이코ex SR 092-front.jpg"
        }
@@ -3533,6 +4418,7 @@ window.CARD_DATA = {
         }
        },
        "condition": null,
+       "authentic": null,
        "thumb": {
         "front": "thumbs/01-내 덱/05-스톰에메랄다/007-모험 랜턴 SR 097-front.jpg"
        }
@@ -3659,6 +4545,7 @@ window.CARD_DATA = {
          "checked": "2026-12-04"
         }
        },
+       "authentic": null,
        "thumb": {
         "front": "thumbs/01-내 덱/06-크림슨헤이즈/001-이브이 AR-front.jpg"
        }
@@ -3673,6 +4560,7 @@ window.CARD_DATA = {
        "reprint": false,
        "centering": null,
        "condition": null,
+       "authentic": null,
        "thumb": {
         "front": "thumbs/01-내 덱/06-크림슨헤이즈/002-그우린차ex SAR-front.jpg"
        }
@@ -3687,6 +4575,7 @@ window.CARD_DATA = {
        "reprint": false,
        "centering": null,
        "condition": null,
+       "authentic": null,
        "thumb": {
         "front": "thumbs/01-내 덱/06-크림슨헤이즈/003-러브로스 AR-front.jpg"
        }
@@ -3701,6 +4590,7 @@ window.CARD_DATA = {
        "reprint": false,
        "centering": null,
        "condition": null,
+       "authentic": null,
        "thumb": {
         "front": "thumbs/01-내 덱/06-크림슨헤이즈/004-쁘사이저 AR-front.jpg"
        }
@@ -3715,6 +4605,7 @@ window.CARD_DATA = {
        "reprint": false,
        "centering": null,
        "condition": null,
+       "authentic": null,
        "thumb": {
         "front": "thumbs/01-내 덱/06-크림슨헤이즈/005-무쇠가시ex SR-front.jpg"
        }
@@ -3729,8 +4620,129 @@ window.CARD_DATA = {
        "reprint": false,
        "centering": null,
        "condition": null,
+       "authentic": null,
        "thumb": {
         "front": "thumbs/01-내 덱/06-크림슨헤이즈/006-히스이 가디 AR-front.jpg"
+       }
+      },
+      {
+       "no": 7,
+       "name": "수련의 돌봄 SR",
+       "front": "cards/01-내 덱/06-크림슨헤이즈/007-수련의 돌봄 SR-front.jpg",
+       "back": null,
+       "rarity": "SR",
+       "kind": "trainer",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "48.7/51.3 (좌/우)",
+         "tb_text": "34.8/65.2 (상/하)",
+         "ratio_lr": 51.3,
+         "ratio_tb": 65.2,
+         "border_mm": {
+          "left": 0.99,
+          "top": 1.29,
+          "right": 1.05,
+          "bottom": 2.42
+         },
+         "confidence": "medium",
+         "source": "auto",
+         "outline": "auto",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 0.91,
+            "b_mm": 1.02,
+            "pct": 46.9
+           },
+           {
+            "at": "middle",
+            "a_mm": 0.99,
+            "b_mm": 1.06,
+            "pct": 48.4
+           },
+           {
+            "at": "bottom",
+            "a_mm": 1.03,
+            "b_mm": 0.97,
+            "pct": 51.6
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 1.45,
+            "b_mm": 2.61,
+            "pct": 35.7
+           },
+           {
+            "at": "middle",
+            "a_mm": 1.24,
+            "b_mm": 2.33,
+            "pct": 34.8
+           },
+           {
+            "at": "right",
+            "a_mm": 1.51,
+            "b_mm": 2.51,
+            "pct": 37.6
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/06-크림슨헤이즈/007-front.jpg",
+         "measured": "2026-12-08"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "7",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 65.2 — 8 기준 65까지 0.2%p 차이"
+          ]
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "7",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 65.2 — 8 기준 65까지 0.2%p 차이"
+          ]
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "7.5",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 65.2 — 8 기준 65까지 0.2%p 차이"
+          ]
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "8",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": [
+           "front tb 65.2 — 8.5 기준 65까지 0.2%p 차이"
+          ]
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": null,
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/06-크림슨헤이즈/007-수련의 돌봄 SR-front.jpg"
        }
       }
      ]
@@ -3828,6 +4840,7 @@ window.CARD_DATA = {
          "checked": "2026-11-21"
         }
        },
+       "authentic": null,
        "thumb": {
         "front": "thumbs/02-친구 덱/01-30주년 확장팩/001-복각 피카츄 136-front.jpg"
        }
@@ -3917,6 +4930,7 @@ window.CARD_DATA = {
          "checked": "2026-11-21"
         }
        },
+       "authentic": null,
        "thumb": {
         "front": "thumbs/02-친구 덱/01-30주년 확장팩/002-뮤ex SAR 129-front.jpg"
        }
@@ -3986,6 +5000,7 @@ window.CARD_DATA = {
         }
        },
        "condition": null,
+       "authentic": null,
        "thumb": {
         "front": "thumbs/02-친구 덱/01-30주년 확장팩/003-복각 리자몽 137-front.jpg"
        }
@@ -4085,6 +5100,58 @@ window.CARD_DATA = {
         }
        },
        "condition": null,
+       "authentic": {
+        "analyzed": "2026-12-08",
+        "baseline": 17,
+        "flags": 0,
+        "level": "ok",
+        "checks": [
+         {
+          "key": "back_art",
+          "label": "뒷면 그림 일치도",
+          "value": 0.955,
+          "lo": 0.923,
+          "hi": null,
+          "median": 0.973,
+          "ok": true,
+          "base": "deck",
+          "text": "96% (기준 92% 이상)"
+         },
+         {
+          "key": "back_hue",
+          "label": "뒷면 파란색",
+          "value": 289.4,
+          "lo": 284.47,
+          "hi": 296.33,
+          "median": 290.4,
+          "ok": true,
+          "base": "deck",
+          "text": "색상 289° (기준 284~296°)"
+         },
+         {
+          "key": "back_lr",
+          "label": "뒷면 테두리 폭(좌+우)",
+          "value": 6.22,
+          "lo": 5.68,
+          "hi": 6.58,
+          "median": 6.13,
+          "ok": true,
+          "base": "deck",
+          "text": "6.22mm (기준 5.68~6.58mm)"
+         },
+         {
+          "key": "back_tb",
+          "label": "뒷면 테두리 폭(상+하)",
+          "value": 7.12,
+          "lo": 6.25,
+          "hi": 7.45,
+          "median": 6.85,
+          "ok": true,
+          "base": "deck",
+          "text": "7.12mm (기준 6.25~7.45mm)"
+         }
+        ]
+       },
        "thumb": {
         "front": "thumbs/02-친구 덱/02-스타트덱100/001-마리의 프라이드 SR-front.jpg",
         "back": "thumbs/02-친구 덱/02-스타트덱100/001-마리의 프라이드 SR-back.jpg"

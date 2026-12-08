@@ -9,7 +9,8 @@
 - 카드 이름에 SAR, SR, AR 같은 레어도 표기가 있으면 rarity로 뽑는다(덱 화면의 '카드 구분' 필터).
 - 카드 종류(kind: ex/pokemon/trainer/energy)는 <번호>-info.json이 있으면 그 값, 없으면 이름의 ex로 정한다. 이름에 '복각'이 있으면 reprint.
 - 같은 번호의 front/back(또는 앞/뒤)이 카드 한 장이 된다. 번호 순서대로 보여 준다.
-- 같은 폴더의 <번호>-centering.json(센터링 결과)과 <번호>-condition.json(모서리·옆면 상세 감정)이 있으면 카드에 붙인다.
+- 같은 폴더의 <번호>-centering.json(센터링 결과), <번호>-condition.json(모서리·옆면 상세 감정),
+  <번호>-authentic.json(가짜 카드 점검, tools/authentic.py)이 있으면 카드에 붙인다.
 - 구분 기호는 - _ 공백 아무거나. 확장자는 jpg jpeg png webp gif.
 
 - 덱 썸네일(thumbs/<덱>/<세트>/, 폭 THUMB_W)도 같이 만든다. 원본보다 새것이면 건너뛰고, 쓰지 않는 썸네일은 지운다.
@@ -105,6 +106,8 @@ def scan_sets(deck_dir: Path, deck_name: str, warnings: list):
             c["centering"] = json.loads(cj.read_text(encoding="utf-8")) if cj.exists() else None
             dj = folder / f"{c['no']:03d}-condition.json"
             c["condition"] = json.loads(dj.read_text(encoding="utf-8")) if dj.exists() else None
+            aj = folder / f"{c['no']:03d}-authentic.json"
+            c["authentic"] = json.loads(aj.read_text(encoding="utf-8")) if aj.exists() else None
         for c in cards:
             for side in ("front", "back"):
                 if not c[side]:

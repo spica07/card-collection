@@ -550,6 +550,7 @@
     renderVerdict(c);
     renderCentering(c);
     renderInspect(c);
+    renderAuthentic(c);
     prevBtn.disabled = v.indexOf(i) <= 0;
     nextBtn.disabled = v.indexOf(i) >= v.length - 1;
   }
@@ -576,6 +577,10 @@
     if (c.condition) {
       const n = ["front", "back"].reduce((s, w) => s + (c.condition[w] ? c.condition[w].findings.length : 0), 0);
       add("흠 의심", n ? `${n}곳` : "없음", n ? "bad" : "ok");
+    }
+    if (c.authentic) {
+      const n = c.authentic.flags;
+      add("가짜 의심", n ? `신호 ${n}개` : "없음", n ? "bad" : "ok");
     }
     box.hidden = !box.childElementCount;
   }
@@ -714,6 +719,33 @@
     btn.append(el("span", null, "상세 감정 보기"));
     btn.addEventListener("click", () => openInspector(c, btn));
     box.append(btn);
+  }
+
+  // 정품 점검: 뒷면을 덱의 다른 뒷면과 비교한 결과(tools/authentic.py)
+  function renderAuthentic(c) {
+    const box = document.getElementById("authentic");
+    box.replaceChildren();
+    const head = el("div", "inspect-head");
+    head.append(el("h3", null, "가짜 카드 점검 (뒷면 비교)"));
+    box.append(head);
+    const a = c.authentic;
+    if (!a) {
+      box.append(el("p", "none-line", c.back ? "아직 점검하지 않았어요. py tools/authentic.py를 돌리면 생겨요." : "뒷면 사진이 있어야 점검할 수 있어요."));
+      return;
+    }
+    const sum = el("p", "sum");
+    if (a.flags) sum.append(el("b", null, `의심 신호 ${a.flags}개`), a.level === "warn" ? " · 실물로 꼭 확인해 보세요" : " · 다시 찍어 확인해 보세요");
+    else sum.append("의심 신호 없음 · 덱의 다른 카드 뒷면과 같아요");
+    box.append(sum);
+    const ul = el("ul", "auth-list");
+    a.checks.forEach((k) => {
+      const li = el("li", k.ok ? "ok" : "bad");
+      li.append(el("span", "al", k.label), el("span", "av", k.text));
+      ul.append(li);
+    });
+    box.append(ul);
+    const base = a.checks.some((k) => k.base === "builtin") ? "미리 재 둔 정품 값" : `덱의 다른 뒷면 ${a.baseline}장`;
+    box.append(el("p", "retake", `기준: ${base}. 사진으로 보는 참고값이라 정품 확정은 아니에요. 확실히 하려면 빛에 비춰 보기, 루페로 인쇄 점 보기, 무게 재기를 해 보세요.`));
   }
 
   function renderInspector(c) {

@@ -1,0 +1,98 @@
+{
+ "front": {
+  "lr_text": "49.5/50.5 (좌/우)",
+  "tb_text": "57.6/42.4 (상/하)",
+  "ratio_lr": 50.5,
+  "ratio_tb": 57.6,
+  "border_mm": {
+   "left": 2.55,
+   "top": 2.64,
+   "right": 2.6,
+   "bottom": 1.94
+  },
+  "confidence": "medium",
+  "source": "auto",
+  "outline": "corners-hint",
+  "points": {
+   "lr": [
+    {
+     "at": "top",
+     "a_mm": 2.53,
+     "b_mm": 2.39,
+     "pct": 51.5
+    },
+    {
+     "at": "middle",
+     "a_mm": 2.55,
+     "b_mm": 2.6,
+     "pct": 49.5
+    },
+    {
+     "at": "bottom",
+     "a_mm": 2.45,
+     "b_mm": 2.68,
+     "pct": 47.7
+    }
+   ],
+   "tb": [
+    {
+     "at": "left",
+     "a_mm": 2.48,
+     "b_mm": 2.01,
+     "pct": 55.2
+    },
+    {
+     "at": "middle",
+     "a_mm": 2.68,
+     "b_mm": 1.95,
+     "pct": 57.9
+    },
+    {
+     "at": "right",
+     "a_mm": 2.91,
+     "b_mm": 2.18,
+     "pct": 57.2
+    }
+   ]
+  },
+  "overlay": "centering/01-내 덱/07-메가브레이브/002-front.jpg",
+  "measured": "2026-12-10"
+ },
+ "grades": {
+  "psa": {
+   "name": "PSA",
+   "grade": "9",
+   "limited_by": "front tb",
+   "verified": true,
+   "near_boundary": []
+  },
+  "cgc": {
+   "name": "CGC",
+   "grade": "9",
+   "limited_by": "front tb",
+   "verified": true,
+   "near_boundary": []
+  },
+  "tag": {
+   "name": "TAG",
+   "grade": "9",
+   "limited_by": "front tb",
+   "verified": true,
+   "near_boundary": []
+  },
+  "bgs": {
+   "name": "BGS (센터링 서브그레이드)",
+   "grade": "9",
+   "limited_by": "front tb",
+   "verified": false,
+   "near_boundary": []
+  },
+  "brg": {
+   "name": "BRG",
+   "grade": "10",
+   "limited_by": null,
+   "verified": false,
+   "near_boundary": []
+  }
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "front": {
+  "lr_text": "44.1/55.9 (좌/우)",
+  "tb_text": "48.0/52.0 (상/하)",
+  "ratio_lr": 55.9,
+  "ratio_tb": 52.0,
+  "border_mm": {
+   "left": 2.72,
+   "top": 2.25,
+   "right": 3.45,
+   "bottom": 2.44
+  },
+  "confidence": "high",
+  "source": "manual-refined",
+  "outline": "corners-hint",
+  "points": {
+   "lr": [
+    {
+     "at": "top",
+     "a_mm": null,
+     "b_mm": null,
+     "pct": null
+    },
+    {
+     "at": "middle",
+     "a_mm": 2.58,
+     "b_mm": 3.32,
+     "pct": 43.7
+    },
+    {
+     "at": "bottom",
+     "a_mm": 1.35,
+     "b_mm": 2.52,
+     "pct": 34.8
+    }
+   ],
+   "tb": [
+    {
+     "at": "left",
+     "a_mm": 1.98,
+     "b_mm": 2.49,
+     "pct": 44.4
+    },
+    {
+     "at": "middle",
+     "a_mm": null,
+     "b_mm": null,
+     "pct": null
+    },
+    {
+     "at": "right",
+     "a_mm": null,
+     "b_mm": null,
+     "pct": null
+    }
+   ]
+  },
+  "overlay": "centering/01-내 덱/07-메가브레이브/001-front.jpg",
+  "measured": "2026-12-10"
+ },
+ "grades": {
+  "psa": {
+   "name": "PSA",
+   "grade": "9",
+   "limited_by": "front lr",
+   "verified": true,
+   "near_boundary": [
+    "front lr 55.9 — 10 기준 55까지 0.9%p 차이"
+   ]
+  },
+  "cgc": {
+   "name": "CGC",
+   "grade": "9",
+   "limited_by": "front lr",
+   "verified": true,
+   "near_boundary": [
+    "front lr 55.9 — Gem Mint 10 기준 55까지 0.9%p 차이"
+   ]
+  },
+  "tag": {
+   "name": "TAG",
+   "grade": "9",
+   "limited_by": "front lr",
+   "verified": true,
+   "near_boundary": [
+    "front lr 55.9 — Gem Mint 10 기준 55까지 0.9%p 차이"
+   ]
+  },
+  "bgs": {
+   "name": "BGS (센터링 서브그레이드)",
+   "grade": "9",
+   "limited_by": "front lr",
+   "verified": false,
+   "near_boundary": [
+    "front lr 55.9 — 9.5 기준 55까지 0.9%p 차이"
+   ]
+  },
+  "brg": {
+   "name": "BRG",
+   "grade": "10",
+   "limited_by": null,
+   "verified": false,
+   "near_boundary": []
+  }
+ }
+}

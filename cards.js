@@ -1,5 +1,5 @@
 window.CARD_DATA = {
- "generated": "2026-12-09 07:45",
+ "generated": "2026-12-10 08:04",
  "decks": [
   {
    "name": "내 덱",
@@ -2099,7 +2099,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-09",
+        "analyzed": "2026-12-10",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -2356,7 +2356,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-09",
+        "analyzed": "2026-12-10",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -2614,7 +2614,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-09",
+        "analyzed": "2026-12-10",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -2881,7 +2881,7 @@ window.CARD_DATA = {
        },
        "condition": null,
        "authentic": {
-        "analyzed": "2026-12-09",
+        "analyzed": "2026-12-10",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -3141,7 +3141,7 @@ window.CARD_DATA = {
        },
        "condition": null,
        "authentic": {
-        "analyzed": "2026-12-09",
+        "analyzed": "2026-12-10",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -3618,7 +3618,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-09",
+        "analyzed": "2026-12-10",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -3987,7 +3987,7 @@ window.CARD_DATA = {
        },
        "condition": null,
        "authentic": {
-        "analyzed": "2026-12-09",
+        "analyzed": "2026-12-10",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -4239,7 +4239,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-09",
+        "analyzed": "2026-12-10",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -4854,7 +4854,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-09",
+        "analyzed": "2026-12-10",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -5449,7 +5449,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-09",
+        "analyzed": "2026-12-10",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -5745,7 +5745,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-09",
+        "analyzed": "2026-12-10",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -5966,7 +5966,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-09",
+        "analyzed": "2026-12-10",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -6137,7 +6137,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-09",
+        "analyzed": "2026-12-10",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -6436,7 +6436,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-09",
+        "analyzed": "2026-12-10",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -6600,7 +6600,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-09",
+        "analyzed": "2026-12-10",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -6881,7 +6881,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-09",
+        "analyzed": "2026-12-10",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -7091,7 +7091,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-09",
+        "analyzed": "2026-12-10",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -8364,6 +8364,245 @@ window.CARD_DATA = {
        }
       }
      ]
+    },
+    {
+     "name": "메가브레이브",
+     "cards": [
+      {
+       "no": 2,
+       "name": "이상해씨 AR 064",
+       "front": "cards/01-내 덱/07-메가브레이브/002-이상해씨 AR 064-front.jpg",
+       "back": null,
+       "order": 1,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "49.5/50.5 (좌/우)",
+         "tb_text": "57.6/42.4 (상/하)",
+         "ratio_lr": 50.5,
+         "ratio_tb": 57.6,
+         "border_mm": {
+          "left": 2.55,
+          "top": 2.64,
+          "right": 2.6,
+          "bottom": 1.94
+         },
+         "confidence": "medium",
+         "source": "auto",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.53,
+            "b_mm": 2.39,
+            "pct": 51.5
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.55,
+            "b_mm": 2.6,
+            "pct": 49.5
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.45,
+            "b_mm": 2.68,
+            "pct": 47.7
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 2.48,
+            "b_mm": 2.01,
+            "pct": 55.2
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.68,
+            "b_mm": 1.95,
+            "pct": 57.9
+           },
+           {
+            "at": "right",
+            "a_mm": 2.91,
+            "b_mm": 2.18,
+            "pct": 57.2
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/07-메가브레이브/002-front.jpg",
+         "measured": "2026-12-10"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/07-메가브레이브/002-이상해씨 AR 064-front.jpg"
+       }
+      },
+      {
+       "no": 1,
+       "name": "마티스의 거래 SAR 091",
+       "front": "cards/01-내 덱/07-메가브레이브/001-마티스의 거래 SAR 091-front.jpg",
+       "back": null,
+       "order": 2,
+       "rarity": "SAR",
+       "kind": "trainer",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "44.1/55.9 (좌/우)",
+         "tb_text": "48.0/52.0 (상/하)",
+         "ratio_lr": 55.9,
+         "ratio_tb": 52.0,
+         "border_mm": {
+          "left": 2.72,
+          "top": 2.25,
+          "right": 3.45,
+          "bottom": 2.44
+         },
+         "confidence": "high",
+         "source": "manual-refined",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": null,
+            "b_mm": null,
+            "pct": null
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.58,
+            "b_mm": 3.32,
+            "pct": 43.7
+           },
+           {
+            "at": "bottom",
+            "a_mm": 1.35,
+            "b_mm": 2.52,
+            "pct": 34.8
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 1.98,
+            "b_mm": 2.49,
+            "pct": 44.4
+           },
+           {
+            "at": "middle",
+            "a_mm": null,
+            "b_mm": null,
+            "pct": null
+           },
+           {
+            "at": "right",
+            "a_mm": null,
+            "b_mm": null,
+            "pct": null
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/07-메가브레이브/001-front.jpg",
+         "measured": "2026-12-10"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "9",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": [
+           "front lr 55.9 — 10 기준 55까지 0.9%p 차이"
+          ]
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "9",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": [
+           "front lr 55.9 — Gem Mint 10 기준 55까지 0.9%p 차이"
+          ]
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "9",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": [
+           "front lr 55.9 — Gem Mint 10 기준 55까지 0.9%p 차이"
+          ]
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9",
+          "limited_by": "front lr",
+          "verified": false,
+          "near_boundary": [
+           "front lr 55.9 — 9.5 기준 55까지 0.9%p 차이"
+          ]
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/07-메가브레이브/001-마티스의 거래 SAR 091-front.jpg"
+       }
+      }
+     ]
     }
    ]
   },
@@ -8723,7 +8962,7 @@ window.CARD_DATA = {
        },
        "condition": null,
        "authentic": {
-        "analyzed": "2026-12-09",
+        "analyzed": "2026-12-10",
         "baseline": 17,
         "flags": 0,
         "level": "ok",

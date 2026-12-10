@@ -1,5 +1,5 @@
 window.CARD_DATA = {
- "generated": "2026-12-11 06:06",
+ "generated": "2026-12-11 06:54",
  "decks": [
   {
    "name": "내 덱",
@@ -8608,11 +8608,384 @@ window.CARD_DATA = {
      "name": "메가심포니아",
      "cards": [
       {
+       "no": 2,
+       "name": "목도리키텔 AR 070",
+       "front": "cards/01-내 덱/08-메가심포니아/002-목도리키텔 AR 070-front.jpg",
+       "back": null,
+       "order": 1,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "47.9/52.1 (좌/우)",
+         "tb_text": "57.0/43.0 (상/하)",
+         "ratio_lr": 52.1,
+         "ratio_tb": 57.0,
+         "border_mm": {
+          "left": 2.37,
+          "top": 2.82,
+          "right": 2.57,
+          "bottom": 2.13
+         },
+         "confidence": "medium",
+         "source": "auto",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.24,
+            "b_mm": 2.39,
+            "pct": 48.4
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.45,
+            "b_mm": 2.64,
+            "pct": 48.1
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.11,
+            "b_mm": 2.33,
+            "pct": 47.5
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 2.71,
+            "b_mm": 2.11,
+            "pct": 56.2
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.83,
+            "b_mm": 2.13,
+            "pct": 57.1
+           },
+           {
+            "at": "right",
+            "a_mm": 2.81,
+            "b_mm": 2.12,
+            "pct": 57.0
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/08-메가심포니아/002-front.jpg",
+         "measured": "2026-12-11"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/08-메가심포니아/002-목도리키텔 AR 070-front.jpg"
+       }
+      },
+      {
+       "no": 3,
+       "name": "후딘 AR 071",
+       "front": "cards/01-내 덱/08-메가심포니아/003-후딘 AR 071-front.jpg",
+       "back": null,
+       "order": 2,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "47.8/52.2 (좌/우)",
+         "tb_text": "59.3/40.7 (상/하)",
+         "ratio_lr": 52.2,
+         "ratio_tb": 59.3,
+         "border_mm": {
+          "left": 2.6,
+          "top": 2.91,
+          "right": 2.84,
+          "bottom": 2.0
+         },
+         "confidence": "high",
+         "source": "auto",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.4,
+            "b_mm": 2.6,
+            "pct": 48.0
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.66,
+            "b_mm": 2.88,
+            "pct": 48.0
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.28,
+            "b_mm": 2.71,
+            "pct": 45.7
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 2.77,
+            "b_mm": 2.07,
+            "pct": 57.2
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.92,
+            "b_mm": 1.99,
+            "pct": 59.4
+           },
+           {
+            "at": "right",
+            "a_mm": 2.87,
+            "b_mm": 1.95,
+            "pct": 59.5
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/08-메가심포니아/003-front.jpg",
+         "measured": "2026-12-11"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 59.3 — 9 기준 60에 0.7%p 여유뿐"
+          ]
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 59.3 — 9 기준 60에 0.7%p 여유뿐"
+          ]
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 59.3 — 9 기준 60에 0.7%p 여유뿐"
+          ]
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": [
+           "front tb 59.3 — 9 기준 60에 0.7%p 여유뿐"
+          ]
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": [
+           "front tb 59.3 — 10 기준 60에 0.7%p 여유뿐"
+          ]
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/08-메가심포니아/003-후딘 AR 071-front.jpg"
+       }
+      },
+      {
+       "no": 5,
+       "name": "포곰곰 AR 075",
+       "front": "cards/01-내 덱/08-메가심포니아/005-포곰곰 AR 075-front.jpg",
+       "back": null,
+       "order": 3,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "49.3/50.7 (좌/우)",
+         "tb_text": "55.6/44.4 (상/하)",
+         "ratio_lr": 50.7,
+         "ratio_tb": 55.6,
+         "border_mm": {
+          "left": 2.45,
+          "top": 2.73,
+          "right": 2.52,
+          "bottom": 2.19
+         },
+         "confidence": "high",
+         "source": "auto",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.27,
+            "b_mm": 2.24,
+            "pct": 50.3
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.49,
+            "b_mm": 2.57,
+            "pct": 49.2
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.28,
+            "b_mm": 2.42,
+            "pct": 48.5
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 2.64,
+            "b_mm": 2.18,
+            "pct": 54.8
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.71,
+            "b_mm": 2.17,
+            "pct": 55.5
+           },
+           {
+            "at": "right",
+            "a_mm": 2.73,
+            "b_mm": 2.17,
+            "pct": 55.7
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/08-메가심포니아/005-front.jpg",
+         "measured": "2026-12-11"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 55.6 — 10 기준 55까지 0.6%p 차이"
+          ]
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 55.6 — Gem Mint 10 기준 55까지 0.6%p 차이"
+          ]
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 55.6 — Gem Mint 10 기준 55까지 0.6%p 차이"
+          ]
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": [
+           "front tb 55.6 — 9.5 기준 55까지 0.6%p 차이"
+          ]
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/08-메가심포니아/005-포곰곰 AR 075-front.jpg"
+       }
+      },
+      {
+       "no": 4,
+       "name": "메가라티아스ex SR 079",
+       "front": "cards/01-내 덱/08-메가심포니아/004-메가라티아스ex SR 079-front.jpg",
+       "back": null,
+       "order": 4,
+       "rarity": "SR",
+       "kind": "ex",
+       "reprint": false,
+       "centering": null,
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/08-메가심포니아/004-메가라티아스ex SR 079-front.jpg"
+       }
+      },
+      {
        "no": 1,
        "name": "이상한사탕 SR 082",
        "front": "cards/01-내 덱/08-메가심포니아/001-이상한사탕 SR 082-front.jpg",
        "back": null,
-       "order": 1,
+       "order": 5,
        "rarity": "SR",
        "kind": "trainer",
        "reprint": false,

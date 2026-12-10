@@ -1,5 +1,5 @@
 window.CARD_DATA = {
- "generated": "2026-12-10 08:04",
+ "generated": "2026-12-11 06:06",
  "decks": [
   {
    "name": "내 덱",
@@ -2099,7 +2099,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-10",
+        "analyzed": "2026-12-11",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -2356,7 +2356,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-10",
+        "analyzed": "2026-12-11",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -2614,7 +2614,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-10",
+        "analyzed": "2026-12-11",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -2881,7 +2881,7 @@ window.CARD_DATA = {
        },
        "condition": null,
        "authentic": {
-        "analyzed": "2026-12-10",
+        "analyzed": "2026-12-11",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -3141,7 +3141,7 @@ window.CARD_DATA = {
        },
        "condition": null,
        "authentic": {
-        "analyzed": "2026-12-10",
+        "analyzed": "2026-12-11",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -3618,7 +3618,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-10",
+        "analyzed": "2026-12-11",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -3987,7 +3987,7 @@ window.CARD_DATA = {
        },
        "condition": null,
        "authentic": {
-        "analyzed": "2026-12-10",
+        "analyzed": "2026-12-11",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -4239,7 +4239,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-10",
+        "analyzed": "2026-12-11",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -4854,7 +4854,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-10",
+        "analyzed": "2026-12-11",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -5449,7 +5449,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-10",
+        "analyzed": "2026-12-11",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -5745,7 +5745,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-10",
+        "analyzed": "2026-12-11",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -5966,7 +5966,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-10",
+        "analyzed": "2026-12-11",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -6137,7 +6137,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-10",
+        "analyzed": "2026-12-11",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -6436,7 +6436,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-10",
+        "analyzed": "2026-12-11",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -6600,7 +6600,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-10",
+        "analyzed": "2026-12-11",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -6881,7 +6881,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-10",
+        "analyzed": "2026-12-11",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -7091,7 +7091,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-10",
+        "analyzed": "2026-12-11",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -8603,6 +8603,124 @@ window.CARD_DATA = {
        }
       }
      ]
+    },
+    {
+     "name": "메가심포니아",
+     "cards": [
+      {
+       "no": 1,
+       "name": "이상한사탕 SR 082",
+       "front": "cards/01-내 덱/08-메가심포니아/001-이상한사탕 SR 082-front.jpg",
+       "back": null,
+       "order": 1,
+       "rarity": "SR",
+       "kind": "trainer",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "43.6/56.4 (좌/우)",
+         "tb_text": "55.1/44.9 (상/하)",
+         "ratio_lr": 56.4,
+         "ratio_tb": 55.1,
+         "border_mm": {
+          "left": 2.14,
+          "top": 2.06,
+          "right": 2.76,
+          "bottom": 1.68
+         },
+         "confidence": "high",
+         "source": "manual-refined",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.14,
+            "b_mm": 2.62,
+            "pct": 44.9
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.17,
+            "b_mm": 2.78,
+            "pct": 43.9
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.14,
+            "b_mm": 2.66,
+            "pct": 44.7
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 3.04,
+            "b_mm": 1.73,
+            "pct": 63.7
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.91,
+            "b_mm": 1.83,
+            "pct": 61.4
+           },
+           {
+            "at": "right",
+            "a_mm": 2.82,
+            "b_mm": 1.88,
+            "pct": 60.0
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/08-메가심포니아/001-front.jpg",
+         "measured": "2026-12-11"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "9",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "9",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "9",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": []
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9",
+          "limited_by": "front lr",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/08-메가심포니아/001-이상한사탕 SR 082-front.jpg"
+       }
+      }
+     ]
     }
    ]
   },
@@ -8962,7 +9080,7 @@ window.CARD_DATA = {
        },
        "condition": null,
        "authentic": {
-        "analyzed": "2026-12-10",
+        "analyzed": "2026-12-11",
         "baseline": 17,
         "flags": 0,
         "level": "ok",

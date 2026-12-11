@@ -1,5 +1,5 @@
 window.CARD_DATA = {
- "generated": "2026-12-11 06:54",
+ "generated": "2026-12-11 14:24",
  "decks": [
   {
    "name": "내 덱",
@@ -9091,6 +9091,124 @@ window.CARD_DATA = {
        "authentic": null,
        "thumb": {
         "front": "thumbs/01-내 덱/08-메가심포니아/001-이상한사탕 SR 082-front.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "name": "나이트원더러",
+     "cards": [
+      {
+       "no": 1,
+       "name": "기로치ex SR 081",
+       "front": "cards/01-내 덱/09-나이트원더러/001-기로치ex SR 081-front.jpg",
+       "back": null,
+       "order": 1,
+       "rarity": "SR",
+       "kind": "ex",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "49.3/50.7 (좌/우)",
+         "tb_text": "46.1/53.9 (상/하)",
+         "ratio_lr": 50.7,
+         "ratio_tb": 53.9,
+         "border_mm": {
+          "left": 2.44,
+          "top": 2.23,
+          "right": 2.51,
+          "bottom": 2.6
+         },
+         "confidence": "medium",
+         "source": "auto",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.1,
+            "b_mm": 2.17,
+            "pct": 49.1
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.48,
+            "b_mm": 2.57,
+            "pct": 49.1
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.17,
+            "b_mm": 2.12,
+            "pct": 50.6
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 2.15,
+            "b_mm": 2.64,
+            "pct": 44.9
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.24,
+            "b_mm": 2.54,
+            "pct": 46.9
+           },
+           {
+            "at": "right",
+            "a_mm": 2.26,
+            "b_mm": 2.34,
+            "pct": 49.1
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/09-나이트원더러/001-front.jpg",
+         "measured": "2026-12-11"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/09-나이트원더러/001-기로치ex SR 081-front.jpg"
        }
       }
      ]

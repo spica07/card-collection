@@ -53,6 +53,7 @@
     { name: "MEGA 드림 ex", count: 1, opened: 0, color: "linear-gradient(180deg,#f2d23c 50%,#222 50%)" },
     { name: "30th CELEBRATION", count: 2, opened: 0, color: "#d9a441" },
     { name: "스톰에메랄다", count: 1, opened: 1, color: "#3aa655" },
-    { name: "크림슨헤이즈", count: 1, opened: 0, color: "#8b1e3f" }
+    { name: "크림슨헤이즈", count: 1, opened: 0, color: "#8b1e3f" },
+    { name: "나이트원더러", count: 1, opened: 0, color: "#3b2a6b" }
   ];
 })();

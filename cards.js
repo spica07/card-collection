@@ -1,5 +1,5 @@
 window.CARD_DATA = {
- "generated": "2026-12-11 14:24",
+ "generated": "2026-12-13 11:24",
  "decks": [
   {
    "name": "내 덱",
@@ -2099,7 +2099,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-11",
+        "analyzed": "2026-12-13",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -2356,7 +2356,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-11",
+        "analyzed": "2026-12-13",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -2614,7 +2614,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-11",
+        "analyzed": "2026-12-13",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -2881,7 +2881,7 @@ window.CARD_DATA = {
        },
        "condition": null,
        "authentic": {
-        "analyzed": "2026-12-11",
+        "analyzed": "2026-12-13",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -3141,7 +3141,7 @@ window.CARD_DATA = {
        },
        "condition": null,
        "authentic": {
-        "analyzed": "2026-12-11",
+        "analyzed": "2026-12-13",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -3618,7 +3618,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-11",
+        "analyzed": "2026-12-13",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -3987,7 +3987,7 @@ window.CARD_DATA = {
        },
        "condition": null,
        "authentic": {
-        "analyzed": "2026-12-11",
+        "analyzed": "2026-12-13",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -4239,7 +4239,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-11",
+        "analyzed": "2026-12-13",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -4854,7 +4854,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-11",
+        "analyzed": "2026-12-13",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -5449,7 +5449,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-11",
+        "analyzed": "2026-12-13",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -5745,7 +5745,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-11",
+        "analyzed": "2026-12-13",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -5966,7 +5966,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-11",
+        "analyzed": "2026-12-13",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -6137,7 +6137,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-11",
+        "analyzed": "2026-12-13",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -6436,7 +6436,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-11",
+        "analyzed": "2026-12-13",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -6600,7 +6600,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-11",
+        "analyzed": "2026-12-13",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -6881,7 +6881,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-11",
+        "analyzed": "2026-12-13",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -7091,7 +7091,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-11",
+        "analyzed": "2026-12-13",
         "baseline": 17,
         "flags": 0,
         "level": "ok",
@@ -9212,6 +9212,124 @@ window.CARD_DATA = {
        }
       }
      ]
+    },
+    {
+     "name": "열풍의 아레나",
+     "cards": [
+      {
+       "no": 1,
+       "name": "난천의 한카리아스ex SAR 087",
+       "front": "cards/01-내 덱/10-열풍의 아레나/001-난천의 한카리아스ex SAR 087-front.jpg",
+       "back": null,
+       "order": 1,
+       "rarity": "SAR",
+       "kind": "ex",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "51.9/48.1 (좌/우)",
+         "tb_text": "56.6/43.4 (상/하)",
+         "ratio_lr": 51.9,
+         "ratio_tb": 56.6,
+         "border_mm": {
+          "left": 2.58,
+          "top": 3.83,
+          "right": 2.39,
+          "bottom": 2.94
+         },
+         "confidence": "medium",
+         "source": "auto",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.22,
+            "b_mm": 2.36,
+            "pct": 48.5
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.62,
+            "b_mm": 2.47,
+            "pct": 51.5
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.59,
+            "b_mm": 2.25,
+            "pct": 53.6
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 3.82,
+            "b_mm": 3.08,
+            "pct": 55.4
+           },
+           {
+            "at": "middle",
+            "a_mm": null,
+            "b_mm": null,
+            "pct": null
+           },
+           {
+            "at": "right",
+            "a_mm": 3.94,
+            "b_mm": 3.28,
+            "pct": 54.5
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/10-열풍의 아레나/001-front.jpg",
+         "measured": "2026-12-13"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/10-열풍의 아레나/001-난천의 한카리아스ex SAR 087-front.jpg"
+       }
+      }
+     ]
     }
    ]
   },
@@ -9571,7 +9689,7 @@ window.CARD_DATA = {
        },
        "condition": null,
        "authentic": {
-        "analyzed": "2026-12-11",
+        "analyzed": "2026-12-13",
         "baseline": 17,
         "flags": 0,
         "level": "ok",

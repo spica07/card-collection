@@ -1,0 +1,98 @@
+{
+ "front": {
+  "lr_text": "51.9/48.1 (좌/우)",
+  "tb_text": "56.6/43.4 (상/하)",
+  "ratio_lr": 51.9,
+  "ratio_tb": 56.6,
+  "border_mm": {
+   "left": 2.58,
+   "top": 3.83,
+   "right": 2.39,
+   "bottom": 2.94
+  },
+  "confidence": "medium",
+  "source": "auto",
+  "outline": "corners-hint",
+  "points": {
+   "lr": [
+    {
+     "at": "top",
+     "a_mm": 2.22,
+     "b_mm": 2.36,
+     "pct": 48.5
+    },
+    {
+     "at": "middle",
+     "a_mm": 2.62,
+     "b_mm": 2.47,
+     "pct": 51.5
+    },
+    {
+     "at": "bottom",
+     "a_mm": 2.59,
+     "b_mm": 2.25,
+     "pct": 53.6
+    }
+   ],
+   "tb": [
+    {
+     "at": "left",
+     "a_mm": 3.82,
+     "b_mm": 3.08,
+     "pct": 55.4
+    },
+    {
+     "at": "middle",
+     "a_mm": null,
+     "b_mm": null,
+     "pct": null
+    },
+    {
+     "at": "right",
+     "a_mm": 3.94,
+     "b_mm": 3.28,
+     "pct": 54.5
+    }
+   ]
+  },
+  "overlay": "centering/01-내 덱/10-열풍의 아레나/001-front.jpg",
+  "measured": "2026-12-13"
+ },
+ "grades": {
+  "psa": {
+   "name": "PSA",
+   "grade": "9",
+   "limited_by": "front tb",
+   "verified": true,
+   "near_boundary": []
+  },
+  "cgc": {
+   "name": "CGC",
+   "grade": "9",
+   "limited_by": "front tb",
+   "verified": true,
+   "near_boundary": []
+  },
+  "tag": {
+   "name": "TAG",
+   "grade": "9",
+   "limited_by": "front tb",
+   "verified": true,
+   "near_boundary": []
+  },
+  "bgs": {
+   "name": "BGS (센터링 서브그레이드)",
+   "grade": "9",
+   "limited_by": "front tb",
+   "verified": false,
+   "near_boundary": []
+  },
+  "brg": {
+   "name": "BRG",
+   "grade": "10",
+   "limited_by": null,
+   "verified": false,
+   "near_boundary": []
+  }
+ }
+}

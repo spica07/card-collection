@@ -36,9 +36,10 @@
   @media (max-width: 520px) {
     .box-sum { grid-template-columns: repeat(2, 1fr); }
   }
-  .box-sec { margin-top: 26px; }
-  .box-sec h2 { margin: 0 0 10px; font-size: 18px; display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
-  .box-sec h2 small { color: var(--muted); font-size: 14px; font-weight: 400; font-variant-numeric: tabular-nums; }
+  .box-filter { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+  .box-filter .gchip { padding: 6px 14px; font-size: 14px; }
+  .seal { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; vertical-align: 2px; border: 1px solid var(--line); color: var(--muted); }
+  .seal.sealed { border-color: #3d6b52; color: #6ed39a; }
 </style>
 </head>
 <body>
@@ -51,15 +52,9 @@
     <p class="summary">지금까지 모은 박스예요. 위가 최근에 나온 박스예요.</p>
   </header>
 
-  <div class="box-sum" id="sum"></div>
-  <section class="box-sec" aria-labelledby="sealed-title">
-    <h2 id="sealed-title">미개봉 <small id="sealed-sum"></small></h2>
-    <ul class="box-list" id="sealed"></ul>
-  </section>
-  <section class="box-sec" aria-labelledby="opened-title">
-    <h2 id="opened-title">개봉 <small id="opened-sum"></small></h2>
-    <ul class="box-list" id="opened"></ul>
-  </section>
+  <div class="box-filter" id="filter" role="group" aria-label="개봉 여부로 거르기"></div>
+  <div class="box-sum" id="sum" aria-live="polite"></div>
+  <ul class="box-list" id="list"></ul>
   <p class="box-note">구성과 정가는 <a href="prices.html">박스 정가</a> 표에서 가져와요. 산 가격이 아니라 공식 정가 합계예요.</p>
 </main>
 
@@ -75,28 +70,40 @@
     return { ...b, ...(p || { cards: 0, packs: 0, price: 0, order: 999 }) };
   }).sort((a, b) => a.order - b.order);
 
-  const total = (f) => boxes.reduce((s, b) => s + f(b), 0);
-  const stats = [
-    [total((b) => b.count) + "박스", "박스"],
-    [total((b) => b.count * b.packs) + "팩", "팩"],
-    [total((b) => b.count * b.packs * b.cards).toLocaleString("ko-KR") + "장", "카드"],
-    [won(total((b) => b.count * b.price)), "정가 합계"]
+  const sealedOf = (b) => b.count - (b.opened || 0);
+  const FILTERS = [
+    { id: "all", label: "전체", countOf: (b) => b.count },
+    { id: "sealed", label: "미개봉", countOf: sealedOf },
+    { id: "opened", label: "개봉", countOf: (b) => b.opened || 0 }
   ];
-  document.getElementById("sum").replaceChildren(...stats.map(([v, label]) => {
-    const d = document.createElement("div");
-    const bEl = document.createElement("b"); bEl.textContent = v;
-    const s = document.createElement("span"); s.textContent = label;
-    d.append(bEl, s);
-    return d;
+  let current = FILTERS[0];
+  const total = (f) => boxes.reduce((s, b) => s + f(b), 0);
+
+  const filterEl = document.getElementById("filter");
+  filterEl.replaceChildren(...FILTERS.map((f) => {
+    const btn = document.createElement("button");
+    btn.type = "button"; btn.className = "gchip"; btn.dataset.id = f.id;
+    btn.textContent = f.label;
+    const n = document.createElement("span"); n.className = "count"; n.textContent = total(f.countOf);
+    btn.append(n);
+    btn.addEventListener("click", () => { current = f; render(); });
+    return btn;
   }));
 
-  // 같은 박스라도 뜯은 것과 안 뜯은 것을 나눠 각 구역에 그 개수만 보여 준다
   function row(b, n) {
     const li = document.createElement("li");
     li.className = "box-item";
     li.innerHTML = '<span class="box-color" aria-hidden="true"></span><div><div class="box-name"></div><div class="box-meta"></div></div><div class="box-right"><div class="box-count"></div><div class="box-total"></div></div>';
     li.querySelector(".box-color").style.background = b.color || "var(--line)";
-    li.querySelector(".box-name").textContent = b.name;
+    const name = li.querySelector(".box-name");
+    name.textContent = b.name;
+    if (current.id === "all") { // 전체에서는 한 줄에 미개봉과 개봉 개수를 함께 적는다
+      const sealed = sealedOf(b), opened = b.opened || 0;
+      const seal = document.createElement("span");
+      seal.className = "seal" + (opened ? "" : " sealed");
+      seal.textContent = !opened ? "미개봉" : sealed ? `미개봉 ${sealed} · 개봉 ${opened}` : "개봉";
+      name.append(seal);
+    }
     li.querySelector(".box-meta").textContent = `${b.cards}장 × ${b.packs}팩 · 정가 ${won(b.price)}`;
     const count = li.querySelector(".box-count");
     count.textContent = n;
@@ -105,14 +112,27 @@
     li.querySelector(".box-total").textContent = won(n * b.price);
     return li;
   }
-  function section(id, countOf) {
-    const own = boxes.filter((b) => countOf(b) > 0);
-    document.getElementById(id).replaceChildren(...own.map((b) => row(b, countOf(b))));
-    document.getElementById(id + "-sum").textContent = `${total(countOf)}박스 · ${won(total((b) => countOf(b) * b.price))}`;
-    document.getElementById(id).parentElement.hidden = !own.length;
+
+  // 고른 필터에 맞춰 합계와 목록을 함께 바꾼다
+  function render() {
+    const n = current.countOf;
+    filterEl.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.id === current.id)));
+    const stats = [
+      [total(n) + "박스", "박스"],
+      [total((b) => n(b) * b.packs) + "팩", "팩"],
+      [total((b) => n(b) * b.packs * b.cards).toLocaleString("ko-KR") + "장", "카드"],
+      [won(total((b) => n(b) * b.price)), "정가 합계"]
+    ];
+    document.getElementById("sum").replaceChildren(...stats.map(([v, label]) => {
+      const d = document.createElement("div");
+      const bEl = document.createElement("b"); bEl.textContent = v;
+      const s = document.createElement("span"); s.textContent = label;
+      d.append(bEl, s);
+      return d;
+    }));
+    document.getElementById("list").replaceChildren(...boxes.filter((b) => n(b) > 0).map((b) => row(b, n(b))));
   }
-  section("sealed", (b) => b.count - (b.opened || 0));
-  section("opened", (b) => b.opened || 0);
+  render();
 })();
 </script>
 </body>

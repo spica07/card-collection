@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#15161c">
+<meta name="description" content="포켓몬 카드 바인더에서 아직 비어 있는 카드 번호와 이름">
+<title>바인더 빈칸</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="style.css">
+<style>
+  .bd-page { max-width: 760px; margin: 0 auto; padding: 0 16px 48px; }
+  .bd-top { padding: 28px 0 20px; }
+  .back-link { display: inline-flex; align-items: center; gap: 4px; color: var(--muted); text-decoration: none; font-size: 12px; padding: 6px 0; }
+  .back-link:hover { color: var(--ink); }
+  .back-link .ico { width: 16px; height: 16px; }
+  .bd-top h1 { margin-top: 6px; }
+  .bd-list { display: grid; gap: 12px; }
+  .bd-set { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+  .bd-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .bd-head h2 { margin: 0; font-size: 17px; }
+  .bd-left { color: var(--accent); font-weight: 700; white-space: nowrap; }
+  .bd-meta { margin: 2px 0 8px; color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+  .bd-cards { list-style: none; margin: 0; padding: 0; }
+  .bd-cards li { display: grid; grid-template-columns: 44px 1fr auto; gap: 8px; align-items: baseline; padding: 8px 0; border-top: 1px solid var(--line); }
+  .bd-no { font-weight: 700; font-variant-numeric: tabular-nums; }
+  .bd-rare { color: var(--muted); font-size: 13px; }
+  .bd-note { margin: 8px 0 0; padding-top: 10px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+  .bd-foot { color: var(--muted); font-size: 13px; margin-top: 20px; }
+  .bd-foot p { margin: 0 0 6px; }
+</style>
+</head>
+<body>
+<main class="bd-page">
+  <header class="bd-top">
+    <a class="back-link" href="./">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>카드 덱으로
+    </a>
+    <h1>바인더 빈칸</h1>
+    <p class="summary" id="summary"></p>
+  </header>
+  <div class="bd-list" id="list"></div>
+  <div class="bd-foot" id="foot"></div>
+</main>
+
+<script src="boxes.js"></script>
+<script src="binder.js"></script>
+<script>
+(function () {
+  "use strict";
+  const el = (tag, cls, text) => {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text) e.textContent = text;
+    return e;
+  };
+  const day = (iso) => { const [, m, d] = iso.split("-").map(Number); return `${m}월 ${d}일`; };
+  const order = new Map(window.BOX_PRICES.map(([name], i) => [name, i]));
+  const binders = [...window.BINDERS].sort((a, b) => (order.get(a.name) ?? 999) - (order.get(b.name) ?? 999));
+  const open = binders.filter((b) => b.missing.length);
+  const done = binders.filter((b) => !b.missing.length);
+
+  document.getElementById("summary").textContent =
+    `${open.length}세트에서 ${open.reduce((s, b) => s + b.missing.length, 0)}장을 찾고 있어요.`;
+
+  document.getElementById("list").replaceChildren(...open.map((b) => {
+    const box = el("section", "bd-set");
+    const head = el("div", "bd-head");
+    head.append(el("h2", "", b.name), el("span", "bd-left", `${b.missing.length}장`));
+    const cards = el("ul", "bd-cards");
+    cards.append(...b.missing.map(([no, name, rare]) => {
+      const li = el("li");
+      li.append(el("span", "bd-no", no), el("span", "", name), el("span", "bd-rare", rare));
+      return li;
+    }));
+    box.append(head, el("p", "bd-meta", `기본 카드 ${b.total}장 중 ${b.total - b.missing.length}장 모음 · ${day(b.checked)} 확인`), cards);
+    if (b.note) box.append(el("p", "bd-note", b.note));
+    return box;
+  }));
+
+  // 뜯은 박스가 있는데 바인더 기록이 없는 세트
+  const known = new Set(binders.map((b) => b.name));
+  const unknown = window.MY_BOXES.filter((b) => b.opened && !known.has(b.name)).map((b) => b.name);
+  const foot = document.getElementById("foot");
+  if (done.length) foot.append(el("p", "", `다 모은 세트: ${done.map((b) => `${b.name} ${b.total}장`).join(", ")}`));
+  if (unknown.length) foot.append(el("p", "", `바인더 기록이 없는 세트: ${unknown.join(", ")}`));
+  foot.append(el("p", "", "번호가 붙은 기본 카드만 세요. AR, SR, SAR은 넣지 않았어요."));
+})();
+</script>
+</body>
+</html>

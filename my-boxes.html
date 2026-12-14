@@ -38,7 +38,9 @@
   }
   .box-filter { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
   .box-filter .gchip { padding: 6px 14px; font-size: 14px; }
-  .seal { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; vertical-align: 2px; border: 1px solid var(--line); color: var(--muted); }
+  .seal { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; border: 1px solid var(--line); color: var(--muted); }
+  .box-name { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+  .seals { display: inline-flex; gap: 4px; }
   .seal.sealed { border-color: #3d6b52; color: #6ed39a; }
 </style>
 </head>
@@ -98,11 +100,15 @@
     const name = li.querySelector(".box-name");
     name.textContent = b.name;
     if (current.id === "all") { // 전체에서는 한 줄에 미개봉과 개봉 개수를 함께 적는다
+      const badge = (cls, text) => {
+        const s = document.createElement("span"); s.className = cls; s.textContent = text;
+        return s;
+      };
       const sealed = sealedOf(b), opened = b.opened || 0;
-      const seal = document.createElement("span");
-      seal.className = "seal" + (opened ? "" : " sealed");
-      seal.textContent = !opened ? "미개봉" : sealed ? `미개봉 ${sealed} · 개봉 ${opened}` : "개봉";
-      name.append(seal);
+      const seals = document.createElement("span"); seals.className = "seals";
+      if (sealed) seals.append(badge("seal sealed", `미개봉 ${sealed}`));
+      if (opened) seals.append(badge("seal", `개봉 ${opened}`));
+      name.append(seals);
     }
     li.querySelector(".box-meta").textContent = `${b.cards}장 × ${b.packs}팩 · 정가 ${won(b.price)}`;
     const count = li.querySelector(".box-count");

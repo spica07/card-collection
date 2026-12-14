@@ -1,19 +1,19 @@
 {
- "analyzed": "2026-12-11",
- "baseline": 17,
+ "analyzed": "2026-12-14",
+ "baseline": 16,
  "flags": 0,
  "level": "ok",
  "checks": [
   {
    "key": "back_art",
    "label": "뒷면 그림 일치도",
-   "value": 0.979,
-   "lo": 0.898,
+   "value": 0.98,
+   "lo": 0.911,
    "hi": null,
-   "median": 0.969,
+   "median": 0.97,
    "ok": true,
    "base": "deck",
-   "text": "98% (기준 90% 이상)"
+   "text": "98% (기준 91% 이상)"
   },
   {
    "key": "back_hue",

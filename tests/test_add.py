@@ -136,15 +136,6 @@ def test_condition_marks_convert_to_card_percent():
 
 
 
-def test_add_to_friend_deck_goes_to_own_folder(tmp_path):
-    cards = tmp_path / "cards"
-    f = photo(tmp_path / "f.jpg")
-    add.add_card(cards, "세트", "a", front=f)
-    out = add.add_card(cards, "세트", "b", front=f, deck="친구 덱")
-    assert out[0].parent == cards / "02-친구 덱" / "01-세트"
-    assert out[0].name == "001-b-front.jpg"
-
-
 def test_add_kind_writes_info(tmp_path):
     import json
     cards = tmp_path / "cards"

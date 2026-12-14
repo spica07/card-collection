@@ -1,16 +1,16 @@
 {
- "analyzed": "2026-12-11",
- "baseline": 17,
+ "analyzed": "2026-12-14",
+ "baseline": 16,
  "flags": 0,
  "level": "ok",
  "checks": [
   {
    "key": "back_art",
    "label": "뒷면 그림 일치도",
-   "value": 0.957,
-   "lo": 0.923,
+   "value": 0.955,
+   "lo": 0.922,
    "hi": null,
-   "median": 0.973,
+   "median": 0.972,
    "ok": true,
    "base": "deck",
    "text": "96% (기준 92% 이상)"
@@ -30,23 +30,23 @@
    "key": "back_lr",
    "label": "뒷면 테두리 폭(좌+우)",
    "value": 6.13,
-   "lo": 5.71,
-   "hi": 6.61,
-   "median": 6.16,
+   "lo": 5.695,
+   "hi": 6.595,
+   "median": 6.145,
    "ok": true,
    "base": "deck",
-   "text": "6.13mm (기준 5.71~6.61mm)"
+   "text": "6.13mm (기준 5.70~6.59mm)"
   },
   {
    "key": "back_tb",
    "label": "뒷면 테두리 폭(상+하)",
    "value": 6.92,
-   "lo": 6.25,
-   "hi": 7.45,
-   "median": 6.85,
+   "lo": 6.215,
+   "hi": 7.415,
+   "median": 6.815,
    "ok": true,
    "base": "deck",
-   "text": "6.92mm (기준 6.25~7.45mm)"
+   "text": "6.92mm (기준 6.21~7.42mm)"
   }
  ]
 }

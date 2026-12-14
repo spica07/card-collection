@@ -2,64 +2,16 @@
   "use strict";
 
   const data = window.CARD_DATA || { decks: [] };
-  // 예전 형식(sets만 있음)도 '내 덱' 하나로 읽는다
-  const decks = data.decks || [{ name: "내 덱", sets: data.sets || [] }];
-  const DECK_KEY = "card-collection.deck";
-  // 잠긴 덱(친구 덱)은 카드마다 번호가 따로 있다. 번호를 넣은 카드만 보인다.
-  // locks.js(tools/pin.py가 만듦)에는 sha256("card-collection:" + 번호) → "덱/세트/번호"만 있다.
-  // 정적 사이트라 화면만 가리는 잠금이고, 사진 주소를 알면 열 수 있다.
-  const locks = window.CARD_LOCKS || { decks: [], cards: {} };
-  const LOCKED_DECKS = new Set(locks.decks || []);
-  const UNLOCK_KEY = "card-collection.unlocked"; // 이 탭을 닫으면 다시 잠긴다
-  const opened = new Set();
-  const lockedKeys = new Set(Object.values(locks.cards || {}));
-  // 지워졌거나 번호가 바뀐 카드 키는 버린다(남아 있으면 친구 화면이 빈 채로 굳는다)
-  try { JSON.parse(sessionStorage.getItem(UNLOCK_KEY) || "[]").forEach((k) => { if (lockedKeys.has(k)) opened.add(k); }); } catch (e) { /* 저장소를 못 쓰면 이번 화면에서만 */ }
-  // 친구 덱 번호를 한 번이라도 넣으면 이 탭에서는 친구 화면이다: 잠긴 덱만 보이고 '내 덱'은 숨긴다
-  const friendMode = () => opened.size > 0;
-  const isShownDeck = (i) => !friendMode() || LOCKED_DECKS.has(decks[i].name);
-  const cardKey = (deck, set, c) => `${deck}/${set}/${c.no}`;
-  const isLockedDeck = (i) => !!decks[i] && LOCKED_DECKS.has(decks[i].name);
-  // 덱에서 지금 보여 줄 세트(잠긴 덱은 번호를 넣은 카드만, 빈 세트는 뺀다)
-  function visibleSets(i) {
-    const d = decks[i];
-    if (!d) return [];
-    if (!isLockedDeck(i)) return d.sets;
-    return d.sets
-      .map((s) => ({ ...s, cards: s.cards.filter((c) => opened.has(cardKey(d.name, s.name, c))) }))
-      .filter((s) => s.cards.length);
-  }
-  const visibleCount = (i) => visibleSets(i).reduce((n, st) => n + st.cards.length, 0);
-  async function sha256(text) {
-    const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
-    return Array.from(new Uint8Array(buf), (b) => b.toString(16).padStart(2, "0")).join("");
-  }
-  // 맞는 번호면 그 카드 키, 아니면 null (다른 덱 카드 번호는 받지 않는다)
-  async function checkPin(deckName, pin) {
-    if (!(window.crypto && crypto.subtle)) return null;
-    const key = (locks.cards || {})[await sha256("card-collection:" + pin)];
-    return key && key.startsWith(deckName + "/") ? key : null;
-  }
-  let deckIdx = 0;
-  try { deckIdx = Math.min(decks.length - 1, Math.max(0, parseInt(localStorage.getItem(DECK_KEY) || "0", 10) || 0)); } catch (e) { /* 저장소를 못 쓰면 첫 덱 */ }
-  if (friendMode()) {
-    if (!isLockedDeck(deckIdx) || !visibleCount(deckIdx)) deckIdx = Math.max(0, decks.findIndex((d, i) => isLockedDeck(i) && visibleCount(i)));
-  } else if (isLockedDeck(deckIdx) && !visibleCount(deckIdx)) deckIdx = Math.max(0, decks.findIndex((d, i) => !isLockedDeck(i)));
-  let pinFor = -1; // 번호 입력창을 띄운 덱
-  let pendingKey = null; // 공유 링크로 받은 잠긴 카드: 번호를 넣으면 바로 크게 연다
-  let sets = [];
+  // 예전 형식(sets만 있음)도 읽는다
+  const deck = (data.decks && data.decks[0]) || { name: "내 덱", sets: data.sets || [] };
+  const sets = deck.sets;
   const deckEl = document.getElementById("deck");
   const tabsEl = document.getElementById("tabs");
   const summaryEl = document.getElementById("summary");
 
-  // 화면에 보이는 순서대로 펼친 카드 목록 (크게 보기에서 이전/다음용) — 덱을 바꾸면 다시 만든다
-  let flat = [];
-  function loadDeck() {
-    sets = visibleSets(deckIdx);
-    flat = [];
-    sets.forEach((s, si) => s.cards.forEach((c) => flat.push({ ...c, set: s.name, si })));
-  }
-  loadDeck();
+  // 화면에 보이는 순서대로 펼친 카드 목록 (크게 보기에서 이전/다음용)
+  const flat = [];
+  sets.forEach((s, si) => s.cards.forEach((c) => flat.push({ ...c, set: s.name, si })));
 
   let side = "front";
   let activeSet = -1; // -1 = 전체
@@ -119,7 +71,7 @@
   const src = (p) => p.split("/").map(encodeURIComponent).join("/");
   const label = (c) => c.name || `${c.no}번 카드`;
   const seq = (c) => String(c.order || c.no).padStart(3, "0");
-  const keyOf = (c) => cardKey(decks[deckIdx].name, c.set, c);
+  const keyOf = (c) => `${deck.name}/${c.set}/${c.no}`;
   const cardUrl = (c) => location.href.split("#")[0] + "#card=" + encodeURIComponent(keyOf(c));
 
   function el(tag, cls, text) {
@@ -146,88 +98,7 @@
     const total = flat.length;
     summaryEl.textContent = total
       ? "등급은 센터링만 본 예상값이에요. 카드 상태는 보지 않았어요."
-      : `${decks[deckIdx] ? decks[deckIdx].name : "덱"}이 아직 비어 있어요`;
-  }
-
-  function renderDecks() {
-    const box = document.getElementById("decks");
-    box.replaceChildren();
-    if (decks.length < 2) { box.hidden = true; return; }
-    box.hidden = false;
-    const btns = el("div", "deck-btns");
-    decks.forEach((d, i) => {
-      if (!isShownDeck(i)) return;
-      const locked = isLockedDeck(i);
-      const n = visibleCount(i);
-      const b = el("button", "deck-btn", d.name);
-      b.type = "button";
-      if (locked) {
-        b.insertAdjacentHTML("beforeend",
-          '<svg class="ico lock" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>');
-        b.setAttribute("aria-label", d.name + (n ? ` (번호로 연 카드 ${n}장)` : " (카드 번호 입력 필요)"));
-        b.setAttribute("aria-expanded", String(pinFor === i));
-      }
-      if (!locked || n) b.append(el("span", "count", String(n)));
-      b.setAttribute("aria-pressed", String(i === deckIdx));
-      b.addEventListener("click", () => {
-        // 잠긴 덱은 누를 때마다 번호 입력창을 열고 닫는다(이미 연 카드가 있으면 덱도 바꾼다)
-        if (locked) {
-          pinFor = pinFor === i ? -1 : i;
-          if (i !== deckIdx && n) { switchDeck(i, true); return; }
-          renderDecks(); return;
-        }
-        if (i === deckIdx) return;
-        switchDeck(i);
-      });
-      btns.append(b);
-    });
-    box.append(btns);
-    if (pinFor >= 0 && isLockedDeck(pinFor)) box.append(pinForm(pinFor));
-  }
-
-  function switchDeck(i, keepPin) {
-    deckIdx = i;
-    if (!keepPin) pinFor = -1;
-    try { localStorage.setItem(DECK_KEY, String(i)); } catch (e) { /* 기억 못 해도 화면은 바뀐다 */ }
-    activeSet = -1; resetFilters();
-    loadDeck(); render(); window.scrollTo({ top: 0 });
-  }
-
-  function pinForm(i) {
-    const name = decks[i].name;
-    const form = el("form", "pin-form");
-    form.noValidate = true;
-    const waiting = pendingKey && pendingKey.startsWith(name + "/") && !opened.has(pendingKey);
-    const label = el("label", "pin-label", waiting ? "공유받은 카드를 보려면 그 카드 번호를 넣어 주세요"
-      : visibleCount(i) ? "다른 카드 번호도 넣을 수 있어요" : "카드 번호를 넣으면 그 카드가 보여요");
-    const input = el("input", "pin-input");
-    input.type = "password"; input.inputMode = "numeric"; input.autocomplete = "off";
-    input.maxLength = 12; input.placeholder = "번호"; input.id = "pin-input";
-    label.htmlFor = input.id;
-    const ok = el("button", "pin-ok", "열기"); ok.type = "submit";
-    const msg = el("p", "pin-msg"); msg.setAttribute("role", "status");
-    form.append(label, el("div", "pin-row"), msg);
-    form.querySelector(".pin-row").append(input, ok);
-    form.addEventListener("submit", async (e) => {
-      e.preventDefault();
-      const pin = input.value.trim();
-      if (!pin) { msg.textContent = "번호를 넣어 주세요."; input.focus(); return; }
-      ok.disabled = true;
-      let key = null;
-      try { key = await checkPin(name, pin); } catch (err) { key = null; }
-      ok.disabled = false;
-      if (!key) {
-        msg.textContent = window.crypto && crypto.subtle ? "번호가 맞지 않아요." : "이 브라우저에서는 번호를 확인할 수 없어요.";
-        input.select(); return;
-      }
-      if (opened.has(key)) { msg.textContent = "이미 연 카드예요."; input.select(); return; }
-      opened.add(key);
-      try { sessionStorage.setItem(UNLOCK_KEY, JSON.stringify([...opened])); } catch (err) { /* 저장 못 하면 이번 화면에서만 열림 */ }
-      switchDeck(i);
-      if (pendingKey && opened.has(pendingKey)) openByKey(pendingKey);
-    });
-    setTimeout(() => input.focus(), 0);
-    return form;
+      : "덱이 아직 비어 있어요";
   }
 
   function renderTabs() {
@@ -360,12 +231,11 @@
     const box = el("div", "empty");
     box.innerHTML =
       "<h2></h2>" +
-      "<p>카드 앞뒷면 사진으로 이렇게 넣어요. 덱 이름은 <code>--deck</code>으로 골라요.</p>" +
+      "<p>카드 앞뒷면 사진으로 이렇게 넣어요.</p>" +
       "<pre></pre>" +
       "<p>넣고 나면 이 페이지를 새로 고치면 돼요.</p>";
-    const name = decks[deckIdx] ? decks[deckIdx].name : "내 덱";
-    box.querySelector("h2").textContent = `${name}이 비어 있어요`;
-    box.querySelector("pre").textContent = `py tools/add.py "세트 이름" "카드 이름 SAR 123" --front 앞.jpg --back 뒤.jpg --deck "${name}"`;
+    box.querySelector("h2").textContent = "덱이 비어 있어요";
+    box.querySelector("pre").textContent = 'py tools/add.py "세트 이름" "카드 이름 SAR 123" --front 앞.jpg --back 뒤.jpg';
     return box;
   }
 
@@ -507,7 +377,7 @@
     document.querySelectorAll("#centering tr[data-side]").forEach((tr) => tr.classList.toggle("now", tr.dataset.side === showing));
   }
 
-  function render() { renderSummary(); renderDecks(); renderTabs(); renderGrades(); renderDeck(); }
+  function render() { renderSummary(); renderTabs(); renderGrades(); renderDeck(); }
 
   // 앞면/뒷면 전환
   document.querySelectorAll(".side-toggle button").forEach((b) => {
@@ -874,7 +744,7 @@
   });
 
   // ---------- 공유 링크 ----------
-  // 카드 링크는 index.html#card=<덱>/<세트>/<번호>. 잠긴 덱 카드는 받은 사람도 그 카드 번호를 넣어야 열린다.
+  // 카드 링크는 index.html#card=<덱>/<세트>/<번호>.
   function parseHash() {
     const m = location.hash.match(/^#card=(.+)$/);
     if (!m) return null;
@@ -884,22 +754,15 @@
     const a = key.indexOf("/"), b = key.lastIndexOf("/");
     if (a < 0 || b <= a) return false;
     const deckName = key.slice(0, a), setName = key.slice(a + 1, b), no = key.slice(b + 1);
-    const i = decks.findIndex((d) => d.name === deckName);
-    if (i < 0 || !isShownDeck(i)) return false; // 친구 화면에서는 '내 덱' 링크를 열지 않는다
-    if (isLockedDeck(i) && !opened.has(key)) {
-      pendingKey = key; pinFor = i; renderDecks();
-      return true;
-    }
-    if (i !== deckIdx) switchDeck(i);
+    if (deckName !== deck.name) return false;
     const idx = flat.findIndex((f) => f.set === setName && String(f.no) === no);
     if (idx < 0) return false;
-    pendingKey = null;
     if (viewer.hidden) openViewer(idx); else showCard(idx);
     return true;
   }
 
   render();
-  // 열 수 없는 링크(없는 카드, 친구 화면에서 받은 '내 덱' 링크)는 주소에서 지운다
+  // 열 수 없는 링크(없는 카드)는 주소에서 지운다
   function openFromHash() {
     const k = parseHash();
     if (k && !openByKey(k)) {

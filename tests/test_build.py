@@ -109,12 +109,12 @@ def test_make_thumbs_writes_small_jpgs_and_removes_stale(tmp_path):
 
 def test_decks_ordered_and_empty_deck_kept(tmp_path):
     c = tmp_path / "cards"
-    touch(c / "02-친구 덱" / "01-세트" / "001-a-front.jpg")
+    touch(c / "02-다른 덱" / "01-세트" / "001-a-front.jpg")
     touch(c / D / "01-세트" / "001-b-front.jpg")
     (c / "03-빈 덱").mkdir(parents=True)
     data, warnings = build.scan(c)
-    assert [d["name"] for d in data["decks"]] == ["내 덱", "친구 덱", "빈 덱"]
-    assert data["decks"][1]["sets"][0]["cards"][0]["front"] == "cards/02-친구 덱/01-세트/001-a-front.jpg"
+    assert [d["name"] for d in data["decks"]] == ["내 덱", "다른 덱", "빈 덱"]
+    assert data["decks"][1]["sets"][0]["cards"][0]["front"] == "cards/02-다른 덱/01-세트/001-a-front.jpg"
     assert data["decks"][2]["sets"] == []
     assert all(w.startswith("[") for w in warnings)
 

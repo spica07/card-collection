@@ -1,16 +1,16 @@
 {
- "analyzed": "2026-12-11",
- "baseline": 17,
+ "analyzed": "2026-12-14",
+ "baseline": 16,
  "flags": 0,
  "level": "ok",
  "checks": [
   {
    "key": "back_art",
    "label": "뒷면 그림 일치도",
-   "value": 0.955,
-   "lo": 0.923,
+   "value": 0.957,
+   "lo": 0.922,
    "hi": null,
-   "median": 0.973,
+   "median": 0.972,
    "ok": true,
    "base": "deck",
    "text": "96% (기준 92% 이상)"
@@ -19,12 +19,12 @@
    "key": "back_hue",
    "label": "뒷면 파란색",
    "value": 290.4,
-   "lo": 284.47,
-   "hi": 296.33,
-   "median": 290.4,
+   "lo": 283.977,
+   "hi": 297.023,
+   "median": 290.5,
    "ok": true,
    "base": "deck",
-   "text": "색상 290° (기준 284~296°)"
+   "text": "색상 290° (기준 284~297°)"
   },
   {
    "key": "back_lr",

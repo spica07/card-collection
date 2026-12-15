@@ -43,7 +43,7 @@
   // 내가 가진 박스. 이름은 위 BOX_PRICES와 똑같이 적는다(구성·정가를 거기서 가져온다).
   // opened: 뜯은 개수(0이면 모두 미개봉). color: 박스 겉면 색(목록 왼쪽 띠).
   window.MY_BOXES = [
-    { name: "메가심포니아", count: 3, opened: 1, color: "#e0457b" },
+    { name: "메가심포니아", count: 4, opened: 1, color: "#e0457b" },
     { name: "테라스탈 페스타 ex", count: 1, opened: 0, color: "linear-gradient(180deg,#ff8fb1,#ffd36e,#7fe0a8,#7fb4ff)" },
     { name: "로켓단의 영광", count: 2, opened: 0, color: "#d8333a" },
     { name: "메가브레이브", count: 4, opened: 1, color: "#2f7fe0" },

@@ -41,10 +41,12 @@
   .tier-40 { color: #b7e07a; }
   .price-note { color: var(--muted); font-size: 12px; margin-top: 16px; }
   .sub { display: none; }
+  .meta { display: block; color: var(--muted); font-size: 12px; font-weight: 400; margin-top: 2px; font-variant-numeric: tabular-nums; }
   @media (max-width: 520px) {
     .price-sum { grid-template-columns: repeat(2, 1fr); }
     .col-pack { display: none; }
-    .sub { display: block; color: var(--muted); font-size: 12px; font-weight: 400; margin-top: 2px; }
+    .sub { display: inline; }
+    .sub::before { content: " · "; }
     td, th { padding-left: 6px; padding-right: 6px; }
   }
 </style>
@@ -86,7 +88,8 @@
 <script>
 (function () {
   "use strict";
-  const BOXES = window.BOX_PRICES.map(([name, cards, packs, price], i) => ({ name, cards, packs, price, order: i, perPack: Math.round(price / packs) }));
+  const BOXES = window.BOX_PRICES.map(([name, cards, packs, price, released], i) => ({ name, cards, packs, price, released, order: i, perPack: Math.round(price / packs) }));
+  const day = (d) => d ? d.replaceAll("-", ".") + " 발매" : "";
 
   const won = (n) => n.toLocaleString("ko-KR") + "원";
   const tierClass = (p) => ({ 70000: "tier-70", 50000: "tier-50", 45000: "tier-45", 40000: "tier-40" })[p] || "";
@@ -145,7 +148,9 @@
       const [n, c, p, pp] = tr.children;
       n.textContent = b.name;
       const sub = document.createElement("span"); sub.className = "sub"; sub.textContent = comp;
-      n.append(sub);
+      const rel = document.createElement("span"); rel.className = "rel"; rel.textContent = day(b.released);
+      const meta = document.createElement("span"); meta.className = "meta"; meta.append(rel, sub);
+      n.append(meta);
       c.textContent = comp;
       p.textContent = won(b.price); p.classList.add("name");
       if (tierClass(b.price)) p.classList.add(tierClass(b.price));

@@ -65,7 +65,7 @@
 (function () {
   "use strict";
   const won = (n) => n.toLocaleString("ko-KR") + "원";
-  const prices = new Map(window.BOX_PRICES.map(([name, cards, packs, price], i) => [name, { cards, packs, price, order: i }]));
+  const prices = new Map(window.BOX_PRICES.map(([name, cards, packs, price, released], i) => [name, { cards, packs, price, released, order: i }]));
   const boxes = window.MY_BOXES.map((b) => {
     const p = prices.get(b.name);
     if (!p) console.warn("박스 정가 표에 없는 이름:", b.name);
@@ -110,7 +110,7 @@
       if (opened) seals.append(badge("seal", `개봉 ${opened}`));
       name.append(seals);
     }
-    li.querySelector(".box-meta").textContent = `${b.cards}장 × ${b.packs}팩 · 정가 ${won(b.price)}`;
+    li.querySelector(".box-meta").textContent = `${b.cards}장 × ${b.packs}팩 · 정가 ${won(b.price)}` + (b.released ? ` · ${b.released.replaceAll("-", ".")} 발매` : "");
     const count = li.querySelector(".box-count");
     count.textContent = n;
     const unit = document.createElement("small"); unit.textContent = "박스";

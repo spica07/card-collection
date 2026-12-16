@@ -1,5 +1,5 @@
 window.CARD_DATA = {
- "generated": "2026-12-17 07:13",
+ "generated": "2026-12-17 07:18",
  "decks": [
   {
    "name": "내 덱",
@@ -9345,58 +9345,58 @@ window.CARD_DATA = {
        "reprint": false,
        "centering": {
         "front": {
-         "lr_text": "47.9/52.1 (좌/우)",
-         "tb_text": "44.0/56.0 (상/하)",
-         "ratio_lr": 52.1,
-         "ratio_tb": 56.0,
+         "lr_text": "46.1/53.9 (좌/우)",
+         "tb_text": "45.2/54.8 (상/하)",
+         "ratio_lr": 53.9,
+         "ratio_tb": 54.8,
          "border_mm": {
-          "left": 2.42,
-          "top": 2.66,
-          "right": 2.63,
-          "bottom": 3.38
+          "left": 2.54,
+          "top": 2.65,
+          "right": 2.96,
+          "bottom": 3.22
          },
          "confidence": "medium",
          "source": "auto",
-         "outline": "auto",
+         "outline": "corners-hint",
          "points": {
           "lr": [
            {
             "at": "top",
-            "a_mm": 2.31,
-            "b_mm": 2.36,
-            "pct": 49.4
+            "a_mm": 2.45,
+            "b_mm": 2.76,
+            "pct": 47.1
            },
            {
             "at": "middle",
-            "a_mm": 2.5,
-            "b_mm": 2.7,
-            "pct": 48.1
+            "a_mm": 2.56,
+            "b_mm": 3.03,
+            "pct": 45.8
            },
            {
             "at": "bottom",
-            "a_mm": 2.13,
-            "b_mm": 2.56,
-            "pct": 45.4
+            "a_mm": 2.09,
+            "b_mm": 2.78,
+            "pct": 42.9
            }
           ],
           "tb": [
            {
             "at": "left",
-            "a_mm": 2.65,
-            "b_mm": 3.74,
-            "pct": 41.5
+            "a_mm": 2.69,
+            "b_mm": 3.61,
+            "pct": 42.7
            },
            {
             "at": "middle",
             "a_mm": 2.67,
-            "b_mm": 3.36,
-            "pct": 44.3
+            "b_mm": 3.14,
+            "pct": 45.9
            },
            {
             "at": "right",
-            "a_mm": 2.66,
-            "b_mm": 3.57,
-            "pct": 42.7
+            "a_mm": 2.61,
+            "b_mm": 2.74,
+            "pct": 48.9
            }
           ]
          },
@@ -9406,38 +9406,38 @@ window.CARD_DATA = {
         "grades": {
          "psa": {
           "name": "PSA",
-          "grade": "9",
-          "limited_by": "front tb",
+          "grade": "10",
+          "limited_by": null,
           "verified": true,
           "near_boundary": [
-           "front tb 56.0 — 10 기준 55까지 1.0%p 차이"
+           "front tb 54.8 — 10 기준 55에 0.2%p 여유뿐"
           ]
          },
          "cgc": {
           "name": "CGC",
-          "grade": "9",
+          "grade": "Gem Mint 10",
           "limited_by": "front tb",
           "verified": true,
           "near_boundary": [
-           "front tb 56.0 — Gem Mint 10 기준 55까지 1.0%p 차이"
+           "front tb 54.8 — Gem Mint 10 기준 55에 0.2%p 여유뿐"
           ]
          },
          "tag": {
           "name": "TAG",
-          "grade": "9",
+          "grade": "Gem Mint 10",
           "limited_by": "front tb",
           "verified": true,
           "near_boundary": [
-           "front tb 56.0 — Gem Mint 10 기준 55까지 1.0%p 차이"
+           "front tb 54.8 — Gem Mint 10 기준 55에 0.2%p 여유뿐"
           ]
          },
          "bgs": {
           "name": "BGS (센터링 서브그레이드)",
-          "grade": "9",
+          "grade": "9.5",
           "limited_by": "front tb",
           "verified": false,
           "near_boundary": [
-           "front tb 56.0 — 9.5 기준 55까지 1.0%p 차이"
+           "front tb 54.8 — 9.5 기준 55에 0.2%p 여유뿐"
           ]
          },
          "brg": {
@@ -9449,7 +9449,47 @@ window.CARD_DATA = {
          }
         }
        },
-       "condition": null,
+       "condition": {
+        "front": {
+         "findings": [
+          {
+           "id": 1,
+           "kind": "corner_chip",
+           "side": "tr",
+           "x": 91.17,
+           "y": 0.29,
+           "r": 1.72,
+           "text": "오른쪽 위 모서리: 둥근 선보다 깎이거나 눌린 자리, 깊이 0.29mm"
+          }
+         ],
+         "suspects": [
+          {
+           "id": "R1",
+           "kind": "reflection",
+           "side": "br",
+           "x": 97.75,
+           "y": 100.0,
+           "r": 3.44,
+           "text": "오른쪽 아래 모서리: 배경 천의 결이 카드 가장자리에 붙어 잡혀서 모양을 판정할 수 없어요. 무늬 없는 천 위에서 다시 찍거나 루페로 확인하세요"
+          },
+          {
+           "id": "R2",
+           "kind": "reflection",
+           "side": "bl",
+           "x": 0.27,
+           "y": 94.92,
+           "r": 3.44,
+           "text": "왼쪽 아래 모서리: 배경 천의 결이 카드 가장자리에 붙어 잡혀서 모양을 판정할 수 없어요. 무늬 없는 천 위에서 다시 찍거나 루페로 확인하세요"
+          }
+         ],
+         "notes": [
+          "아래쪽 테두리가 배경과 거의 같은 색으로 찍혀(은박 반사·그림자) 카드와 배경을 색으로 구분할 수 없어요. 직접 준 꼭짓점을 믿고 감정했고, 이 변과 그 모서리에서 나온 판정은 흠이 아니라 판정 불가로 표시했어요",
+          "앞면은 모서리 모양만 봐요. 노란·은색 테두리는 흰 점과 대비가 약해 옆면 검사를 하지 않아요"
+         ],
+         "warnings": [],
+         "checked": "2026-12-17"
+        }
+       },
        "authentic": null,
        "thumb": {
         "front": "thumbs/01-내 덱/11-초전브레이커/001-아이앤트ex SR 119-front.jpg"

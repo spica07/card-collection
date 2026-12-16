@@ -1,57 +1,57 @@
 {
  "front": {
-  "lr_text": "47.9/52.1 (좌/우)",
-  "tb_text": "44.0/56.0 (상/하)",
-  "ratio_lr": 52.1,
-  "ratio_tb": 56.0,
+  "lr_text": "46.1/53.9 (좌/우)",
+  "tb_text": "45.2/54.8 (상/하)",
+  "ratio_lr": 53.9,
+  "ratio_tb": 54.8,
   "border_mm": {
-   "left": 2.42,
-   "top": 2.66,
-   "right": 2.63,
-   "bottom": 3.38
+   "left": 2.54,
+   "top": 2.65,
+   "right": 2.96,
+   "bottom": 3.22
   },
   "confidence": "medium",
   "source": "auto",
-  "outline": "auto",
+  "outline": "corners-hint",
   "points": {
    "lr": [
     {
      "at": "top",
-     "a_mm": 2.31,
-     "b_mm": 2.36,
-     "pct": 49.4
+     "a_mm": 2.45,
+     "b_mm": 2.76,
+     "pct": 47.1
     },
     {
      "at": "middle",
-     "a_mm": 2.5,
-     "b_mm": 2.7,
-     "pct": 48.1
+     "a_mm": 2.56,
+     "b_mm": 3.03,
+     "pct": 45.8
     },
     {
      "at": "bottom",
-     "a_mm": 2.13,
-     "b_mm": 2.56,
-     "pct": 45.4
+     "a_mm": 2.09,
+     "b_mm": 2.78,
+     "pct": 42.9
     }
    ],
    "tb": [
     {
      "at": "left",
-     "a_mm": 2.65,
-     "b_mm": 3.74,
-     "pct": 41.5
+     "a_mm": 2.69,
+     "b_mm": 3.61,
+     "pct": 42.7
     },
     {
      "at": "middle",
      "a_mm": 2.67,
-     "b_mm": 3.36,
-     "pct": 44.3
+     "b_mm": 3.14,
+     "pct": 45.9
     },
     {
      "at": "right",
-     "a_mm": 2.66,
-     "b_mm": 3.57,
-     "pct": 42.7
+     "a_mm": 2.61,
+     "b_mm": 2.74,
+     "pct": 48.9
     }
    ]
   },
@@ -61,38 +61,38 @@
  "grades": {
   "psa": {
    "name": "PSA",
-   "grade": "9",
-   "limited_by": "front tb",
+   "grade": "10",
+   "limited_by": null,
    "verified": true,
    "near_boundary": [
-    "front tb 56.0 — 10 기준 55까지 1.0%p 차이"
+    "front tb 54.8 — 10 기준 55에 0.2%p 여유뿐"
    ]
   },
   "cgc": {
    "name": "CGC",
-   "grade": "9",
+   "grade": "Gem Mint 10",
    "limited_by": "front tb",
    "verified": true,
    "near_boundary": [
-    "front tb 56.0 — Gem Mint 10 기준 55까지 1.0%p 차이"
+    "front tb 54.8 — Gem Mint 10 기준 55에 0.2%p 여유뿐"
    ]
   },
   "tag": {
    "name": "TAG",
-   "grade": "9",
+   "grade": "Gem Mint 10",
    "limited_by": "front tb",
    "verified": true,
    "near_boundary": [
-    "front tb 56.0 — Gem Mint 10 기준 55까지 1.0%p 차이"
+    "front tb 54.8 — Gem Mint 10 기준 55에 0.2%p 여유뿐"
    ]
   },
   "bgs": {
    "name": "BGS (센터링 서브그레이드)",
-   "grade": "9",
+   "grade": "9.5",
    "limited_by": "front tb",
    "verified": false,
    "near_boundary": [
-    "front tb 56.0 — 9.5 기준 55까지 1.0%p 차이"
+    "front tb 54.8 — 9.5 기준 55에 0.2%p 여유뿐"
    ]
   },
   "brg": {

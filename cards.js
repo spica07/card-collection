@@ -1,5 +1,5 @@
 window.CARD_DATA = {
- "generated": "2026-12-14 17:13",
+ "generated": "2026-12-17 07:13",
  "decks": [
   {
    "name": "내 덱",
@@ -2099,7 +2099,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-14",
+        "analyzed": "2026-12-17",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -2356,7 +2356,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-14",
+        "analyzed": "2026-12-17",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -2614,7 +2614,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-14",
+        "analyzed": "2026-12-17",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -2881,7 +2881,7 @@ window.CARD_DATA = {
        },
        "condition": null,
        "authentic": {
-        "analyzed": "2026-12-14",
+        "analyzed": "2026-12-17",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -3141,7 +3141,7 @@ window.CARD_DATA = {
        },
        "condition": null,
        "authentic": {
-        "analyzed": "2026-12-14",
+        "analyzed": "2026-12-17",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -3618,7 +3618,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-14",
+        "analyzed": "2026-12-17",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -3987,7 +3987,7 @@ window.CARD_DATA = {
        },
        "condition": null,
        "authentic": {
-        "analyzed": "2026-12-14",
+        "analyzed": "2026-12-17",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -4239,7 +4239,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-14",
+        "analyzed": "2026-12-17",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -4854,7 +4854,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-14",
+        "analyzed": "2026-12-17",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -5449,7 +5449,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-14",
+        "analyzed": "2026-12-17",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -5745,7 +5745,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-14",
+        "analyzed": "2026-12-17",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -5966,7 +5966,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-14",
+        "analyzed": "2026-12-17",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -6137,7 +6137,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-14",
+        "analyzed": "2026-12-17",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -6436,7 +6436,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-14",
+        "analyzed": "2026-12-17",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -6600,7 +6600,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-14",
+        "analyzed": "2026-12-17",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -6881,7 +6881,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-14",
+        "analyzed": "2026-12-17",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -7091,7 +7091,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-14",
+        "analyzed": "2026-12-17",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -9327,6 +9327,132 @@ window.CARD_DATA = {
        "authentic": null,
        "thumb": {
         "front": "thumbs/01-내 덱/10-열풍의 아레나/001-난천의 한카리아스ex SAR 087-front.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "name": "초전브레이커",
+     "cards": [
+      {
+       "no": 1,
+       "name": "아이앤트ex SR 119",
+       "front": "cards/01-내 덱/11-초전브레이커/001-아이앤트ex SR 119-front.jpg",
+       "back": null,
+       "order": 1,
+       "rarity": "SR",
+       "kind": "ex",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "47.9/52.1 (좌/우)",
+         "tb_text": "44.0/56.0 (상/하)",
+         "ratio_lr": 52.1,
+         "ratio_tb": 56.0,
+         "border_mm": {
+          "left": 2.42,
+          "top": 2.66,
+          "right": 2.63,
+          "bottom": 3.38
+         },
+         "confidence": "medium",
+         "source": "auto",
+         "outline": "auto",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.31,
+            "b_mm": 2.36,
+            "pct": 49.4
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.5,
+            "b_mm": 2.7,
+            "pct": 48.1
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.13,
+            "b_mm": 2.56,
+            "pct": 45.4
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 2.65,
+            "b_mm": 3.74,
+            "pct": 41.5
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.67,
+            "b_mm": 3.36,
+            "pct": 44.3
+           },
+           {
+            "at": "right",
+            "a_mm": 2.66,
+            "b_mm": 3.57,
+            "pct": 42.7
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/11-초전브레이커/001-front.jpg",
+         "measured": "2026-12-17"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 56.0 — 10 기준 55까지 1.0%p 차이"
+          ]
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 56.0 — Gem Mint 10 기준 55까지 1.0%p 차이"
+          ]
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 56.0 — Gem Mint 10 기준 55까지 1.0%p 차이"
+          ]
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": [
+           "front tb 56.0 — 9.5 기준 55까지 1.0%p 차이"
+          ]
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/11-초전브레이커/001-아이앤트ex SR 119-front.jpg"
        }
       }
      ]

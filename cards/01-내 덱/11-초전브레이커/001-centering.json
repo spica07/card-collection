@@ -1,0 +1,106 @@
+{
+ "front": {
+  "lr_text": "47.9/52.1 (좌/우)",
+  "tb_text": "44.0/56.0 (상/하)",
+  "ratio_lr": 52.1,
+  "ratio_tb": 56.0,
+  "border_mm": {
+   "left": 2.42,
+   "top": 2.66,
+   "right": 2.63,
+   "bottom": 3.38
+  },
+  "confidence": "medium",
+  "source": "auto",
+  "outline": "auto",
+  "points": {
+   "lr": [
+    {
+     "at": "top",
+     "a_mm": 2.31,
+     "b_mm": 2.36,
+     "pct": 49.4
+    },
+    {
+     "at": "middle",
+     "a_mm": 2.5,
+     "b_mm": 2.7,
+     "pct": 48.1
+    },
+    {
+     "at": "bottom",
+     "a_mm": 2.13,
+     "b_mm": 2.56,
+     "pct": 45.4
+    }
+   ],
+   "tb": [
+    {
+     "at": "left",
+     "a_mm": 2.65,
+     "b_mm": 3.74,
+     "pct": 41.5
+    },
+    {
+     "at": "middle",
+     "a_mm": 2.67,
+     "b_mm": 3.36,
+     "pct": 44.3
+    },
+    {
+     "at": "right",
+     "a_mm": 2.66,
+     "b_mm": 3.57,
+     "pct": 42.7
+    }
+   ]
+  },
+  "overlay": "centering/01-내 덱/11-초전브레이커/001-front.jpg",
+  "measured": "2026-12-17"
+ },
+ "grades": {
+  "psa": {
+   "name": "PSA",
+   "grade": "9",
+   "limited_by": "front tb",
+   "verified": true,
+   "near_boundary": [
+    "front tb 56.0 — 10 기준 55까지 1.0%p 차이"
+   ]
+  },
+  "cgc": {
+   "name": "CGC",
+   "grade": "9",
+   "limited_by": "front tb",
+   "verified": true,
+   "near_boundary": [
+    "front tb 56.0 — Gem Mint 10 기준 55까지 1.0%p 차이"
+   ]
+  },
+  "tag": {
+   "name": "TAG",
+   "grade": "9",
+   "limited_by": "front tb",
+   "verified": true,
+   "near_boundary": [
+    "front tb 56.0 — Gem Mint 10 기준 55까지 1.0%p 차이"
+   ]
+  },
+  "bgs": {
+   "name": "BGS (센터링 서브그레이드)",
+   "grade": "9",
+   "limited_by": "front tb",
+   "verified": false,
+   "near_boundary": [
+    "front tb 56.0 — 9.5 기준 55까지 1.0%p 차이"
+   ]
+  },
+  "brg": {
+   "name": "BRG",
+   "grade": "10",
+   "limited_by": null,
+   "verified": false,
+   "near_boundary": []
+  }
+ }
+}

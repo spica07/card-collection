@@ -41,6 +41,7 @@
   .tier-40 { color: #b7e07a; }
   .price-note { color: var(--muted); font-size: 12px; margin-top: 16px; }
   .sub { display: none; }
+  .code { display: inline-block; margin-left: 4px; padding: 1px 6px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted); font-size: 11px; font-weight: 600; vertical-align: 2px; }
   .meta { display: block; color: var(--muted); font-size: 12px; font-weight: 400; margin-top: 2px; font-variant-numeric: tabular-nums; }
   @media (max-width: 520px) {
     .price-sum { grid-template-columns: repeat(2, 1fr); }
@@ -88,7 +89,7 @@
 <script>
 (function () {
   "use strict";
-  const BOXES = window.BOX_PRICES.map(([name, cards, packs, price, released], i) => ({ name, cards, packs, price, released, order: i, perPack: Math.round(price / packs) }));
+  const BOXES = window.BOX_PRICES.map(([name, cards, packs, price, released, code], i) => ({ name, cards, packs, price, released, code, order: i, perPack: Math.round(price / packs) }));
   const day = (d) => d ? d.replaceAll("-", ".") + " 발매" : "";
 
   const won = (n) => n.toLocaleString("ko-KR") + "원";
@@ -147,6 +148,7 @@
       tr.innerHTML = '<td class="name"></td><td class="pack col-pack"></td><td class="num"></td><td class="num pack"></td>';
       const [n, c, p, pp] = tr.children;
       n.textContent = b.name;
+      if (b.code) n.append(" ", Object.assign(document.createElement("span"), { className: "code", textContent: b.code }));
       const sub = document.createElement("span"); sub.className = "sub"; sub.textContent = comp;
       const rel = document.createElement("span"); rel.className = "rel"; rel.textContent = day(b.released);
       const meta = document.createElement("span"); meta.className = "meta"; meta.append(rel, sub);

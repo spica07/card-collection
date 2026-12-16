@@ -31,6 +31,7 @@
   .box-count { font-size: 19px; font-weight: 700; }
   .box-count small { font-size: 12px; color: var(--muted); font-weight: 400; margin-left: 2px; }
   .box-total { color: var(--muted); font-size: 12px; }
+  .code { padding: 1px 6px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted); font-size: 11px; font-weight: 600; }
   .box-note { color: var(--muted); font-size: 12px; margin-top: 16px; }
   .box-note a { color: var(--accent); }
   @media (max-width: 520px) {
@@ -65,7 +66,7 @@
 (function () {
   "use strict";
   const won = (n) => n.toLocaleString("ko-KR") + "원";
-  const prices = new Map(window.BOX_PRICES.map(([name, cards, packs, price, released], i) => [name, { cards, packs, price, released, order: i }]));
+  const prices = new Map(window.BOX_PRICES.map(([name, cards, packs, price, released, code], i) => [name, { cards, packs, price, released, code, order: i }]));
   const boxes = window.MY_BOXES.map((b) => {
     const p = prices.get(b.name);
     if (!p) console.warn("박스 정가 표에 없는 이름:", b.name);
@@ -99,6 +100,7 @@
     li.querySelector(".box-color").style.background = b.color || "var(--line)";
     const name = li.querySelector(".box-name");
     name.textContent = b.name;
+    if (b.code) name.append(Object.assign(document.createElement("span"), { className: "code", textContent: b.code }));
     if (current.id === "all") { // 전체에서는 한 줄에 미개봉과 개봉 개수를 함께 적는다
       const badge = (cls, text) => {
         const s = document.createElement("span"); s.className = cls; s.textContent = text;

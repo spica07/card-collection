@@ -1,5 +1,5 @@
 window.CARD_DATA = {
- "generated": "2026-12-17 07:18",
+ "generated": "2026-12-17 18:20",
  "decks": [
   {
    "name": "내 덱",
@@ -3904,11 +3904,170 @@ window.CARD_DATA = {
        }
       },
       {
+       "no": 34,
+       "name": "복각 펄기아 LV.X 147",
+       "front": "cards/01-내 덱/01-30주년 확장팩/034-복각 펄기아 LV.X 147-front.jpg",
+       "back": null,
+       "order": 27,
+       "rarity": null,
+       "kind": "pokemon",
+       "reprint": true,
+       "centering": {
+        "front": {
+         "lr_text": "54.5/45.5 (좌/우)",
+         "tb_text": "49.3/50.7 (상/하)",
+         "ratio_lr": 54.5,
+         "ratio_tb": 50.7,
+         "border_mm": {
+          "left": 2.79,
+          "top": 2.47,
+          "right": 2.33,
+          "bottom": 2.54
+         },
+         "confidence": "high",
+         "source": "auto",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.54,
+            "b_mm": 2.16,
+            "pct": 54.0
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.84,
+            "b_mm": 2.37,
+            "pct": 54.5
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.66,
+            "b_mm": 2.18,
+            "pct": 54.9
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 2.39,
+            "b_mm": 2.51,
+            "pct": 48.8
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.48,
+            "b_mm": 2.6,
+            "pct": 48.8
+           },
+           {
+            "at": "right",
+            "a_mm": 2.44,
+            "b_mm": 2.44,
+            "pct": 50.0
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/034-front.jpg",
+         "measured": "2026-12-17"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": [
+           "front lr 54.5 — 10 기준 55에 0.5%p 여유뿐"
+          ]
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": [
+           "front lr 54.5 — Gem Mint 10 기준 55에 0.5%p 여유뿐"
+          ]
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Gem Mint 10",
+          "limited_by": "front lr",
+          "verified": true,
+          "near_boundary": [
+           "front lr 54.5 — Gem Mint 10 기준 55에 0.5%p 여유뿐"
+          ]
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front lr",
+          "verified": false,
+          "near_boundary": [
+           "front lr 54.5 — 9.5 기준 55에 0.5%p 여유뿐"
+          ]
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": {
+        "front": {
+         "findings": [],
+         "suspects": [
+          {
+           "id": "R1",
+           "kind": "reflection",
+           "side": "tl",
+           "x": 0.0,
+           "y": 1.35,
+           "r": 3.46,
+           "text": "왼쪽 위 모서리: 배경 천의 결이 카드 가장자리에 붙어 잡혀서 모양을 판정할 수 없어요. 무늬 없는 천 위에서 다시 찍거나 루페로 확인하세요"
+          },
+          {
+           "id": "R2",
+           "kind": "reflection",
+           "side": "br",
+           "x": 98.19,
+           "y": 100.0,
+           "r": 3.46,
+           "text": "오른쪽 아래 모서리: 배경 천의 결이 카드 가장자리에 붙어 잡혀서 모양을 판정할 수 없어요. 무늬 없는 천 위에서 다시 찍거나 루페로 확인하세요"
+          },
+          {
+           "id": "R3",
+           "kind": "reflection",
+           "side": "bl",
+           "x": 1.74,
+           "y": 98.54,
+           "r": 3.46,
+           "text": "왼쪽 아래 모서리: 배경 천의 결이 카드 가장자리에 붙어 잡혀서 모양을 판정할 수 없어요. 무늬 없는 천 위에서 다시 찍거나 루페로 확인하세요"
+          }
+         ],
+         "notes": [
+          "앞면은 모서리 모양만 봐요. 노란·은색 테두리는 흰 점과 대비가 약해 옆면 검사를 하지 않아요"
+         ],
+         "warnings": [],
+         "checked": "2026-12-17"
+        }
+       },
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/034-복각 펄기아 LV.X 147-front.jpg"
+       }
+      },
+      {
        "no": 3,
        "name": "복각 팬텀 150",
        "front": "cards/01-내 덱/01-30주년 확장팩/003-복각 팬텀 150-front.jpg",
        "back": "cards/01-내 덱/01-30주년 확장팩/003-복각 팬텀 150-back.jpg",
-       "order": 27,
+       "order": 28,
        "rarity": null,
        "kind": "pokemon",
        "reprint": true,
@@ -4048,7 +4207,7 @@ window.CARD_DATA = {
        "name": "복각 N 153",
        "front": "cards/01-내 덱/01-30주년 확장팩/004-복각 N 153-front.jpg",
        "back": "cards/01-내 덱/01-30주년 확장팩/004-복각 N 153-back.jpg",
-       "order": 28,
+       "order": 29,
        "rarity": null,
        "kind": "trainer",
        "reprint": true,
@@ -4300,7 +4459,7 @@ window.CARD_DATA = {
        "name": "복각 레쿠쟈EX 154",
        "front": "cards/01-내 덱/01-30주년 확장팩/015-복각 레쿠쟈EX 154-front.jpg",
        "back": null,
-       "order": 29,
+       "order": 30,
        "rarity": null,
        "kind": "ex",
        "reprint": true,
@@ -4415,7 +4574,7 @@ window.CARD_DATA = {
        "name": "복각 솔가레오GX 158",
        "front": "cards/01-내 덱/01-30주년 확장팩/016-복각 솔가레오GX 158-front.jpg",
        "back": null,
-       "order": 30,
+       "order": 31,
        "rarity": null,
        "kind": "pokemon",
        "reprint": true,
@@ -4558,7 +4717,7 @@ window.CARD_DATA = {
        "name": "복각 매시붕GX 159",
        "front": "cards/01-내 덱/01-30주년 확장팩/009-복각 매시붕GX 159-front.jpg",
        "back": "cards/01-내 덱/01-30주년 확장팩/009-매시붕GX 159-back.jpg",
-       "order": 31,
+       "order": 32,
        "rarity": null,
        "kind": "pokemon",
        "reprint": true,
@@ -4915,7 +5074,7 @@ window.CARD_DATA = {
        "name": "복각 매시붕GX 159",
        "front": "cards/01-내 덱/01-30주년 확장팩/017-복각 매시붕GX 159-front.jpg",
        "back": null,
-       "order": 32,
+       "order": 33,
        "rarity": null,
        "kind": "pokemon",
        "reprint": true,
@@ -5058,7 +5217,7 @@ window.CARD_DATA = {
        "name": "복각 자시안V 161",
        "front": "cards/01-내 덱/01-30주년 확장팩/018-복각 자시안V 161-front.jpg",
        "back": null,
-       "order": 33,
+       "order": 34,
        "rarity": null,
        "kind": "pokemon",
        "reprint": true,

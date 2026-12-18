@@ -1,5 +1,5 @@
 window.CARD_DATA = {
- "generated": "2026-12-18 17:42",
+ "generated": "2026-12-19 06:31",
  "decks": [
   {
    "name": "내 덱",
@@ -2099,7 +2099,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-18",
+        "analyzed": "2026-12-19",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -2356,7 +2356,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-18",
+        "analyzed": "2026-12-19",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -2614,7 +2614,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-18",
+        "analyzed": "2026-12-19",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -2881,7 +2881,7 @@ window.CARD_DATA = {
        },
        "condition": null,
        "authentic": {
-        "analyzed": "2026-12-18",
+        "analyzed": "2026-12-19",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -3141,7 +3141,7 @@ window.CARD_DATA = {
        },
        "condition": null,
        "authentic": {
-        "analyzed": "2026-12-18",
+        "analyzed": "2026-12-19",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -3618,7 +3618,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-18",
+        "analyzed": "2026-12-19",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -4146,7 +4146,7 @@ window.CARD_DATA = {
        },
        "condition": null,
        "authentic": {
-        "analyzed": "2026-12-18",
+        "analyzed": "2026-12-19",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -4398,7 +4398,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-18",
+        "analyzed": "2026-12-19",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -5013,7 +5013,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-18",
+        "analyzed": "2026-12-19",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -5373,6 +5373,165 @@ window.CARD_DATA = {
        "thumb": {
         "front": "thumbs/01-내 덱/01-30주년 확장팩/018-복각 자시안V 161-front.jpg"
        }
+      },
+      {
+       "no": 35,
+       "name": "복각 잉어킹 165",
+       "front": "cards/01-내 덱/01-30주년 확장팩/035-복각 잉어킹 165-front.jpg",
+       "back": null,
+       "order": 35,
+       "rarity": null,
+       "kind": "pokemon",
+       "reprint": true,
+       "centering": {
+        "front": {
+         "lr_text": "51.6/48.4 (좌/우)",
+         "tb_text": "45.8/54.2 (상/하)",
+         "ratio_lr": 51.6,
+         "ratio_tb": 54.2,
+         "border_mm": {
+          "left": 2.6,
+          "top": 2.22,
+          "right": 2.44,
+          "bottom": 2.63
+         },
+         "confidence": "high",
+         "source": "auto",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.53,
+            "b_mm": 2.32,
+            "pct": 52.1
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.61,
+            "b_mm": 1.82,
+            "pct": 59.0
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.54,
+            "b_mm": 1.6,
+            "pct": 61.4
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 1.98,
+            "b_mm": 2.41,
+            "pct": 45.1
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.29,
+            "b_mm": 2.68,
+            "pct": 46.1
+           },
+           {
+            "at": "right",
+            "a_mm": 2.05,
+            "b_mm": 2.38,
+            "pct": 46.3
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/01-30주년 확장팩/035-front.jpg",
+         "measured": "2026-12-19"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": [
+           "front tb 54.2 — 10 기준 55에 0.8%p 여유뿐"
+          ]
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 54.2 — Gem Mint 10 기준 55에 0.8%p 여유뿐"
+          ]
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": [
+           "front tb 54.2 — Gem Mint 10 기준 55에 0.8%p 여유뿐"
+          ]
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": [
+           "front tb 54.2 — 9.5 기준 55에 0.8%p 여유뿐"
+          ]
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": {
+        "front": {
+         "findings": [],
+         "suspects": [
+          {
+           "id": "R1",
+           "kind": "reflection",
+           "side": "tl",
+           "x": 2.04,
+           "y": 1.24,
+           "r": 3.47,
+           "text": "왼쪽 위 모서리: 배경 천의 결이 카드 가장자리에 붙어 잡혀서 모양을 판정할 수 없어요. 무늬 없는 천 위에서 다시 찍거나 루페로 확인하세요"
+          },
+          {
+           "id": "R2",
+           "kind": "reflection",
+           "side": "br",
+           "x": 97.96,
+           "y": 100.0,
+           "r": 3.47,
+           "text": "오른쪽 아래 모서리: 배경 천의 결이 카드 가장자리에 붙어 잡혀서 모양을 판정할 수 없어요. 무늬 없는 천 위에서 다시 찍거나 루페로 확인하세요"
+          },
+          {
+           "id": "R3",
+           "kind": "reflection",
+           "side": "bl",
+           "x": 2.04,
+           "y": 98.82,
+           "r": 3.47,
+           "text": "왼쪽 아래 모서리: 배경 천의 결이 카드 가장자리에 붙어 잡혀서 모양을 판정할 수 없어요. 무늬 없는 천 위에서 다시 찍거나 루페로 확인하세요"
+          }
+         ],
+         "notes": [
+          "앞면은 모서리 모양만 봐요. 노란·은색 테두리는 흰 점과 대비가 약해 옆면 검사를 하지 않아요"
+         ],
+         "warnings": [],
+         "checked": "2026-12-19"
+        }
+       },
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/01-30주년 확장팩/035-복각 잉어킹 165-front.jpg"
+       }
       }
      ]
     },
@@ -5608,7 +5767,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-18",
+        "analyzed": "2026-12-19",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -5920,7 +6079,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-18",
+        "analyzed": "2026-12-19",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -6169,7 +6328,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-18",
+        "analyzed": "2026-12-19",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -6340,7 +6499,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-18",
+        "analyzed": "2026-12-19",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -6639,7 +6798,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-18",
+        "analyzed": "2026-12-19",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -6803,7 +6962,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-18",
+        "analyzed": "2026-12-19",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -7084,7 +7243,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-18",
+        "analyzed": "2026-12-19",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -7294,7 +7453,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-18",
+        "analyzed": "2026-12-19",
         "baseline": 16,
         "flags": 0,
         "level": "ok",

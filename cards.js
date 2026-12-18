@@ -1,5 +1,5 @@
 window.CARD_DATA = {
- "generated": "2026-12-17 18:20",
+ "generated": "2026-12-18 17:42",
  "decks": [
   {
    "name": "내 덱",
@@ -2099,7 +2099,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-17",
+        "analyzed": "2026-12-18",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -2356,7 +2356,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-17",
+        "analyzed": "2026-12-18",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -2614,7 +2614,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-17",
+        "analyzed": "2026-12-18",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -2881,7 +2881,7 @@ window.CARD_DATA = {
        },
        "condition": null,
        "authentic": {
-        "analyzed": "2026-12-17",
+        "analyzed": "2026-12-18",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -3141,7 +3141,7 @@ window.CARD_DATA = {
        },
        "condition": null,
        "authentic": {
-        "analyzed": "2026-12-17",
+        "analyzed": "2026-12-18",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -3618,7 +3618,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-17",
+        "analyzed": "2026-12-18",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -4146,7 +4146,7 @@ window.CARD_DATA = {
        },
        "condition": null,
        "authentic": {
-        "analyzed": "2026-12-17",
+        "analyzed": "2026-12-18",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -4398,7 +4398,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-17",
+        "analyzed": "2026-12-18",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -5013,7 +5013,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-17",
+        "analyzed": "2026-12-18",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -5608,7 +5608,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-17",
+        "analyzed": "2026-12-18",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -5670,11 +5670,27 @@ window.CARD_DATA = {
      "name": "블랙볼트",
      "cards": [
       {
+       "no": 2,
+       "name": "콩둘기 AR 153",
+       "front": "cards/01-내 덱/03-블랙볼트/002-콩둘기 AR 153-front.jpg",
+       "back": null,
+       "order": 1,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": null,
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/03-블랙볼트/002-콩둘기 AR 153-front.jpg"
+       }
+      },
+      {
        "no": 1,
        "name": "몰드류ex SR 163",
        "front": "cards/01-내 덱/03-블랙볼트/001-몰드류ex SR 163-front.jpg",
        "back": "cards/01-내 덱/03-블랙볼트/001-몰드류ex SR 163-back.jpg",
-       "order": 1,
+       "order": 2,
        "rarity": "SR",
        "kind": "ex",
        "reprint": false,
@@ -5904,7 +5920,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-17",
+        "analyzed": "2026-12-18",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -5966,11 +5982,39 @@ window.CARD_DATA = {
      "name": "화이트플레어",
      "cards": [
       {
+       "no": 2,
+       "name": "아켄 AR 129",
+       "front": "cards/01-내 덱/04-화이트플레어/002-아켄 AR 129-front.jpg",
+       "back": null,
+       "order": 1,
+       "rarity": "AR",
+       "kind": "pokemon",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "ratio_lr": null,
+         "ratio_tb": null,
+         "confidence": "low",
+         "source": "auto",
+         "outline": "corners-hint",
+         "message": "안쪽 테두리를 찾지 못했어요. 확인 이미지의 눈금을 보고 --front-inner/--back-inner로 직접 지정하세요.",
+         "overlay": "centering/01-내 덱/04-화이트플레어/002-front.jpg",
+         "measured": "2026-12-18"
+        },
+        "grades": null
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/04-화이트플레어/002-아켄 AR 129-front.jpg"
+       }
+      },
+      {
        "no": 1,
        "name": "엘풍ex SR 159",
        "front": "cards/01-내 덱/04-화이트플레어/001-엘풍ex SR 159-front.jpg",
        "back": "cards/01-내 덱/04-화이트플레어/001-엘풍ex SR 159-back.jpg",
-       "order": 1,
+       "order": 2,
        "rarity": "SR",
        "kind": "ex",
        "reprint": false,
@@ -6125,7 +6169,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-17",
+        "analyzed": "2026-12-18",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -6296,7 +6340,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-17",
+        "analyzed": "2026-12-18",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -6595,7 +6639,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-17",
+        "analyzed": "2026-12-18",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -6759,7 +6803,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-17",
+        "analyzed": "2026-12-18",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -7040,7 +7084,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-17",
+        "analyzed": "2026-12-18",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -7250,7 +7294,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-17",
+        "analyzed": "2026-12-18",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -9652,6 +9696,34 @@ window.CARD_DATA = {
        "authentic": null,
        "thumb": {
         "front": "thumbs/01-내 덱/11-초전브레이커/001-아이앤트ex SR 119-front.jpg"
+       }
+      },
+      {
+       "no": 2,
+       "name": "스코빌런ex SR 120",
+       "front": "cards/01-내 덱/11-초전브레이커/002-스코빌런ex SR 120-front.jpg",
+       "back": null,
+       "order": 2,
+       "rarity": "SR",
+       "kind": "ex",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "ratio_lr": null,
+         "ratio_tb": null,
+         "confidence": "low",
+         "source": "auto",
+         "outline": "corners-hint",
+         "message": "안쪽 테두리를 찾지 못했어요. 확인 이미지의 눈금을 보고 --front-inner/--back-inner로 직접 지정하세요.",
+         "overlay": "centering/01-내 덱/11-초전브레이커/002-front.jpg",
+         "measured": "2026-12-18"
+        },
+        "grades": null
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/11-초전브레이커/002-스코빌런ex SR 120-front.jpg"
        }
       }
      ]

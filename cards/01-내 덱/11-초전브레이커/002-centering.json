@@ -1,0 +1,13 @@
+{
+ "front": {
+  "ratio_lr": null,
+  "ratio_tb": null,
+  "confidence": "low",
+  "source": "auto",
+  "outline": "corners-hint",
+  "message": "안쪽 테두리를 찾지 못했어요. 확인 이미지의 눈금을 보고 --front-inner/--back-inner로 직접 지정하세요.",
+  "overlay": "centering/01-내 덱/11-초전브레이커/002-front.jpg",
+  "measured": "2026-12-18"
+ },
+ "grades": null
+}

@@ -7,9 +7,8 @@
   // copy: 같은 세트를 한 벌 더 모을 때 붙이는 이름(예: "2세트"). 없으면 생략.
   window.BINDERS = [
     { name: "30th CELEBRATION", total: 103, checked: "2026-11-20", missing: [] },
-    { name: "30th CELEBRATION", copy: "2세트", total: 103, checked: "2026-12-16", missing: [
-      ["040", "피카츄 (피카츄 24/30)", ""],
-      ["057", "뮤 ex", ""]
+    { name: "30th CELEBRATION", copy: "2세트", total: 103, checked: "2026-12-19", missing: [
+      ["040", "피카츄 (피카츄 24/30)", ""]
     ] },
     { name: "스톰에메랄다", total: 76, checked: "2026-12-03", missing: [
       ["009", "메가갑주무사 ex", "RR"],

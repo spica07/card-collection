@@ -10,17 +10,12 @@
     { name: "30th CELEBRATION", copy: "2세트", total: 103, checked: "2026-12-19", missing: [
       ["040", "피카츄 (피카츄 24/30)", ""]
     ] },
-    { name: "스톰에메랄다", total: 76, checked: "2026-12-03", missing: [
-      ["009", "메가갑주무사 ex", "RR"],
-      ["015", "히트로토무 ex", "RR"]
-    ] },
-    { name: "메가심포니아", total: 63, checked: "2026-12-18", missing: [
+    { name: "스톰에메랄다", total: 76, checked: "2026-12-21", missing: [] },
+    { name: "메가심포니아", total: 63, checked: "2026-12-21", missing: [
       ["047", "망망이", "C"],
-      ["049", "메가라티아스 ex", "RR"],
       ["051", "메가캥카 ex", "RR"]
     ] },
-    { name: "메가브레이브", total: 63, checked: "2026-12-10", missing: [
-      ["038", "메가앱솔 ex", "RR"],
+    { name: "메가브레이브", total: 63, checked: "2026-12-21", missing: [
       ["047", "디아루가", "R"]
     ] },
     { name: "열풍의 아레나", total: 63, checked: "2026-12-14", missing: [

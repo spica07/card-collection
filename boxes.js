@@ -3,6 +3,7 @@
   "use strict";
   // 위에서부터 최근 출시 순서 (한글판 공식 정가). [이름, 팩당 장수, 팩 수, 정가, 한글판 발매일, 확장팩 번호]
   window.BOX_PRICES = [
+    ["파동시커", 5, 30, 45000, "2026-12-23", "M7"],
     ["30th CELEBRATION", 6, 20, 70000, "2026-09-16", "M6a"],
     ["스톰에메랄다", 5, 30, 45000, "2026-08-21", "M6"],
     ["어비스아이", 5, 30, 45000, "2026-06-26", "M5"],
@@ -43,6 +44,7 @@
   // 내가 가진 박스. 이름은 위 BOX_PRICES와 똑같이 적는다(구성·정가를 거기서 가져온다).
   // opened: 뜯은 개수(0이면 모두 미개봉). color: 박스 겉면 색(목록 왼쪽 띠).
   window.MY_BOXES = [
+    { name: "파동시커", count: 1, opened: 0, color: "linear-gradient(180deg,#2b5fb8 50%,#1c1c2e 50%)" },
     { name: "배틀파트너즈", count: 1, opened: 0, color: "linear-gradient(180deg,#1f4fa8 50%,#f08a24 50%)" },
     { name: "메가심포니아", count: 4, opened: 1, color: "#e0457b" },
     { name: "테라스탈 페스타 ex", count: 1, opened: 0, color: "linear-gradient(180deg,#ff8fb1,#ffd36e,#7fe0a8,#7fb4ff)" },

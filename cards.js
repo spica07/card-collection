@@ -1,5 +1,5 @@
 window.CARD_DATA = {
- "generated": "2026-12-19 06:31",
+ "generated": "2026-12-22 18:44",
  "decks": [
   {
    "name": "내 덱",
@@ -2099,7 +2099,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-19",
+        "analyzed": "2026-12-22",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -2356,7 +2356,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-19",
+        "analyzed": "2026-12-22",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -2614,7 +2614,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-19",
+        "analyzed": "2026-12-22",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -2881,7 +2881,7 @@ window.CARD_DATA = {
        },
        "condition": null,
        "authentic": {
-        "analyzed": "2026-12-19",
+        "analyzed": "2026-12-22",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -3141,7 +3141,7 @@ window.CARD_DATA = {
        },
        "condition": null,
        "authentic": {
-        "analyzed": "2026-12-19",
+        "analyzed": "2026-12-22",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -3618,7 +3618,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-19",
+        "analyzed": "2026-12-22",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -4146,7 +4146,7 @@ window.CARD_DATA = {
        },
        "condition": null,
        "authentic": {
-        "analyzed": "2026-12-19",
+        "analyzed": "2026-12-22",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -4398,7 +4398,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-19",
+        "analyzed": "2026-12-22",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -5013,7 +5013,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-19",
+        "analyzed": "2026-12-22",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -5767,7 +5767,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-19",
+        "analyzed": "2026-12-22",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -6079,7 +6079,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-19",
+        "analyzed": "2026-12-22",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -6328,7 +6328,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-19",
+        "analyzed": "2026-12-22",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -6499,7 +6499,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-19",
+        "analyzed": "2026-12-22",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -6798,7 +6798,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-19",
+        "analyzed": "2026-12-22",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -6962,7 +6962,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-19",
+        "analyzed": "2026-12-22",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -7243,7 +7243,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-19",
+        "analyzed": "2026-12-22",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -7453,7 +7453,7 @@ window.CARD_DATA = {
         }
        },
        "authentic": {
-        "analyzed": "2026-12-19",
+        "analyzed": "2026-12-22",
         "baseline": 16,
         "flags": 0,
         "level": "ok",
@@ -9883,6 +9883,242 @@ window.CARD_DATA = {
        "authentic": null,
        "thumb": {
         "front": "thumbs/01-내 덱/11-초전브레이커/002-스코빌런ex SR 120-front.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "name": "스텔라미라클",
+     "cards": [
+      {
+       "no": 1,
+       "name": "곤포 SR 123",
+       "front": "cards/01-내 덱/12-스텔라미라클/001-곤포 SR 123-front.jpg",
+       "back": null,
+       "order": 1,
+       "rarity": "SR",
+       "kind": "trainer",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "50.9/49.1 (좌/우)",
+         "tb_text": "41.3/58.7 (상/하)",
+         "ratio_lr": 50.9,
+         "ratio_tb": 58.7,
+         "border_mm": {
+          "left": 2.43,
+          "top": 1.83,
+          "right": 2.35,
+          "bottom": 2.6
+         },
+         "confidence": "medium",
+         "source": "manual-refined",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": 2.03,
+            "b_mm": 2.1,
+            "pct": 49.1
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.54,
+            "b_mm": 2.45,
+            "pct": 50.9
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.16,
+            "b_mm": 2.04,
+            "pct": 51.4
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 1.91,
+            "b_mm": 2.62,
+            "pct": 42.1
+           },
+           {
+            "at": "middle",
+            "a_mm": null,
+            "b_mm": null,
+            "pct": null
+           },
+           {
+            "at": "right",
+            "a_mm": 2.06,
+            "b_mm": 2.67,
+            "pct": 43.6
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/12-스텔라미라클/001-front.jpg",
+         "measured": "2026-12-22"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/12-스텔라미라클/001-곤포 SR 123-front.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "name": "인페르노X",
+     "cards": [
+      {
+       "no": 1,
+       "name": "메가헤라크로스ex SR 093",
+       "front": "cards/01-내 덱/13-인페르노X/001-메가헤라크로스ex SR 093-front.jpg",
+       "back": null,
+       "order": 1,
+       "rarity": "SR",
+       "kind": "ex",
+       "reprint": false,
+       "centering": {
+        "front": {
+         "lr_text": "52.3/47.7 (좌/우)",
+         "tb_text": "53.8/46.2 (상/하)",
+         "ratio_lr": 52.3,
+         "ratio_tb": 53.8,
+         "border_mm": {
+          "left": 2.62,
+          "top": 2.35,
+          "right": 2.39,
+          "bottom": 2.02
+         },
+         "confidence": "medium",
+         "source": "manual-refined",
+         "outline": "corners-hint",
+         "points": {
+          "lr": [
+           {
+            "at": "top",
+            "a_mm": null,
+            "b_mm": null,
+            "pct": null
+           },
+           {
+            "at": "middle",
+            "a_mm": null,
+            "b_mm": null,
+            "pct": null
+           },
+           {
+            "at": "bottom",
+            "a_mm": 2.31,
+            "b_mm": 2.07,
+            "pct": 52.8
+           }
+          ],
+          "tb": [
+           {
+            "at": "left",
+            "a_mm": 2.23,
+            "b_mm": 2.0,
+            "pct": 52.7
+           },
+           {
+            "at": "middle",
+            "a_mm": 2.34,
+            "b_mm": 1.99,
+            "pct": 54.1
+           },
+           {
+            "at": "right",
+            "a_mm": 2.35,
+            "b_mm": 1.9,
+            "pct": 55.3
+           }
+          ]
+         },
+         "overlay": "centering/01-내 덱/13-인페르노X/001-front.jpg",
+         "measured": "2026-12-22"
+        },
+        "grades": {
+         "psa": {
+          "name": "PSA",
+          "grade": "10",
+          "limited_by": null,
+          "verified": true,
+          "near_boundary": []
+         },
+         "cgc": {
+          "name": "CGC",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "tag": {
+          "name": "TAG",
+          "grade": "Gem Mint 10",
+          "limited_by": "front tb",
+          "verified": true,
+          "near_boundary": []
+         },
+         "bgs": {
+          "name": "BGS (센터링 서브그레이드)",
+          "grade": "9.5",
+          "limited_by": "front tb",
+          "verified": false,
+          "near_boundary": []
+         },
+         "brg": {
+          "name": "BRG",
+          "grade": "10",
+          "limited_by": null,
+          "verified": false,
+          "near_boundary": []
+         }
+        }
+       },
+       "condition": null,
+       "authentic": null,
+       "thumb": {
+        "front": "thumbs/01-내 덱/13-인페르노X/001-메가헤라크로스ex SR 093-front.jpg"
        }
       }
      ]

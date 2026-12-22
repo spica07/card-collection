@@ -1,0 +1,98 @@
+{
+ "front": {
+  "lr_text": "52.3/47.7 (좌/우)",
+  "tb_text": "53.8/46.2 (상/하)",
+  "ratio_lr": 52.3,
+  "ratio_tb": 53.8,
+  "border_mm": {
+   "left": 2.62,
+   "top": 2.35,
+   "right": 2.39,
+   "bottom": 2.02
+  },
+  "confidence": "medium",
+  "source": "manual-refined",
+  "outline": "corners-hint",
+  "points": {
+   "lr": [
+    {
+     "at": "top",
+     "a_mm": null,
+     "b_mm": null,
+     "pct": null
+    },
+    {
+     "at": "middle",
+     "a_mm": null,
+     "b_mm": null,
+     "pct": null
+    },
+    {
+     "at": "bottom",
+     "a_mm": 2.31,
+     "b_mm": 2.07,
+     "pct": 52.8
+    }
+   ],
+   "tb": [
+    {
+     "at": "left",
+     "a_mm": 2.23,
+     "b_mm": 2.0,
+     "pct": 52.7
+    },
+    {
+     "at": "middle",
+     "a_mm": 2.34,
+     "b_mm": 1.99,
+     "pct": 54.1
+    },
+    {
+     "at": "right",
+     "a_mm": 2.35,
+     "b_mm": 1.9,
+     "pct": 55.3
+    }
+   ]
+  },
+  "overlay": "centering/01-내 덱/13-인페르노X/001-front.jpg",
+  "measured": "2026-12-22"
+ },
+ "grades": {
+  "psa": {
+   "name": "PSA",
+   "grade": "10",
+   "limited_by": null,
+   "verified": true,
+   "near_boundary": []
+  },
+  "cgc": {
+   "name": "CGC",
+   "grade": "Gem Mint 10",
+   "limited_by": "front tb",
+   "verified": true,
+   "near_boundary": []
+  },
+  "tag": {
+   "name": "TAG",
+   "grade": "Gem Mint 10",
+   "limited_by": "front tb",
+   "verified": true,
+   "near_boundary": []
+  },
+  "bgs": {
+   "name": "BGS (센터링 서브그레이드)",
+   "grade": "9.5",
+   "limited_by": "front tb",
+   "verified": false,
+   "near_boundary": []
+  },
+  "brg": {
+   "name": "BRG",
+   "grade": "10",
+   "limited_by": null,
+   "verified": false,
+   "near_boundary": []
+  }
+ }
+}

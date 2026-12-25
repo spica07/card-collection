@@ -347,6 +347,9 @@ main { max-width: 1280px; margin: 0 auto; padding: 8px 24px 64px; }
 /* 링크 복사 */
 .share-btn { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); font-weight: 600; padding: 8px 18px; border-radius: 999px; }
 .share-btn .ico { width: 18px; height: 18px; }
+/* 제목 옆 공유 버튼 (박스 정가, 내 박스, 바인더 빈칸) */
+.title-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.title-row .share-btn { margin-left: 0; }
 .toast {
   position: fixed; left: 50%; bottom: max(24px, env(safe-area-inset-bottom)); z-index: 50;
   transform: translate(-50%, 12px); opacity: 0; pointer-events: none;

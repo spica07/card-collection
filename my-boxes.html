@@ -51,7 +51,13 @@
     <a class="back-link" href="./">
       <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>카드 덱으로
     </a>
-    <h1>내 박스</h1>
+    <div class="title-row">
+      <h1>내 박스</h1>
+      <button type="button" class="share-btn" id="share-btn">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>
+        <span>공유</span>
+      </button>
+    </div>
     <p class="summary">지금까지 모은 박스예요. 위가 최근에 나온 박스예요.</p>
   </header>
 
@@ -61,6 +67,7 @@
   <p class="box-note">구성과 정가는 <a href="prices.html">박스 정가</a> 표에서 가져와요. 산 가격이 아니라 공식 정가 합계예요.</p>
 </main>
 
+<script src="share.js"></script>
 <script src="boxes.js"></script>
 <script>
 (function () {
@@ -79,7 +86,13 @@
     { id: "sealed", label: "미개봉", countOf: sealedOf },
     { id: "opened", label: "개봉", countOf: (b) => b.opened || 0 }
   ];
-  let current = FILTERS[0];
+  // 공유 링크: my-boxes.html#show=sealed — 고른 필터를 주소에 담는다(전체는 붙이지 않는다)
+  const fromHash = () => {
+    const id = new URLSearchParams(location.hash.slice(1)).get("show");
+    return FILTERS.find((f) => f.id === id) || FILTERS[0];
+  };
+  const stateHash = () => current === FILTERS[0] ? "" : "#show=" + current.id;
+  let current = fromHash();
   const total = (f) => boxes.reduce((s, b) => s + f(b), 0);
 
   const filterEl = document.getElementById("filter");
@@ -123,6 +136,7 @@
 
   // 고른 필터에 맞춰 합계와 목록을 함께 바꾼다
   function render() {
+    try { history.replaceState(null, "", location.pathname + location.search + stateHash()); } catch (e) { /* 그대로 둬도 된다 */ }
     const n = current.countOf;
     filterEl.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.id === current.id)));
     const stats = [
@@ -140,6 +154,10 @@
     }));
     document.getElementById("list").replaceChildren(...boxes.filter((b) => n(b) > 0).map((b) => row(b, n(b))));
   }
+  document.getElementById("share-btn").addEventListener("click", () => {
+    window.copyLink(location.href.split("#")[0] + stateHash());
+  });
+  window.addEventListener("hashchange", () => { current = fromHash(); render(); });
   render();
 })();
 </script>

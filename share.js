@@ -1,4 +1,4 @@
-// 링크 복사 공용 도우미 (index.html, prices.html)
+// 링크 복사 공용 도우미 (index.html, prices.html, my-boxes.html, binder.html)
 // window.copyLink(url) → 클립보드에 복사하고 화면 아래에 잠깐 알림을 띄운다.
 (function () {
   "use strict";

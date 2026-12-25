@@ -39,13 +39,20 @@
     <a class="back-link" href="./">
       <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>카드 덱으로
     </a>
-    <h1>바인더 빈칸</h1>
+    <div class="title-row">
+      <h1>바인더 빈칸</h1>
+      <button type="button" class="share-btn" id="share-btn">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>
+        <span>공유</span>
+      </button>
+    </div>
     <p class="summary" id="summary"></p>
   </header>
   <div class="bd-list" id="list"></div>
   <div class="bd-foot" id="foot"></div>
 </main>
 
+<script src="share.js"></script>
 <script src="boxes.js"></script>
 <script src="binder.js"></script>
 <script>
@@ -88,6 +95,10 @@
   if (done.length) foot.append(el("p", "", `다 모은 세트: ${done.map((b) => `${b.copy ? `${b.name} ${b.copy}` : b.name} ${b.total}장`).join(", ")}`));
   if (unknown.length) foot.append(el("p", "", `바인더 기록이 없는 세트: ${unknown.join(", ")}`));
   foot.append(el("p", "", "번호가 붙은 기본 카드만 세요. AR, SR, SAR은 넣지 않았어요."));
+
+  document.getElementById("share-btn").addEventListener("click", () => {
+    window.copyLink(location.href.split("#")[0]);
+  });
 })();
 </script>
 </body>

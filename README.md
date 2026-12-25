@@ -82,4 +82,6 @@ py -m pytest -q tests
 - **카드:** 크게 보기의 `공유` 버튼 → `index.html#card=<덱>/<세트>/<번호>`(인코딩). 크게 보기를 열면 주소창도 그 카드 링크로 바뀌고, 닫으면 지워진다. 링크로 들어오면 그 카드가 바로 크게 열린다.
   없는 카드 링크는 주소에서 지운다.
 - **박스 정가:** 제목 옆 `공유` → `prices.html#price=50000&sort=pack`처럼 고른 정가와 정렬까지 담긴다.
+- **내 박스:** 제목 옆 `공유` → `my-boxes.html#show=sealed`처럼 고른 필터(미개봉 `sealed`, 개봉 `opened`)까지 담긴다. 전체는 붙이지 않는다.
+- **바인더 빈칸:** 제목 옆 `공유` → `binder.html`.
 - 복사와 알림은 `share.js`(`window.copyLink`). 클립보드 API가 안 되면 `execCommand("copy")`로 한 번 더 시도한다.
